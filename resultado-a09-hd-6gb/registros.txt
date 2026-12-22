@@ -1,0 +1,5 @@
+/sdcard/Android/data/br.com.redefrontier.launcher.debug/files/logs/log_2026-12-22T16-26-51_main.log
+/sdcard/Android/data/br.com.redefrontier.launcher.debug/files/logs/log_2026-12-22T16-27-06_main.log
+/sdcard/Android/data/br.com.redefrontier.launcher.debug/files/logs/log_2026-12-22T16-29-03_main.log
+/sdcard/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier/CobbleFrontier/latest_game.log
+/sdcard/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier/logs/latest.log

@@ -1,0 +1,107 @@
+================ CobbleFrontier Log ================
+▷ Device: sdk_gphone64_x86_64 sdk_gphone64_x86_64
+▷ Arch: x86_64
+▷ Android Version: 14
+▷ Launcher Version: 1.0.0-debug, build: x86_64
+====================================================
+[16:32:13.045] [UnpackJreTask/INFO] Device requires environment: runtimes/jre-8/bin-x86_64.tar.xz, contains = true
+[16:32:13.051] [UnpackJreTask/INFO] Device requires environment: runtimes/jre-17/bin-x86_64.tar.xz, contains = true
+[16:32:13.053] [UnpackJreTask/INFO] Device requires environment: runtimes/jre-21/bin-x86_64.tar.xz, contains = true
+[16:32:13.055] [UnpackJreTask/INFO] Device requires environment: runtimes/jre-25/bin-x86_64.tar.xz, contains = true
+[16:32:13.544] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jna/5.13.0/natives/x86_64/libjnidispatch.so
+[16:32:13.544] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jna/5.14.0/natives/x86_64/libjnidispatch.so
+[16:32:13.544] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jna/5.15.0/natives/x86_64/libjnidispatch.so
+[16:32:13.566] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jna/5.16.0/natives/x86_64/libjnidispatch.so
+[16:32:13.569] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jna/5.17.0/natives/x86_64/libjnidispatch.so
+[16:32:13.569] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jna/5.18.0/natives/x86_64/libjnidispatch.so
+[16:32:13.575] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jna/5.19.1/natives/x86_64/libjnidispatch.so
+[16:32:13.575] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jna/manifest.json
+[16:32:13.579] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-17/bin-x86_64.tar.xz
+[16:32:13.579] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-17/version
+[16:32:13.579] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-21/bin-x86_64.tar.xz
+[16:32:13.580] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-21/universal.tar.xz
+[16:32:13.580] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-21/version
+[16:32:13.580] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-25/bin-x86_64.tar.xz
+[16:32:13.580] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-25/universal.tar.xz
+[16:32:13.580] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-25/version
+[16:32:13.580] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-8/bin-x86_64.tar.xz
+[16:32:13.580] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-8/universal.tar.xz
+[16:32:13.580] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-8/version
+[16:32:13.579] [SplashActivity/INFO] The launcher contains the runtime environment: runtimes/jre-17/universal.tar.xz
+[16:32:13.684] [UnpackSingleTask/INFO] auth_libs: Pack passed SHA-1 verification, continuing...
+[16:32:13.710] [UnpackSingleTask/INFO] caciocavallo: Pack passed SHA-1 verification, continuing...
+[16:32:13.726] [UnpackSingleTask/INFO] caciocavallo17: Pack passed SHA-1 verification, continuing...
+[16:32:13.758] [UnpackSingleTask/INFO] jna: Pack passed SHA-1 verification, continuing...
+[16:32:13.777] [UnpackSingleTask/INFO] launcher: Pack passed SHA-1 verification, continuing...
+[16:32:13.929] [UnpackSingleTask/INFO] lwjgl/3.3.3: Pack passed SHA-1 verification, continuing...
+[16:32:14.020] [UnpackSingleTask/INFO] lwjgl/3.4.1: Pack passed SHA-1 verification, continuing...
+[16:32:14.372] [SplashActivity/WARNING] Failed to load agreement data
+java.io.FileNotFoundException: legal/data.json
+	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+	at android.content.res.AssetManager.open(AssetManager.java:904)
+	at android.content.res.AssetManager.open(AssetManager.java:881)
+	at com.movtery.zalithlauncher.context.ContextsKt.readAssetFile(Contexts.kt:46)
+	at com.movtery.zalithlauncher.ui.activities.SplashActivity$loadAvailableAgreement$2$1.invokeSuspend(SplashActivity.kt:104)
+	at com.movtery.zalithlauncher.ui.activities.SplashActivity$loadAvailableAgreement$2$1.invoke(Unknown Source:8)
+	at com.movtery.zalithlauncher.ui.activities.SplashActivity$loadAvailableAgreement$2$1.invoke(Unknown Source:4)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:43)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:497)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source:1)
+	at com.movtery.zalithlauncher.ui.activities.SplashActivity.loadAvailableAgreement(SplashActivity.kt:101)
+	at com.movtery.zalithlauncher.ui.activities.SplashActivity.access$loadAvailableAgreement(SplashActivity.kt:83)
+	at com.movtery.zalithlauncher.ui.activities.SplashActivity$onCreate$2$1.invokeSuspend(SplashActivity.kt:171)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:798)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+[16:32:14.372] [SplashActivity/INFO] All content that needs to be extracted is already the latest version!
+[16:32:14.416] [Renderers/INFO] Renderer loaded: Krypton Wrapper (opengles3 - e7b90ed6-e518-4d4e-93dc-5c7133cd5b31)
+[16:32:14.417] [Renderers/INFO] Renderer loaded: GL4ES (opengles2 - 8b52d82d-8f6d-4d3a-a767-dc93f8b72fc7)
+[16:32:14.417] [Renderers/INFO] Renderer loaded: Kopper Zink (opengles3_desktopgl_zink_kopper - 0fa435e2-46df-45c9-906c-b29606aaef00)
+[16:32:14.417] [Renderers/INFO] Renderer loaded: VirGLRenderer (gallium_virgl - a3ccc1fe-de3f-4a81-8c45-2485181b63b3)
+[16:32:14.418] [Renderers/INFO] Renderer loaded: Freedreno (Adreno) (gallium_freedreno - 1ad7249f-5784-4f00-bc72-174b3578ee46)
+[16:32:14.418] [Renderers/INFO] Renderer loaded: Panfrost (Mali) (gallium_panfrost - 9b2808c4-11af-4c72-a9c6-94c940396475)
+[16:32:14.417] [Renderers/INFO] Renderer loaded: MobileGlues (opengles3_mobileglues - acaf8100-bbaf-4d68-b30d-38bf42fcd640)
+[16:32:14.445] [LauncherUpgradeVM/INFO] App start check: Within rate limit, skipping
+[16:32:14.457] [AccountManager/INFO] Loaded 0 auth servers
+[16:32:14.461] [GamePathManager/INFO] Loaded 1 game paths
+[16:32:14.461] [VersionsManager/DEBUG] Initiated by GamePathManager.reloadPath: starting to refresh the version list.
+[16:32:14.462] [AccountManager/INFO] Loaded 1 accounts
+[16:32:14.553] [VersionsManager/INFO] Identified and added version: CobbleFrontier, Path: (/storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier), Info: 1.21.1, Fabric - 0.20.1
+[16:32:14.565] [VersionsManager/DEBUG] Version list refreshed, refreshing the current version now.
+[16:32:14.565] [VersionsManager/DEBUG] The current version is: CobbleFrontier
+[16:32:16.067] [ServerRedirect/WARNING] Unable to redirect server ServerAddress[host='jogar.redefrontier.com.br', port=25565]
+java.lang.IllegalStateException: Can not perform operation because the DNS resolution was unsuccessful
+	at org.minidns.hla.ResolverResult.throwIseIfErrorResponse(ResolverResult.java:175)
+	at org.minidns.hla.ResolverResult.getAnswers(ResolverResult.java:70)
+	at com.movtery.zalithlauncher.game.version.multiplayer.ServerRedirectKt.lookupRedirect(ServerRedirect.kt:48)
+	at com.movtery.zalithlauncher.game.version.multiplayer.ServerAddressResolverKt$resolve$2.invokeSuspend(ServerAddressResolver.kt:67)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:798)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+Caused by: org.minidns.hla.ResolutionUnsuccessfulException: Asking for _minecraft._tcp.jogar.redefrontier.com.br.	IN	SRV yielded an error response NX_DOMAIN
+	at org.minidns.hla.ResolverResult.getResolutionUnsuccessfulException(ResolverResult.java:112)
+	at org.minidns.hla.ResolverResult.throwIseIfErrorResponse(ResolverResult.java:173)
+	... 11 more
+[16:32:25.841] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobblefrontier-client-0.34.0.jar
+[16:32:33.988] [AccountManager/INFO] Saved account: cf_teste_34
+[16:32:33.990] [AccountManager/INFO] Loaded 1 accounts
+[16:32:34.039] [VersionsManager/DEBUG] Initiated by FrontierViewModel: starting to refresh the version list.
+[16:32:34.046] [CurrentGameInfo/DEBUG] Current version CobbleFrontier has been saved to the config file.
+[16:32:34.046] [VersionsManager/DEBUG] Has attempted to save the current version: CobbleFrontier
+[16:32:34.084] [VersionsManager/INFO] Identified and added version: CobbleFrontier, Path: (/storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier), Info: 1.21.1, Fabric - 0.20.1
+[16:32:34.085] [VersionsManager/DEBUG] Version list refreshed, refreshing the current version now.
+[16:32:34.085] [VersionsManager/DEBUG] The current version is: CobbleFrontier
+[16:32:39.923] [TaskBatch/INFO] Local file check done: reusable=3963 pending=0, took=2840ms
+[16:32:40.366] [BatchDownloader/WARNING] Completed-count mismatch: requests=0 finished=3963 failures=all
+[16:32:40.376] [JnaNativeDownloader/DEBUG] Using bundled JNA native: /data/user/0/br.com.redefrontier.launcher.debug/files/games/jna_dir/jna/5.14.0

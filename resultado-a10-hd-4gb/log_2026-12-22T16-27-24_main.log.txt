@@ -1,0 +1,6 @@
+================ CobbleFrontier Log ================
+▷ Device: sdk_gphone_x86_64 Android SDK built for x86_64
+▷ Arch: x86_64
+▷ Android Version: 10
+▷ Launcher Version: 1.0.0-debug, build: x86_64
+====================================================

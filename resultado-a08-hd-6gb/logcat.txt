@@ -1,0 +1,476 @@
+12-22 16:25:12.761 I/lowmemorykiller( 1437): Using in-kernel low memory killer interface
+12-22 16:25:57.451 D/AndroidRuntime( 1564): >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-22 16:25:57.698 D/AndroidRuntime( 1565): >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-22 16:26:02.106 I/lowmemorykiller( 1437): ActivityManager connected
+12-22 16:26:03.501 I/AndroidRuntime( 1905): VM exiting with result code 0, cleanup skipped.
+12-22 16:26:03.530 I/AndroidRuntime( 1921): VM exiting with result code 0, cleanup skipped.
+12-22 16:26:03.684 D/AndroidRuntime( 1939): >>>>>> START com.android.internal.os.WebViewZygoteInit uid 1053 <<<<<<
+12-22 16:26:03.273 I/ActivityManager( 1727): Killing 2619:com.google.android.sdksetup/u0a19 (adj 0): change com.google.android.sdksetup
+12-22 16:26:09.683 E/AndroidRuntime( 2217): FATAL EXCEPTION: [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] idle
+12-22 16:26:09.683 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.683 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.703 E/AndroidRuntime( 3378): FATAL EXCEPTION: main
+12-22 16:26:09.703 E/AndroidRuntime( 3378): Process: com.android.providers.calendar, PID: 3378
+12-22 16:26:09.703 E/AndroidRuntime( 3378): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.716 E/AndroidRuntime( 1841): FATAL EXCEPTION: main
+12-22 16:26:09.716 E/AndroidRuntime( 1841): Process: com.google.android.gms.persistent, PID: 1841
+12-22 16:26:09.716 E/AndroidRuntime( 1841): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.717 E/AndroidRuntime( 2217): FATAL EXCEPTION: [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] idle
+12-22 16:26:09.717 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.717 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.719 E/AndroidRuntime( 2011): FATAL EXCEPTION: DcHandlerThread
+12-22 16:26:09.719 E/AndroidRuntime( 2011): Process: com.android.phone, PID: 2011
+12-22 16:26:09.719 E/AndroidRuntime( 2011): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.720 E/AndroidRuntime( 2217): FATAL EXCEPTION: [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] idle
+12-22 16:26:09.720 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.720 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.721 E/AndroidRuntime( 2217): FATAL EXCEPTION: [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] idle
+12-22 16:26:09.721 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.721 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.721 E/AndroidRuntime( 3325): FATAL EXCEPTION: main
+12-22 16:26:09.721 E/AndroidRuntime( 3325): Process: com.google.android.apps.messaging:rcs, PID: 3325
+12-22 16:26:09.721 E/AndroidRuntime( 3325): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.723 E/AndroidRuntime( 2217): FATAL EXCEPTION: main
+12-22 16:26:09.723 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.723 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.724 E/AndroidRuntime( 1841): FATAL EXCEPTION: FlpThread
+12-22 16:26:09.724 E/AndroidRuntime( 1841): Process: com.google.android.gms.persistent, PID: 1841
+12-22 16:26:09.724 E/AndroidRuntime( 1841): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.731 E/AndroidRuntime( 2345): FATAL EXCEPTION: PersistentLogger
+12-22 16:26:09.731 E/AndroidRuntime( 2345): Process: com.google.android.dialer, PID: 2345
+12-22 16:26:09.731 E/AndroidRuntime( 2345): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.734 E/AndroidRuntime( 1841): FATAL EXCEPTION: lowpool[2]
+12-22 16:26:09.734 E/AndroidRuntime( 1841): Process: com.google.android.gms.persistent, PID: 1841
+12-22 16:26:09.734 E/AndroidRuntime( 1841): java.lang.RuntimeException: android.os.DeadObjectException
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.os.storage.StorageManager.isUserKeyUnlocked(StorageManager.java:1283)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:386)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:370)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at rfp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at rfp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at rdi.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):307)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):8)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at java.lang.Thread.run(Thread.java:764)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	Suppressed: bniy: 
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.40-LogOperation(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpImpl(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpTask(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.67-RegisterSemanticLocationEventsByPendingIntentOperation(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpImpl(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpTask(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.67-RequestPlaceUpdates(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpImpl(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpTask(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.47-RegisterContextListenerOperation(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 		at tk_trace.contextmanager-ContextManagerChimeraService-IContextManagerService_4(Unknown Source:0)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): Caused by: android.os.DeadObjectException
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.os.BinderProxy.transact(Binder.java:748)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.os.storage.IStorageManager$Stub$Proxy.isUserKeyUnlocked(IStorageManager.java:2105)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	at android.os.storage.StorageManager.isUserKeyUnlocked(StorageManager.java:1281)
+12-22 16:26:09.734 E/AndroidRuntime( 1841): 	... 20 more
+12-22 16:26:09.735 E/AndroidRuntime( 2217): FATAL EXCEPTION: [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] operation loader
+12-22 16:26:09.735 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.735 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.744 E/AndroidRuntime( 1841): FATAL EXCEPTION: lowpool[3]
+12-22 16:26:09.744 E/AndroidRuntime( 1841): Process: com.google.android.gms.persistent, PID: 1841
+12-22 16:26:09.744 E/AndroidRuntime( 1841): java.lang.RuntimeException: android.os.DeadObjectException
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.os.storage.StorageManager.isUserKeyUnlocked(StorageManager.java:1283)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:386)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:370)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at rfp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at rfp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at rdi.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):307)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at java.lang.Thread.run(Thread.java:764)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	Suppressed: bniy: 
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 		at tk_trace.40-LogOperation(Unknown Source:0)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 		at tk_trace.clearcut-ClearcutLoggerChimeraService-IClearcutLoggerService_0(Unknown Source:0)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): Caused by: android.os.DeadObjectException
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.os.BinderProxy.transact(Binder.java:748)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.os.storage.IStorageManager$Stub$Proxy.isUserKeyUnlocked(IStorageManager.java:2105)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	at android.os.storage.StorageManager.isUserKeyUnlocked(StorageManager.java:1281)
+12-22 16:26:09.744 E/AndroidRuntime( 1841): 	... 20 more
+12-22 16:26:09.745 E/AndroidRuntime( 1841): FATAL EXCEPTION: lowpool[1]
+12-22 16:26:09.745 E/AndroidRuntime( 1841): Process: com.google.android.gms.persistent, PID: 1841
+12-22 16:26:09.745 E/AndroidRuntime( 1841): java.lang.RuntimeException: android.os.DeadObjectException
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.storage.StorageManager.isUserKeyUnlocked(StorageManager.java:1283)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:386)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:370)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at rfp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at rfp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at rdi.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):307)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at java.lang.Thread.run(Thread.java:764)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	Suppressed: bniy: 
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.40-LogOperation(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpImpl(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpTask(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.51-RegisterSyncOperationCall(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.phenotype-PhenotypeChimeraService-IPhenotypeService_12(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): Caused by: android.os.DeadObjectException
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.BinderProxy.transact(Binder.java:748)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.storage.IStorageManager$Stub$Proxy.isUserKeyUnlocked(IStorageManager.java:2105)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.storage.StorageManager.isUserKeyUnlocked(StorageManager.java:1281)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	... 20 more
+12-22 16:26:09.745 E/AndroidRuntime( 1841): FATAL EXCEPTION: lowpool[5]
+12-22 16:26:09.745 E/AndroidRuntime( 1841): Process: com.google.android.gms.persistent, PID: 1841
+12-22 16:26:09.745 E/AndroidRuntime( 1841): java.lang.RuntimeException: android.os.DeadObjectException
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.storage.StorageManager.isUserKeyUnlocked(StorageManager.java:1283)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:386)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:370)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:167)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at rfp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):5)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at rfp.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):1)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at rdi.a(:com.google.android.gms@202414023@20.24.14 (040800-319035315):307)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at aabt.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):9)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at bnin.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):2)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at soy.b(:com.google.android.gms@202414023@20.24.14 (040800-319035315):12)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at soy.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):7)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1162)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:636)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at sux.run(:com.google.android.gms@202414023@20.24.14 (040800-319035315):0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at java.lang.Thread.run(Thread.java:764)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	Suppressed: bniy: 
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.40-LogOperation(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpImpl(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpTask(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.67-RegisterSemanticLocationEventsByPendingIntentOperation(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpImpl(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpTask(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.67-RequestPlaceUpdates(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpImpl(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.AsyncOpTask(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.47-RegisterContextListenerOperation(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 		at tk_trace.contextmanager-ContextManagerChimeraService-IContextManagerService_4(Unknown Source:0)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): Caused by: android.os.DeadObjectException
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.BinderProxy.transactNative(Native Method)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.BinderProxy.transact(Binder.java:748)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.storage.IStorageManager$Stub$Proxy.isUserKeyUnlocked(IStorageManager.java:2105)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	at android.os.storage.StorageManager.isUserKeyUnlocked(StorageManager.java:1281)
+12-22 16:26:09.745 E/AndroidRuntime( 1841): 	... 20 more
+12-22 16:26:09.752 E/AndroidRuntime( 2217): FATAL EXCEPTION: [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] idle
+12-22 16:26:09.752 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.752 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.757 E/AndroidRuntime( 2217): FATAL EXCEPTION: highpool[5]
+12-22 16:26:09.757 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.757 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.766 E/AndroidRuntime( 2217): FATAL EXCEPTION: [com.google.android.gms.chimera.GmsIntentOperationService$ChimeraService-Executor] idle
+12-22 16:26:09.766 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.766 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.775 E/AndroidRuntime( 1841): FATAL EXCEPTION: lowpool[0]
+12-22 16:26:09.775 E/AndroidRuntime( 1841): Process: com.google.android.gms.persistent, PID: 1841
+12-22 16:26:09.775 E/AndroidRuntime( 1841): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.778 E/AndroidRuntime( 2217): FATAL EXCEPTION: GoogleApiHandler
+12-22 16:26:09.778 E/AndroidRuntime( 2217): Process: com.google.android.gms, PID: 2217
+12-22 16:26:09.778 E/AndroidRuntime( 2217): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:09.820 E/AndroidRuntime( 1841): FATAL EXCEPTION: lowpool[10]
+12-22 16:26:09.820 E/AndroidRuntime( 1841): Process: com.google.android.gms.persistent, PID: 1841
+12-22 16:26:09.820 E/AndroidRuntime( 1841): DeadSystemException: The system died; earlier logs will point to the root cause
+12-22 16:26:30.468 I/ActivityManager( 3482): Killing 5069:com.google.android.gm/u0a68 (adj 0): change com.google.android.gm
+12-22 16:26:31.826 I/ActivityManager( 3482): Killing 3980:com.android.cellbroadcastreceiver/u0a5 (adj 906): empty #17
+12-22 16:26:32.432 I/ActivityManager( 3482): Killing 4190:com.android.keychain/1000 (adj 906): empty #17
+12-22 16:26:34.013 I/ActivityManager( 3482): Killing 4224:com.google.android.apps.nexuslauncher:wallpaper_chooser/u0a23 (adj 906): empty #17
+12-22 16:26:34.632 I/ActivityManager( 3482): Killing 3759:com.android.settings/1000 (adj 906): empty #17
+12-22 16:26:35.742 I/ActivityManager( 3482): Killing 4802:com.google.android.gms.ui/u0a13 (adj 906): empty #17
+12-22 16:26:35.778 I/ActivityManager( 3482): Killing 4862:com.android.camera2/u0a36 (adj 906): empty #17
+12-22 16:26:39.550 I/ActivityManager( 3482): Killing 4888:com.android.contacts/u0a6 (adj 906): empty #17
+12-22 16:26:44.938 I/ActivityManager( 3482): Killing 4426:com.android.managedprovisioning/u0a21 (adj 906): empty #17
+12-22 16:26:46.201 I/ActivityManager( 3482): Killing 5296:com.google.android.videos/u0a71 (adj 900): change com.google.android.videos
+12-22 16:26:46.224 I/ActivityManager( 3482): Killing 4918:com.google.android.apps.maps/u0a58 (adj 902): change com.google.android.apps.maps
+12-22 16:26:46.282 I/ActivityManager( 3482): Killing 5379:com.google.android.youtube/u0a76 (adj 902): change com.google.android.youtube
+12-22 16:26:49.016 I/ActivityManager( 3482): Killing 3649:WebViewLoader-x86_64/1037 (adj -10000): kill all background except
+12-22 16:26:49.020 I/ActivityManager( 3482): Killing 3634:WebViewLoader-x86/1037 (adj -10000): kill all background except
+12-22 16:26:49.022 I/ActivityManager( 3482): Killing 5275:com.google.process.gapps/u0a48 (adj 902): kill all background except
+12-22 16:26:49.311 I/ActivityManager( 3482): Process com.google.android.apps.nexuslauncher (pid 4158) has died: fore TOP 
+12-22 16:26:49.667 I/ActivityManager( 3482): Killing 4993:com.google.android.apps.wallpaper/u0a72 (adj 906): empty #17
+12-22 16:26:51.576 I/ActivityManager( 3482): Killing 4033:com.google.android.deskclock/u0a67 (adj 906): empty #17
+12-22 16:26:53.370 I/ActivityManager( 3482): Killing 5175:com.android.chrome/u0a47 (adj 906): empty #17
+12-22 16:27:04.160 I/ActivityManager( 3482): Killing 5191:com.google.android.onetimeinitializer/u0a15 (adj 906): empty #17
+12-22 16:27:11.975 I/ActivityManager( 3482): Killing 5237:com.google.android.packageinstaller/u0a18 (adj 906): empty #17
+12-22 16:27:17.913 I/ActivityManager( 3482): Killing 5521:com.android.cellbroadcastreceiver/u0a5 (adj 906): empty #17
+12-22 16:27:19.845 I/ActivityManager( 3482): Killing 5980:com.google.android.ext.services/u0a14 (adj 906): empty #17
+12-22 16:27:21.001 I/ActivityManager( 3482): Killing 4486:android.process.acore/u0a1 (adj 906): empty #17
+12-22 16:27:21.331 D/AndroidRuntime( 6373): Calling main entry com.android.commands.pm.Pm
+12-22 16:27:21.353 I/AndroidRuntime( 6373): VM exiting with result code 1.
+12-22 16:27:21.331 D/AndroidRuntime( 6373): Calling main entry com.android.commands.pm.Pm
+12-22 16:27:21.353 I/AndroidRuntime( 6373): VM exiting with result code 1.
+12-22 16:27:24.599 D/AndroidRuntime( 6406): Calling main entry com.android.commands.monkey.Monkey
+12-22 16:27:24.621 I/ActivityManager( 3482): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.SplashActivity} from uid 0
+12-22 16:27:24.639 I/ActivityManager( 3482): Start proc 6416:br.com.redefrontier.launcher.debug/u0a77 for activity br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.SplashActivity
+12-22 16:27:24.649 I/AndroidRuntime( 6406): VM exiting with result code 0.
+12-22 16:27:25.364 I/MMKV    ( 6416): <MemoryFile.cpp:98::open> open fd[0x20], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier
+12-22 16:27:25.364 I/MMKV    ( 6416): <MemoryFile.cpp:203::mmap> mmap to address [0x7910351f3000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier]
+12-22 16:27:25.364 I/MMKV    ( 6416): <MemoryFile.cpp:98::open> open fd[0x23], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc
+12-22 16:27:25.364 I/MMKV    ( 6416): <MemoryFile.cpp:203::mmap> mmap to address [0x79103517b000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc]
+12-22 16:27:25.364 I/MMKV    ( 6416): <MMKV_IO.cpp:84::loadFromFile> loading [CobbleFrontier] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
+12-22 16:27:25.364 I/MMKV    ( 6416): <MMKV_IO.cpp:133::loadFromFile> loaded [CobbleFrontier] with 0 key-values
+12-22 16:27:25.365 I/MMKV    ( 6416): <MMKV_IO.cpp:515::writeActualSize> [CobbleFrontier] increase sequence to 1, crc 2411527467, actualSize 4
+12-22 16:27:26.152 I/ActivityManager( 3482): Displayed br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.SplashActivity: +1s523ms
+12-22 16:27:26.237 I/WindowManager( 3482): Screen frozen for +1s550ms due to Window{241fd4e u0 br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.SplashActivity}
+12-22 16:27:26.799 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.context.ContextsKt.readAssetFile(Contexts.kt:46)
+12-22 16:27:26.799 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity$loadAvailableAgreement$2$1.invokeSuspend(SplashActivity.kt:104)
+12-22 16:27:26.799 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity$loadAvailableAgreement$2$1.invoke(Unknown Source:8)
+12-22 16:27:26.799 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity$loadAvailableAgreement$2$1.invoke(Unknown Source:4)
+12-22 16:27:26.799 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity.loadAvailableAgreement(SplashActivity.kt:101)
+12-22 16:27:26.799 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity.access$loadAvailableAgreement(SplashActivity.kt:83)
+12-22 16:27:26.799 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity$onCreate$2$1.invokeSuspend(SplashActivity.kt:171)
+12-22 16:27:31.255 D/AndroidRuntime( 6517): Calling main entry com.android.commands.input.Input
+12-22 16:27:31.773 I/ActivityManager( 3482): Killing 4326:com.google.android.partnersetup/u0a17 (adj 906): empty #17
+12-22 16:27:33.519 I/ActivityManager( 3482): Killing 4961:com.google.android.apps.photos/u0a66 (adj 906): empty #17
+12-22 16:27:37.774 D/AndroidRuntime( 6582): Calling main entry com.android.commands.input.Input
+12-22 16:27:43.743 D/AndroidRuntime( 6637): Calling main entry com.android.commands.input.Input
+12-22 16:27:45.336 I/ActivityManager( 3482): START u0 {flg=0x24000000 cmp=br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.MainActivity} from uid 10077
+12-22 16:27:45.479 I/ActivityManager( 3482): Start proc 6652:br.com.redefrontier.launcher.debug:filemanager/u0a77 for service br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.filemanager.events.FileManagerEventService
+12-22 16:27:45.687 I/MMKV    ( 6652): <MemoryFile.cpp:98::open> open fd[0x20], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier
+12-22 16:27:45.687 I/MMKV    ( 6652): <MemoryFile.cpp:203::mmap> mmap to address [0x7910351f3000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier]
+12-22 16:27:45.687 I/MMKV    ( 6652): <MemoryFile.cpp:98::open> open fd[0x21], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc
+12-22 16:27:45.687 I/MMKV    ( 6652): <MemoryFile.cpp:203::mmap> mmap to address [0x79103517b000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc]
+12-22 16:27:45.687 I/MMKV    ( 6652): <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [CobbleFrontier] has flag [0]
+12-22 16:27:45.687 I/MMKV    ( 6652): <MMKV_IO.cpp:84::loadFromFile> loading [CobbleFrontier] with 92 actual size, file size 4096, InterProcess 1, meta info version:4
+12-22 16:27:45.687 I/MMKV    ( 6652): <MMKV_IO.cpp:89::loadFromFile> loading [CobbleFrontier] with crc 1227761952 sequence 1 version 4
+12-22 16:27:45.687 I/MMKV    ( 6652): <MMKV_IO.cpp:133::loadFromFile> loaded [CobbleFrontier] with 4 key-values
+12-22 16:27:45.833 I/zygote64( 6416): Compiler allocated 7MB to compile void com.movtery.zalithlauncher.frontier.FrontierHomeKt.Entrada(com.movtery.zalithlauncher.game.account.Account, boolean, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, androidx.compose.runtime.Composer, int)
+12-22 16:27:46.279 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.game.version.multiplayer.ServerRedirectKt.lookupRedirect(ServerRedirect.kt:48)
+12-22 16:27:46.279 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.game.version.multiplayer.ServerAddressResolverKt$resolve$2.invokeSuspend(ServerAddressResolver.kt:67)
+12-22 16:27:46.415 I/ActivityManager( 3482): Displayed br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.MainActivity: +1s71ms
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1.invokeSuspend$lambda$0(NetWorkUtils.kt:193)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1.invokeSuspend(NetWorkUtils.kt:190)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1.invoke(Unknown Source:8)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1.invoke(Unknown Source:4)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2.invokeSuspend(NetWorkUtils.kt:189)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2.invoke(Unknown Source:8)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2.invoke(Unknown Source:4)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt.fetchStringFromUrl(NetWorkUtils.kt:187)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.viewmodel.LauncherUpgradeViewModel$fetchRemoteData$2$1$1.invokeSuspend(LauncherUpgradeViewModel.kt:185)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.viewmodel.LauncherUpgradeViewModel$fetchRemoteData$2$1$1.invoke(Unknown Source:8)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.viewmodel.LauncherUpgradeViewModel$fetchRemoteData$2$1$1.invoke(Unknown Source:2)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorksKt$fetchJsonFromSources$2.invokeSuspend(NetWorks.kt:174)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorksKt$fetchJsonFromSources$2.invoke(Unknown Source:8)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorksKt$fetchJsonFromSources$2.invoke(Unknown Source:4)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.utils.network.NetWorksKt.fetchJsonFromSources(NetWorks.kt:168)
+12-22 16:27:46.877 W/AppLog  ( 6416): 	at com.movtery.zalithlauncher.viewmodel.LauncherUpgradeViewModel$fetchRemoteData$2.invokeSuspend(LauncherUpgradeViewModel.kt:184)
+12-22 16:27:51.222 I/ActivityManager( 3482): Killing 6063:com.android.keychain/1000 (adj 906): empty #17
+12-22 16:27:57.905 D/AndroidRuntime( 6774): Calling main entry com.android.commands.input.Input
+12-22 16:28:00.266 D/AndroidRuntime( 6801): Calling main entry com.android.commands.input.Input
+12-22 16:28:04.737 D/AndroidRuntime( 6842): Calling main entry com.android.commands.input.Input
+12-22 16:28:05.678 I/zygote64( 6416): Compiler allocated 5MB to compile void com.movtery.zalithlauncher.ui.screens.content.elements.CommonElementsKt.InstallingTaskItem(androidx.compose.ui.Modifier, com.movtery.zalithlauncher.ui.AndroidStringText, java.lang.Integer, com.movtery.zalithlauncher.coroutine.Task, androidx.compose.runtime.Composer, int, int)
+12-22 16:28:20.262 I/ActivityManager( 3482): Killing 6116:com.google.android.videos/u0a71 (adj 906): empty #17
+12-22 16:28:51.738 I/ActivityManager( 3482): Killing 6180:com.google.android.apps.maps/u0a58 (adj 906): empty #17
+12-22 16:28:52.801 I/ActivityManager( 3482): Killing 5822:com.google.android.youtube/u0a76 (adj 906): empty #17
+12-22 16:29:55.831 I/AppLog  ( 6416): [16:29:55.831] [GameJsonMerger/INFO] Start merge version json, output: /storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier, Minecraft: /data/user/0/br.com.redefrontier.launcher.debug/cache/temp_game/.minecraft/versions/1.21.1
+12-22 16:29:57.159 I/AppLog  ( 6416): [16:29:57.149] [VersionConfig/INFO] Saved version configuration: com.movtery.zalithlauncher.game.version.installed.VersionConfig@91d018b
+12-22 16:29:57.284 I/AppLog  ( 6416): [16:29:57.284] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/appleskin-fabric-mc1.21-3.0.6.jar
+12-22 16:29:57.285 I/AppLog  ( 6416): [16:29:57.284] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/architectury-13.0.12-fabric.jar
+12-22 16:29:57.293 I/AppLog  ( 6416): [16:29:57.292] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/accessories-fabric-1.1.0-beta.54+1.21.1.jar
+12-22 16:29:57.294 I/AppLog  ( 6416): [16:29:57.294] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/asymmetricbattles-fabric-1.5.4+1.21.1.jar
+12-22 16:29:57.718 I/AppLog  ( 6416): [16:29:57.717] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/BiomesOPlenty-fabric-1.21.1-x.x.x.x.jar
+12-22 16:29:57.911 I/AppLog  ( 6416): [16:29:57.910] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cardinal-components-api-6.1.3.jar
+12-22 16:29:57.933 I/AppLog  ( 6416): [16:29:57.933] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cloth-config-15.0.140-fabric.jar
+12-22 16:29:58.058 I/AppLog  ( 6416): [16:29:58.056] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobbleboss-6.0.0-fabric.jar
+12-22 16:29:58.303 I/AppLog  ( 6416): [16:29:58.302] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobblefrontier-client-0.33.0.jar
+12-22 16:29:58.398 I/AppLog  ( 6416): [16:29:58.397] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobblemon_ultrabeasts-fabric-4.2.jar
+12-22 16:29:59.543 I/AppLog  ( 6416): [16:29:59.543] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Cobblemon-fabric-1.8.4+1.21.1.jar
+12-22 16:30:00.167 I/AppLog  ( 6416): [16:30:00.165] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobblenav-fabric-2.4.4.jar
+12-22 16:30:00.992 I/AppLog  ( 6416): [16:30:00.992] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobblemonraiddens-fabric-0.14.4+1.21.1.jar
+12-22 16:30:01.579 I/AppLog  ( 6416): [16:30:01.578] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Cobbreeding-fabric-2.4.1.jar
+12-22 16:30:02.012 I/AppLog  ( 6416): [16:30:02.008] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Controlling-fabric-1.21.1-19.0.7.jar
+12-22 16:30:02.215 I/AppLog  ( 6416): [16:30:02.214] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar
+12-22 16:30:02.367 I/AppLog  ( 6416): [16:30:02.364] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/emi-1.1.24+1.21.1+fabric.jar
+12-22 16:30:02.822 I/AppLog  ( 6416): [16:30:02.821] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/entityculling-fabric-1.12.2-mc1.21.1.jar
+12-22 16:30:03.177 I/AppLog  ( 6416): [16:30:03.177] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/fabric-api-0.116.19+1.21.1.jar
+12-22 16:30:03.843 I/AppLog  ( 6416): [16:30:03.842] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar
+12-22 16:30:04.805 I/AppLog  ( 6416): [16:30:04.804] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/ferritecore-7.0.3-fabric.jar
+12-22 16:30:04.934 I/AppLog  ( 6416): [16:30:04.929] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar
+12-22 16:30:05.551 I/AppLog  ( 6416): [16:30:05.550] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/geckolib-fabric-1.21.1-4.9.6.jar
+12-22 16:30:06.091 I/AppLog  ( 6416): [16:30:06.090] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/GlitchCore-fabric-1.21.1-x.x.x.x.jar
+12-22 16:30:06.434 I/AppLog  ( 6416): [16:30:06.433] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar
+12-22 16:30:06.711 I/AppLog  ( 6416): [16:30:06.710] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/InventorySorter-1.9.0-1.21.jar
+12-22 16:30:06.935 I/AppLog  ( 6416): [16:30:06.933] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Jade-1.21.1-Fabric-15.10.6.jar
+12-22 16:30:07.483 I/AppLog  ( 6416): [16:30:07.482] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/lithium-fabric-0.15.4+mc1.21.1.jar
+12-22 16:30:08.012 I/AppLog  ( 6416): [16:30:08.012] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/lootr-fabric-1.21.1-x.x.x.x.jar
+12-22 16:30:08.606 I/AppLog  ( 6416): [16:30:08.605] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar
+12-22 16:30:08.812 I/AppLog  ( 6416): [16:30:08.810] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/modernfix-fabric-5.25.1+mc1.21.1.jar
+12-22 16:30:09.175 I/AppLog  ( 6416): [16:30:09.173] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/open-parties-and-claims-fabric-1.21.1-0.34.1.jar
+12-22 16:30:10.557 I/AppLog  ( 6416): [16:30:10.556] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/owo-lib-x.x.x.x+1.21.jar
+12-22 16:30:11.020 I/AppLog  ( 6416): [16:30:11.020] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/MouseTweaks-fabric-mc1.21-2.26.jar
+12-22 16:30:11.160 I/AppLog  ( 6416): [16:30:11.159] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/rctapi-fabric-1.21.1-0.16.2-beta.jar
+12-22 16:30:11.175 I/AppLog  ( 6416): [16:30:11.175] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/rctmod-fabric-1.21.1-0.19.2-beta.jar
+12-22 16:30:11.412 I/AppLog  ( 6416): [16:30:11.410] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Searchables-fabric-1.21.1-1.0.2.jar
+12-22 16:30:12.297 I/AppLog  ( 6416): [16:30:12.296] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/sodium-fabric-0.8.13+mc1.21.1.jar
+12-22 16:30:13.278 I/AppLog  ( 6416): [16:30:13.278] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/TerraBlender-fabric-1.21.1-x.x.x.x.jar
+12-22 16:30:13.546 I/AppLog  ( 6416): [16:30:13.546] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/travelersbackpack-fabric-1.21.1-10.1.40.jar
+12-22 16:30:14.605 I/AppLog  ( 6416): [16:30:14.604] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/voicechat-fabric-1.21.1-2.6.22.jar
+12-22 16:30:14.967 I/AppLog  ( 6416): [16:30:14.967] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/xaerominimap-fabric-1.21.1-26.6.0.jar
+12-22 16:30:16.302 I/AppLog  ( 6416): [16:30:16.301] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/xaeroworldmap-fabric-1.21.1-1.47.0.jar
+12-22 16:30:17.217 I/AppLog  ( 6416): [16:30:17.216] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/MouseTweaks.cfg
+12-22 16:30:17.857 I/AppLog  ( 6416): [16:30:17.856] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/accessories.json5
+12-22 16:30:17.893 I/AppLog  ( 6416): [16:30:17.890] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/appleskin.json5
+12-22 16:30:18.146 I/AppLog  ( 6416): [16:30:18.145] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/asymmetricbattles-common.yaml
+12-22 16:30:18.375 I/AppLog  ( 6416): [16:30:18.374] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-battle-check.toml
+12-22 16:30:18.492 I/AppLog  ( 6416): [16:30:18.491] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-capture.toml
+12-22 16:30:18.784 I/AppLog  ( 6416): [16:30:18.784] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-immune.toml
+12-22 16:30:19.025 I/AppLog  ( 6416): [16:30:19.024] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-level.toml
+12-22 16:30:19.027 I/AppLog  ( 6416): [16:30:19.027] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-music.toml
+12-22 16:30:19.230 I/AppLog  ( 6416): [16:30:19.228] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-penalty.toml
+12-22 16:30:19.260 I/AppLog  ( 6416): [16:30:19.259] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-reward.toml
+12-22 16:30:19.295 I/AppLog  ( 6416): [16:30:19.293] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-shield.toml
+12-22 16:30:19.469 I/AppLog  ( 6416): [16:30:19.466] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-spawn.toml
+12-22 16:30:19.501 I/AppLog  ( 6416): [16:30:19.500] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/pokemon-max-level.json
+12-22 16:30:19.646 I/AppLog  ( 6416): [16:30:19.646] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/player-level-limit.toml
+12-22 16:30:19.768 I/AppLog  ( 6416): [16:30:19.767] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemon/main.json
+12-22 16:30:19.826 I/AppLog  ( 6416): [16:30:19.824] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/blacklist.json5
+12-22 16:30:19.852 I/AppLog  ( 6416): [16:30:19.851] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/client.json5
+12-22 16:30:20.002 I/AppLog  ( 6416): [16:30:20.002] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/common.json5
+12-22 16:30:20.016 I/AppLog  ( 6416): [16:30:20.013] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/conditions.json5
+12-22 16:30:20.059 I/AppLog  ( 6416): [16:30:20.058] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_five.json5
+12-22 16:30:20.228 I/AppLog  ( 6416): [16:30:20.228] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_four.json5
+12-22 16:30:20.237 I/AppLog  ( 6416): [16:30:20.235] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/generator.json5
+12-22 16:30:20.244 I/AppLog  ( 6416): [16:30:20.239] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_one.json5
+12-22 16:30:20.395 I/AppLog  ( 6416): [16:30:20.393] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_seven.json5
+12-22 16:30:20.447 I/AppLog  ( 6416): [16:30:20.445] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_six.json5
+12-22 16:30:20.495 I/AppLog  ( 6416): [16:30:20.494] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_three.json5
+12-22 16:30:20.591 I/AppLog  ( 6416): [16:30:20.590] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_two.json5
+12-22 16:30:20.709 I/AppLog  ( 6416): [16:30:20.708] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblenav/client-config.json
+12-22 16:30:20.710 I/AppLog  ( 6416): [16:30:20.708] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblenav/server-config.json
+12-22 16:30:20.772 I/AppLog  ( 6416): [16:30:20.770] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/emi.css
+12-22 16:30:20.866 I/AppLog  ( 6416): [16:30:20.864] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/entityculling.json
+12-22 16:30:20.922 I/AppLog  ( 6416): [16:30:20.920] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbreeding/main.json
+12-22 16:30:21.056 I/AppLog  ( 6416): [16:30:21.055] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/ferritecore.mixin.properties
+12-22 16:30:21.097 I/AppLog  ( 6416): [16:30:21.096] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/forgeconfigapiport.toml
+12-22 16:30:21.256 I/AppLog  ( 6416): [16:30:21.255] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/fabric/indigo-renderer.properties
+12-22 16:30:21.314 I/AppLog  ( 6416): [16:30:21.314] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/immediatelyfast.json
+12-22 16:30:21.357 I/AppLog  ( 6416): [16:30:21.356] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/hide-blocks.json
+12-22 16:30:21.442 I/AppLog  ( 6416): [16:30:21.442] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/hide-entities.json
+12-22 16:30:21.521 I/AppLog  ( 6416): [16:30:21.520] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/jade.json
+12-22 16:30:21.561 I/AppLog  ( 6416): [16:30:21.560] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/plugins.json
+12-22 16:30:21.687 I/AppLog  ( 6416): [16:30:21.685] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/lithium.properties
+12-22 16:30:21.705 I/AppLog  ( 6416): [16:30:21.702] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/mega_showdown/config.json
+12-22 16:30:21.753 I/AppLog  ( 6416): [16:30:21.752] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/modernfix-mixins.properties
+12-22 16:30:21.883 I/AppLog  ( 6416): [16:30:21.876] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/rctmod-client.toml
+12-22 16:30:21.953 I/AppLog  ( 6416): [16:30:21.944] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/sort-order.json
+12-22 16:30:22.000 I/AppLog  ( 6416): [16:30:22.000] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/sodium-fingerprint.json
+12-22 16:30:22.130 I/AppLog  ( 6416): [16:30:22.129] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/sodium-options.json
+12-22 16:30:22.157 I/AppLog  ( 6416): [16:30:22.157] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/sodium-mixins.properties
+12-22 16:30:22.225 I/AppLog  ( 6416): [16:30:22.224] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/transition.json
+12-22 16:30:22.353 I/AppLog  ( 6416): [16:30:22.351] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/trender.json
+12-22 16:30:22.399 I/AppLog  ( 6416): [16:30:22.395] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/lib/common.cfg
+12-22 16:30:22.425 I/AppLog  ( 6416): [16:30:22.425] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/lib/client.cfg
+12-22 16:30:22.593 I/AppLog  ( 6416): [16:30:22.592] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/client.cfg
+12-22 16:30:22.601 I/AppLog  ( 6416): [16:30:22.601] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/lib/profiles/default.cfg
+12-22 16:30:22.634 I/AppLog  ( 6416): [16:30:22.633] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/common.cfg
+12-22 16:30:22.796 I/AppLog  ( 6416): [16:30:22.795] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/default_radar_categories_client.json
+12-22 16:30:22.808 I/AppLog  ( 6416): [16:30:22.807] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/default_radar_categories_server.json
+12-22 16:30:22.840 I/AppLog  ( 6416): [16:30:22.839] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/profiles/default.cfg
+12-22 16:30:23.027 I/AppLog  ( 6416): [16:30:23.026] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/profiles/info_display_config/default.cfg.txt
+12-22 16:30:23.044 I/AppLog  ( 6416): [16:30:23.043] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/server_profiles/default.cfg
+12-22 16:30:23.083 I/AppLog  ( 6416): [16:30:23.068] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/world-map/client.cfg
+12-22 16:30:23.247 I/AppLog  ( 6416): [16:30:23.246] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/world-map/common.cfg
+12-22 16:30:23.296 I/AppLog  ( 6416): [16:30:23.296] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/world-map/profiles/default.cfg
+12-22 16:30:23.418 I/AppLog  ( 6416): [16:30:23.415] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/resourcepacks/E19-Cobblemon-Minimap-Icons.zip
+12-22 16:30:23.427 I/AppLog  ( 6416): [16:30:23.418] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/world-map/server_profiles/default.cfg
+12-22 16:30:23.549 I/AppLog  ( 6416): [16:30:23.549] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaerohud.txt
+12-22 16:30:23.642 I/AppLog  ( 6416): [16:30:23.636] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/lib/server_profiles/default.cfg
+12-22 16:30:43.753 D/AppLog  ( 6416): [16:30:43.752] [VersionsManager/DEBUG] Initiated by FrontierViewModel: starting to refresh the version list.
+12-22 16:30:43.754 D/AppLog  ( 6416): [16:30:43.754] [CurrentGameInfo/DEBUG] Current version CobbleFrontier has been saved to the config file.
+12-22 16:30:43.755 D/AppLog  ( 6416): [16:30:43.754] [VersionsManager/DEBUG] Has attempted to save the current version: CobbleFrontier
+12-22 16:30:43.765 I/zygote64( 6416): Compiler allocated 7MB to compile kotlin.Unit com.movtery.zalithlauncher.frontier.FrontierHomeKt.FrontierHome$lambda$10(androidx.compose.runtime.MutableState, androidx.compose.runtime.State, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, androidx.compose.runtime.State, com.movtery.zalithlauncher.frontier.FrontierViewModel, androidx.compose.runtime.State, androidx.compose.runtime.State, kotlin.jvm.functions.Function0, boolean, androidx.compose.runtime.Composer, int)
+12-22 16:30:43.787 I/AppLog  ( 6416): [16:30:43.786] [VersionsManager/INFO] Identified and added version: CobbleFrontier, Path: (/storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier), Info: 1.21.1, Fabric - 0.20.1
+12-22 16:30:43.799 D/AppLog  ( 6416): [16:30:43.793] [VersionsManager/DEBUG] The current version is: CobbleFrontier
+12-22 16:30:43.808 I/zygote64( 6416): Compiler allocated 7MB to compile void com.movtery.zalithlauncher.frontier.FrontierHomeKt.Entrada(com.movtery.zalithlauncher.game.account.Account, boolean, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, androidx.compose.runtime.Composer, int)
+12-22 16:30:51.155 I/ActivityManager( 3482): Start proc 7630:br.com.redefrontier.launcher.debug:game/u0a77 for service br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.game.launch.GameService
+12-22 16:30:51.223 I/ActivityManager( 3482): START u0 {cmp=br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.VMActivity (has extras)} from uid 10077
+12-22 16:30:51.458 I/zygote64( 6416): Compiler allocated 5MB to compile void com.movtery.zalithlauncher.ui.screens.content.elements.LauncherElementsKt.LaunchGameOperation(android.app.Activity, com.movtery.zalithlauncher.viewmodel.EventViewModel, com.movtery.zalithlauncher.viewmodel.LaunchGameViewModel, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function3, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, androidx.compose.runtime.Composer, int, 
+12-22 16:30:51.770 I/MMKV    ( 7630): <MemoryFile.cpp:98::open> open fd[0x20], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier
+12-22 16:30:51.770 I/MMKV    ( 7630): <MemoryFile.cpp:203::mmap> mmap to address [0x7910351f3000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier]
+12-22 16:30:51.770 I/MMKV    ( 7630): <MemoryFile.cpp:98::open> open fd[0x21], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc
+12-22 16:30:51.771 I/MMKV    ( 7630): <MemoryFile.cpp:203::mmap> mmap to address [0x79103517b000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc]
+12-22 16:30:51.771 I/MMKV    ( 7630): <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [CobbleFrontier] has flag [0]
+12-22 16:30:51.771 I/MMKV    ( 7630): <MMKV_IO.cpp:84::loadFromFile> loading [CobbleFrontier] with 250 actual size, file size 4096, InterProcess 1, meta info version:4
+12-22 16:30:51.771 I/MMKV    ( 7630): <MMKV_IO.cpp:89::loadFromFile> loading [CobbleFrontier] with crc 3808646640 sequence 1 version 4
+12-22 16:30:51.771 I/MMKV    ( 7630): <MMKV_IO.cpp:133::loadFromFile> loaded [CobbleFrontier] with 10 key-values
+12-22 16:30:52.442 I/AppLog  ( 7630): [16:30:52.440] [VersionsManager/INFO] Identified and added version: CobbleFrontier, Path: (/storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier), Info: 1.21.1, Fabric - 0.20.1
+12-22 16:30:52.463 D/AppLog  ( 7630): [16:30:52.461] [VersionsManager/DEBUG] The current version is: CobbleFrontier
+12-22 16:30:53.027 I/ActivityManager( 3482): Killing 5026:com.google.android.configupdater/u0a4 (adj 906): empty #17
+12-22 16:30:53.699 I/ActivityManager( 3482): Displayed br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.VMActivity: +2s415ms
+12-22 16:30:54.031 I/ActivityManager( 3482): Killing 4710:com.google.android.calendar/u0a45 (adj 906): empty #17
+12-22 16:30:54.032 E/lowmemorykiller( 1437): Error writing /proc/4710/oom_score_adj; errno=22
+12-22 16:30:55.126 I/zygote64( 7630): Compiler allocated 7MB to compile kotlin.Unit com.movtery.zalithlauncher.ui.screens.game.GameScreenKt.GameScreen$lambda$10(com.movtery.zalithlauncher.ui.screens.game.GameViewModel, com.movtery.zalithlauncher.viewmodel.GamepadViewModel, boolean, boolean, android.content.Context, com.movtery.zalithlauncher.game.version.installed.Version, kotlin.jvm.functions.Function0, com.movtery.zalithlauncher.ui.screens.game.elements.LogState, kotlin.jvm.functions.Function1, com.movtery.zalithlauncher.viewmodel.EventViewModel, com.movtery.zalithlauncher.ui.screens.game.mu
+12-22 16:30:55.554 I/zygote64( 7630): JIT allocated 65KB for stack maps of void com.movtery.zalithlauncher.ui.control.mouse.SwitchableMouseLayoutKt.SwitchableMouseLayout-FJx814Q(androidx.compose.ui.Modifier, long, int, com.movtery.zalithlauncher.setting.enums.MouseControlMode, com.movtery.zalithlauncher.setting.enums.MouseTouchBlockMode, boolean, long, boolean, boolean, com.movtery.zalithlauncher.viewmodel.GamepadViewModel, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.f
+12-22 16:30:55.556 I/zygote64( 7630): Compiler allocated 13MB to compile void com.movtery.zalithlauncher.ui.control.mouse.SwitchableMouseLayoutKt.SwitchableMouseLayout-FJx814Q(androidx.compose.ui.Modifier, long, int, com.movtery.zalithlauncher.setting.enums.MouseControlMode, com.movtery.zalithlauncher.setting.enums.MouseTouchBlockMode, boolean, long, boolean, boolean, com.movtery.zalithlauncher.viewmodel.GamepadViewModel, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.fun
+12-22 16:32:17.746 D/openal  ( 7630): [ALSOFT] (II) Searching /storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier for *.mhr
+12-22 16:32:41.534 I/ActivityManager( 3482): Killing 5115:com.google.android.gm/u0a68 (adj 906): empty #17
+12-22 16:32:55.587 D/AndroidRuntime( 8073): Calling main entry com.android.commands.wm.Wm
+12-22 16:32:55.928 D/AndroidRuntime( 8083): Calling main entry com.android.commands.input.Input
+12-22 16:32:59.987 D/AndroidRuntime( 8098): Calling main entry com.android.commands.wm.Wm
+12-22 16:33:00.011 I/AndroidRuntime( 8098): NOTE: attach of thread 'Binder:8098_2' failed
+12-22 16:33:00.311 D/AndroidRuntime( 8108): Calling main entry com.android.commands.input.Input
+12-22 16:33:09.329 D/AndroidRuntime( 8156): Calling main entry com.android.commands.input.Input
+12-22 16:33:09.437 I/zygote64( 7630): Compiler allocated 6MB to compile void com.movtery.zalithlauncher.frontier.AtalhosKt.Atalhos(java.io.File, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, androidx.compose.runtime.Composer, int)
+12-22 16:33:14.855 D/AndroidRuntime( 8209): Calling main entry com.android.commands.input.Input
+12-22 16:33:19.772 D/AndroidRuntime( 8230): Calling main entry com.android.commands.wm.Wm
+12-22 16:33:19.798 I/AndroidRuntime( 8230): NOTE: attach of thread 'Binder:8230_1' failed
+12-22 16:33:20.083 D/AndroidRuntime( 8250): Calling main entry com.android.commands.input.Input
+12-22 16:33:24.865 D/AndroidRuntime( 8266): Calling main entry com.android.commands.wm.Wm
+12-22 16:33:25.155 D/AndroidRuntime( 8276): Calling main entry com.android.commands.input.Input
+12-22 16:33:25.338 I/zygote64( 7630): Compiler allocated 4MB to compile void com.movtery.zalithlauncher.ui.control.mouse.TouchInputKt.TouchpadLayout(androidx.compose.ui.Modifier, com.movtery.zalithlauncher.setting.enums.MouseControlMode, com.movtery.zalithlauncher.setting.enums.MouseTouchBlockMode, int, boolean, long, boolean, androidx.compose.ui.input.pointer.PointerIcon, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function1, 
+12-22 16:33:30.053 D/AndroidRuntime( 8295): Calling main entry com.android.commands.input.Input
+12-22 16:33:31.454 D/AndroidRuntime( 8305): Calling main entry com.android.commands.input.Input
+12-22 16:33:32.822 D/AndroidRuntime( 8315): Calling main entry com.android.commands.input.Input
+12-22 16:33:36.801 D/AndroidRuntime( 8330): Calling main entry com.android.commands.input.Input
+12-22 16:33:49.823 D/AndroidRuntime( 8350): Calling main entry com.android.commands.input.Input
+12-22 16:33:52.817 D/AndroidRuntime( 8367): Calling main entry com.android.commands.wm.Wm
+12-22 16:33:53.160 D/AndroidRuntime( 8377): Calling main entry com.android.commands.input.Input
+12-22 16:33:56.914 D/AndroidRuntime( 8392): Calling main entry com.android.commands.input.Input
+12-22 16:33:59.256 D/AndroidRuntime( 8403): Calling main entry com.android.commands.wm.Wm
+12-22 16:33:59.576 D/AndroidRuntime( 8413): Calling main entry com.android.commands.input.Input
+12-22 16:34:01.926 D/AndroidRuntime( 8423): Calling main entry com.android.commands.wm.Wm
+12-22 16:34:02.244 D/AndroidRuntime( 8433): Calling main entry com.android.commands.input.Input
+12-22 16:34:02.332 I/zygote64( 7630): Compiler allocated 5MB to compile java.lang.Object com.movtery.zalithlauncher.ui.control.mouse.TouchInputKt$TouchpadLayout$14$1$1$1.invokeSuspend(java.lang.Object)

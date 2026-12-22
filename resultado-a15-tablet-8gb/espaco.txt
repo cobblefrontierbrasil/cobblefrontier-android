@@ -1,0 +1,7 @@
+60K	/sdcard/Android/data/br.com.redefrontier.launcher.debug/files/control_layouts
+592K	/sdcard/Android/data/br.com.redefrontier.launcher.debug/files/logs
+Filesystem       Size Used Avail Use% Mounted on
+/dev/block/dm-46  12G 2.9G  8.6G  26% /mnt/pass_through/0/emulated
+MemTotal:        7538536 kB
+MemFree:          326120 kB
+MemAvailable:    1454400 kB

@@ -1,0 +1,29 @@
+[   0s] abrindo: elapsed time=32ms (0ms mobile, 0ms wifi, 32ms not connected)
+[   9s] tela: Visualização em tela cheia | Para sair, deslize de cima para baixo na tela | Entendi
+[  10s] toquei em Entendi
+[  20s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Desempacotando lib/jfr/default.jfc | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Desempacotando lib/fonts/LucidaBrightDemiItalic.ttf | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | Desempacotando legal/java.desktop/jpeg.md | Internal-8 | Ambiente Java 8 (necessário para Minecraft 1.16 e ve
+[  21s] toquei em Instalar
+[  27s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Desempacotando lib/modules | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Desempacotando lib/modules | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | Desempacotando lib/ct.sym | Internal-8 | Ambiente Java 8 (necessário para Minecraft 1.16 e versões anteriores) | Desempacotando lib/rt.jar.pac
+[  28s] toquei em Instalar
+[  35s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Desempacotando lib/modules | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Desempacotando lib/modules | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | Desempacotando lib/modules | Internal-8 | Ambiente Java 8 (necessário para Minecraft 1.16 e versões anteriores) | Desempacotando ./lib/amd64/s
+[  35s] toquei em Instalar
+[  42s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Desempacotando ./lib/server/libjvm.so | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Desempacotando ./lib/libfontmanager.so | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | Desempacotando lib/modules | Internal-8 | Ambiente Java 8 (necessário para Minecraft 1.16 e versões anteriores) | Desem
+[  43s] toquei em Instalar
+[  49s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | Desempacotando ./lib/libmlib_image.so | Internal-8 | Ambiente Java 8 (necessário para Minecraft 1.16 e versões anteriores) | JNA | Permite que o Minecraft chame diretamente funções de baixo nível do O
+[  49s] toquei em Instalar
+[  55s] tela: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  66s] inicio: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  87s] tela: Você está nos dados móveis | O jogo precisa baixar cerca de 1,15 GB. É melhor usar o Wi-Fi. | Baixar mesmo assim | Cancelar
+[  88s] toquei em Baixar mesmo assim
+[ 119s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(3948/3955, 860,67 MB/871,69 MB) | 31,07 MB/s | 98% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 145s] tela: Iniciar o jogo | Verificando o ambiente do jogo | Preparando verificações | Iniciar o jogo | Cancelar
+[ 151s] o jogo abriu (VMActivity)
+[ 226s] entrou no servidor
+[ 248s] atalhos: Botões e atalhos | Toque no que você quer ter na tela. Toque de novo para tirar. | Mover botões | Pronto | Pokémon | Poké | Time | Subir | Descer | Ver time | Olhar | Aceitar | Recusar | Jogo | Celular | Diário | Mapa | Marcar | Mochila | Itens | Microfone | Voz | Chat | Online | Soltar | Mão | Câmera | Correr | Acessórios | Sem painel | Teclado | Comandos | Cidade | Casa | GTS | Lobby | Outro com
+[ 310s] memoria: TOTAL PSS: 4165971 TOTAL RSS: 4318036 TOTAL SWAP (KB): 0
+[ 310s] botões testados
+[ 310s] PASSOU
+codigo do roteiro: 0

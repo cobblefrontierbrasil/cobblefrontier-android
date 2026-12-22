@@ -1,0 +1,15 @@
+[   1s] abrindo: : elapsed time=6ms (0ms mobile, 0ms wifi, 6ms not connected)
+[   6s] tela: Visualização em tela cheia | Para sair, deslize de cima para baixo. | ENTENDI
+[   7s] toquei em ENTENDI
+[  15s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Internal-25 | O Launcher está extraindo esses arquivos. Assim que terminar, ele entrará automaticamente na tela principal. Aguarde pacientemente | Instalar
+[  15s] toquei em Instalar
+[  21s] tela: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  29s] inicio: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  63s] tela: 
+[ 149s] o jogo abriu (VMActivity)
+[ 190s] entrou no servidor
+[ 218s] atalhos: 
+[ 229s] FALHOU: a tela de atalhos não abriu
+codigo do roteiro: 1

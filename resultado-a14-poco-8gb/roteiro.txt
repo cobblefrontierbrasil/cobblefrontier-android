@@ -1,0 +1,30 @@
+[   0s] abrindo: elapsed time=89ms (0ms mobile, 0ms wifi, 89ms not connected)
+[   7s] tela: Visualização em tela cheia | Para sair, deslize de cima para baixo. | Entendi
+[   8s] toquei em Entendi
+[  14s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Desempacotando lib/modules | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Desempacotando lib/modules | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | O Launcher está extraindo esses arquivos. Assim que terminar, ele entrará automaticamente na tela principal. Aguarde pacientemente | Instalar
+[  15s] toquei em Instalar
+[  21s] toquei em Instalar
+[  28s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | Desempacotando lib/modules | O Launcher está extraindo esses arquivos. Assim que terminar, ele entrará automaticamente na tela principal. Aguarde pacientemente | Instalar
+[  28s] toquei em Instalar
+[  35s] tela: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  44s] inicio: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  62s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(85/3955, 66,50 MB/871,69 MB) | 9,21 MB/s | 7% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[  87s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(2674/3955, 208,77 MB/871,69 MB) | 3,37 MB/s | 24% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 118s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(3898/3955, 495,48 MB/871,69 MB) | 8,15 MB/s | 56% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 148s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(3948/3955, 854,57 MB/871,69 MB) | 7,37 MB/s | 98% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 179s] tela: Preparando o CobbleFrontier | Modpack CobbleFrontier 1.2.10 | 277,36 MB de 280,35 MB | 9,12 MB/s | 98% | Cancelar
+[ 185s] o jogo abriu (VMActivity)
+[ 232s] entrou no servidor
+[ 252s] atalhos: Botões e atalhos | Toque no que você quer ter na tela. Toque de novo para tirar. | Mover botões | Pronto | Pokémon | Poké | Time | Subir | Descer | Ver time | Olhar | Aceitar | Recusar | Jogo | Celular | Diário | Mapa | Marcar | Mochila | Itens | Microfone | Voz | Chat | Online | Soltar | Mão | Câmera | Correr | Acessórios | Sem painel | Teclado
+[ 303s] memoria: TOTAL PSS: 4162096 TOTAL RSS: 4297652 TOTAL SWAP (KB): 0
+[ 303s] botões testados
+[ 303s] derrubando o jogo de propósito
+[ 417s] outro modo gráfico: ▷ Renderer: MobileGlues [16:33:04] [Render thread/INFO]: OpenGL Renderer: Android Emulator OpenGL ES Translator (Google SwiftShader) | OpenGL ES 3.0 (SFPEW 26.11-dev) [16:33:28] [Render thread/WARN]: Time from main menu to in-game was 10.854202 seconds
+[ 417s] PASSOU
+codigo do roteiro: 0

@@ -1,0 +1,332 @@
+12-22 16:25:36.327 I/lowmemorykiller(  193): Using psi monitors for memory pressure detection
+12-22 16:25:36.328 I/lowmemorykiller(  193): Process polling is supported
+12-22 16:25:40.804 D/AndroidRuntime(  350): >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-22 16:25:52.723 I/lowmemorykiller(  193): lmkd data connection established
+12-22 16:26:50.366 D/AndroidRuntime( 7170): Calling main entry com.android.commands.monkey.Monkey
+12-22 16:26:50.386 I/ActivityTaskManager( 2496): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.SplashActivity} from uid 0
+12-22 16:26:50.457 I/ActivityManager( 2496): Start proc 7190:br.com.redefrontier.launcher.debug/u0a145 for pre-top-activity {br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.SplashActivity}
+12-22 16:26:50.457 I/AndroidRuntime( 7170): VM exiting with result code 0.
+12-22 16:26:52.797 I/MMKV    ( 7190): <MemoryFile.cpp:98::open> open fd[0x2e], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier
+12-22 16:26:52.797 I/MMKV    ( 7190): <MemoryFile.cpp:203::mmap> mmap to address [0x7bfc908ac000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier]
+12-22 16:26:52.797 I/MMKV    ( 7190): <MemoryFile.cpp:98::open> open fd[0x3c], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc
+12-22 16:26:52.798 I/MMKV    ( 7190): <MemoryFile.cpp:203::mmap> mmap to address [0x7bfc90746000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc]
+12-22 16:26:52.798 I/MMKV    ( 7190): <MMKV_IO.cpp:84::loadFromFile> loading [CobbleFrontier] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
+12-22 16:26:52.798 I/MMKV    ( 7190): <MMKV_IO.cpp:133::loadFromFile> loaded [CobbleFrontier] with 0 key-values
+12-22 16:26:52.801 I/MMKV    ( 7190): <MMKV_IO.cpp:515::writeActualSize> [CobbleFrontier] increase sequence to 1, crc 277390515, actualSize 4
+12-22 16:26:53.852 I/ActivityTaskManager( 2496): Displayed br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.SplashActivity: +3s459ms
+12-22 16:26:55.398 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.context.ContextsKt.readAssetFile(Contexts.kt:46)
+12-22 16:26:55.398 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity$loadAvailableAgreement$2$1.invokeSuspend(SplashActivity.kt:104)
+12-22 16:26:55.398 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity$loadAvailableAgreement$2$1.invoke(Unknown Source:8)
+12-22 16:26:55.398 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity$loadAvailableAgreement$2$1.invoke(Unknown Source:4)
+12-22 16:26:55.398 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity.loadAvailableAgreement(SplashActivity.kt:101)
+12-22 16:26:55.398 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity.access$loadAvailableAgreement(SplashActivity.kt:83)
+12-22 16:26:55.398 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.ui.activities.SplashActivity$onCreate$2$1.invokeSuspend(SplashActivity.kt:171)
+12-22 16:26:56.679 I/ActivityManager( 2496): Killing 6031:com.android.chrome/u0a117 (adj 945): empty #17
+12-22 16:27:04.629 I/ActivityManager( 2496): Killing 6173:com.google.android.onetimeinitializer/u0a89 (adj 975): empty #17
+12-22 16:27:05.224 I/ActivityManager( 2496): Killing 6252:com.google.android.projection.gearhead:shared/u0a99 (adj 975): empty #17
+12-22 16:27:05.815 I/AndroidRuntime( 7521): VM exiting with result code 0, cleanup skipped.
+12-22 16:27:05.906 I/ActivityManager( 2496): Process com.google.android.apps.maps:server_recovery_process (pid 7521) has died: cch+15 CEM 
+12-22 16:27:07.184 I/lowmemorykiller(  193): lmkd data connection established
+12-22 16:27:07.219 I/lowmemorykiller(  193): Using psi monitors for memory pressure detection
+12-22 16:27:07.219 I/lowmemorykiller(  193): Properties reinitilized
+12-22 16:27:07.219 I/lowmemorykiller( 7613): lmkd updated properties successfully
+12-22 16:27:07.220 I/lowmemorykiller(  193): lmkd data connection dropped
+12-22 16:27:07.220 I/lowmemorykiller(  193): closing lmkd data connection
+12-22 16:27:10.736 I/ActivityManager( 2496): Killing 6318:com.google.android.youtube/u0a124 (adj 965): empty #17
+12-22 16:27:11.475 I/ActivityManager( 2496): Killing 6654:com.android.providers.calendar/u0a58 (adj 985): empty #17
+12-22 16:27:26.740 I/ActivityTaskManager( 2496): START u0 {flg=0x24000000 cmp=br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.MainActivity} from uid 10145
+12-22 16:27:26.743 I/ActivityManager( 2496): Killing 4548:android.process.media/u0a62 (adj 975): empty #17
+12-22 16:27:27.117 I/ActivityManager( 2496): Start proc 8130:br.com.redefrontier.launcher.debug:filemanager/u0a145 for service {br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.filemanager.events.FileManagerEventService}
+12-22 16:27:28.272 I/ActivityTaskManager( 2496): Displayed br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.MainActivity: +1s531ms
+12-22 16:27:28.577 W/InputManager-JNI( 2496): Input channel object 'ef52e9e br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.SplashActivity (client)' was disposed without first being removed with the input manager!
+12-22 16:27:28.746 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.version.multiplayer.ServerRedirectKt.lookupRedirect(ServerRedirect.kt:48)
+12-22 16:27:28.746 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.version.multiplayer.ServerAddressResolverKt$resolve$2.invokeSuspend(ServerAddressResolver.kt:67)
+12-22 16:27:28.952 I/MMKV    ( 8130): <MemoryFile.cpp:98::open> open fd[0x3c], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier
+12-22 16:27:28.952 I/MMKV    ( 8130): <MemoryFile.cpp:203::mmap> mmap to address [0x7bfc90746000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier]
+12-22 16:27:28.952 I/MMKV    ( 8130): <MemoryFile.cpp:98::open> open fd[0x3d], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc
+12-22 16:27:28.952 I/MMKV    ( 8130): <MemoryFile.cpp:203::mmap> mmap to address [0x7bfc90440000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc]
+12-22 16:27:28.952 I/MMKV    ( 8130): <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [CobbleFrontier] has flag [0]
+12-22 16:27:28.952 I/MMKV    ( 8130): <MMKV_IO.cpp:84::loadFromFile> loading [CobbleFrontier] with 92 actual size, file size 4096, InterProcess 1, meta info version:4
+12-22 16:27:28.952 I/MMKV    ( 8130): <MMKV_IO.cpp:89::loadFromFile> loading [CobbleFrontier] with crc 4282159916 sequence 1 version 4
+12-22 16:27:28.952 I/MMKV    ( 8130): <MMKV_IO.cpp:133::loadFromFile> loaded [CobbleFrontier] with 4 key-values
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1.invokeSuspend$lambda$0(NetWorkUtils.kt:193)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1.invokeSuspend(NetWorkUtils.kt:190)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1.invoke(Unknown Source:8)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2$1.invoke(Unknown Source:4)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2.invokeSuspend(NetWorkUtils.kt:189)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2.invoke(Unknown Source:8)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt$fetchStringFromUrl$2.invoke(Unknown Source:4)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorkUtilsKt.fetchStringFromUrl(NetWorkUtils.kt:187)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.viewmodel.LauncherUpgradeViewModel$fetchRemoteData$2$1$1.invokeSuspend(LauncherUpgradeViewModel.kt:185)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.viewmodel.LauncherUpgradeViewModel$fetchRemoteData$2$1$1.invoke(Unknown Source:8)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.viewmodel.LauncherUpgradeViewModel$fetchRemoteData$2$1$1.invoke(Unknown Source:2)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorksKt$fetchJsonFromSources$2.invokeSuspend(NetWorks.kt:174)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorksKt$fetchJsonFromSources$2.invoke(Unknown Source:8)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorksKt$fetchJsonFromSources$2.invoke(Unknown Source:4)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.utils.network.NetWorksKt.fetchJsonFromSources(NetWorks.kt:168)
+12-22 16:27:29.354 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.viewmodel.LauncherUpgradeViewModel$fetchRemoteData$2.invokeSuspend(LauncherUpgradeViewModel.kt:184)
+12-22 16:27:43.619 D/ContentCapturePerUserService( 2496): Notified activity assist data for activity: Token{9e8f25c ActivityRecord{19f12eb u0 br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.MainActivity t11}} without a session Id
+12-22 16:27:51.573 I/ActivityManager( 2496): Killing 6193:com.google.android.packageinstaller/u0a59 (adj 965): empty #17
+12-22 16:27:53.438 I/ActivityManager( 2496): Killing 6210:com.google.android.partnersetup/u0a95 (adj 975): empty #17
+12-22 16:28:01.503 I/ActivityManager( 2496): Killing 6369:com.android.settings/1000 (adj 975): empty #17
+12-22 16:28:01.559 I/ActivityManager( 2496): Killing 7565:com.google.android.apps.maps:server_recovery_process/u0a113 (adj 985): empty #17
+12-22 16:28:01.560 I/ActivityManager( 2496): Killing 4075:com.google.android.gms.unstable/u0a100 (adj 985): empty #18
+12-22 16:28:03.527 I/ActivityManager( 2496): Killing 6536:com.google.android.apps.maps/u0a113 (adj 975): empty #17
+12-22 16:28:09.943 I/ActivityManager( 2496): Killing 2960:com.google.android.apps.wellbeing/u0a97 (adj 975): empty #17
+12-22 16:28:10.712 I/ActivityManager( 2496): Killing 7641:com.google.android.apps.youtube.music/u0a109 (adj 975): empty #17
+12-22 16:28:11.162 I/ActivityManager( 2496): Killing 6295:com.google.android.setupwizard/u0a92 (adj 975): empty #17
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:397)
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:28:11.569 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:397)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:28:11.608 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:397)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:28:11.767 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:397)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:28:11.894 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:397)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:28:12.271 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:397)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:28:12.363 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:397)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:28:12.405 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.transfer(Fetcher.kt:496)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:457)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:28:12.502 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:28:16.948 I/ActivityManager( 2496): Killing 6271:com.google.android.settings.intelligence/u0a90 (adj 975): empty #17
+12-22 16:28:17.001 I/ActivityManager( 2496): Killing 6749:com.google.android.googlequicksearchbox/u0a102 (adj 985): empty #17
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.transfer(Fetcher.kt:496)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:457)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:29:14.869 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.attempt(Fetcher.kt:397)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate$lambda$0(Fetcher.kt:342)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher$$ExternalSyntheticLambda2.invoke(D8$$SyntheticClass:0)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadCandidate(Fetcher.kt:341)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile(Fetcher.kt:231)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.Fetcher.downloadFile$default(Fetcher.kt:210)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.FileDownloader.download(FileDownloader.kt:30)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.runOne(BatchDownloader.kt:164)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader.access$runOne(BatchDownloader.kt:53)
+12-22 16:29:35.303 W/AppLog  ( 7190): 	at com.movtery.zalithlauncher.game.download.engine.BatchDownloader$run$3$fileJobs$1$1.invokeSuspend(BatchDownloader.kt:110)
+12-22 16:30:18.224 I/AppLog  ( 7190): [16:30:18.219] [GameJsonMerger/INFO] Start merge version json, output: /storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier, Minecraft: /data/user/0/br.com.redefrontier.launcher.debug/cache/temp_game/.minecraft/versions/1.21.1
+12-22 16:30:18.437 I/AppLog  ( 7190): [16:30:18.431] [VersionConfig/INFO] Saved version configuration: com.movtery.zalithlauncher.game.version.installed.VersionConfig@4291552
+12-22 16:30:18.442 I/AppLog  ( 7190): [16:30:18.442] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/appleskin-fabric-mc1.21-3.0.6.jar
+12-22 16:30:18.447 I/AppLog  ( 7190): [16:30:18.444] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/architectury-13.0.12-fabric.jar
+12-22 16:30:18.449 I/AppLog  ( 7190): [16:30:18.448] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/accessories-fabric-1.1.0-beta.54+1.21.1.jar
+12-22 16:30:18.452 I/AppLog  ( 7190): [16:30:18.451] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/asymmetricbattles-fabric-1.5.4+1.21.1.jar
+12-22 16:30:18.718 I/AppLog  ( 7190): [16:30:18.717] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/BiomesOPlenty-fabric-1.21.1-x.x.x.x.jar
+12-22 16:30:19.291 I/AppLog  ( 7190): [16:30:19.284] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cardinal-components-api-6.1.3.jar
+12-22 16:30:19.397 I/AppLog  ( 7190): [16:30:19.372] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cloth-config-15.0.140-fabric.jar
+12-22 16:30:19.475 I/AppLog  ( 7190): [16:30:19.470] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobbleboss-6.0.0-fabric.jar
+12-22 16:30:19.487 I/AppLog  ( 7190): [16:30:19.472] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobblefrontier-client-0.33.0.jar
+12-22 16:30:19.855 I/AppLog  ( 7190): [16:30:19.840] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobblemon_ultrabeasts-fabric-4.2.jar
+12-22 16:30:19.901 I/AppLog  ( 7190): [16:30:19.893] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Cobblemon-fabric-1.8.4+1.21.1.jar
+12-22 16:30:21.334 I/AppLog  ( 7190): [16:30:21.328] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobblemonraiddens-fabric-0.14.4+1.21.1.jar
+12-22 16:30:22.065 I/AppLog  ( 7190): [16:30:22.058] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cobblenav-fabric-2.4.4.jar
+12-22 16:30:22.744 I/AppLog  ( 7190): [16:30:22.733] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Cobbreeding-fabric-2.4.1.jar
+12-22 16:30:22.885 I/AppLog  ( 7190): [16:30:22.884] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Controlling-fabric-1.21.1-19.0.7.jar
+12-22 16:30:23.072 I/AppLog  ( 7190): [16:30:23.062] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar
+12-22 16:30:23.160 I/AppLog  ( 7190): [16:30:23.149] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/emi-1.1.24+1.21.1+fabric.jar
+12-22 16:30:23.180 I/AppLog  ( 7190): [16:30:23.175] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/fabric-api-0.116.19+1.21.1.jar
+12-22 16:30:23.702 I/AppLog  ( 7190): [16:30:23.699] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/entityculling-fabric-1.12.2-mc1.21.1.jar
+12-22 16:30:24.497 I/AppLog  ( 7190): [16:30:24.495] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar
+12-22 16:30:24.944 I/AppLog  ( 7190): [16:30:24.939] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/ferritecore-7.0.3-fabric.jar
+12-22 16:30:25.097 I/AppLog  ( 7190): [16:30:25.097] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar
+12-22 16:30:25.503 I/AppLog  ( 7190): [16:30:25.499] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/geckolib-fabric-1.21.1-4.9.6.jar
+12-22 16:30:26.171 I/AppLog  ( 7190): [16:30:26.168] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar
+12-22 16:30:26.427 I/AppLog  ( 7190): [16:30:26.422] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/GlitchCore-fabric-1.21.1-x.x.x.x.jar
+12-22 16:30:26.686 I/AppLog  ( 7190): [16:30:26.684] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/InventorySorter-1.9.0-1.21.jar
+12-22 16:30:27.242 I/AppLog  ( 7190): [16:30:27.241] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/lithium-fabric-0.15.4+mc1.21.1.jar
+12-22 16:30:28.210 I/AppLog  ( 7190): [16:30:28.202] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/lootr-fabric-1.21.1-x.x.x.x.jar
+12-22 16:30:29.305 I/AppLog  ( 7190): [16:30:29.304] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Jade-1.21.1-Fabric-15.10.6.jar
+12-22 16:30:30.145 I/AppLog  ( 7190): [16:30:30.144] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/modernfix-fabric-5.25.1+mc1.21.1.jar
+12-22 16:30:30.692 I/AppLog  ( 7190): [16:30:30.691] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/MouseTweaks-fabric-mc1.21-2.26.jar
+12-22 16:30:30.704 I/AppLog  ( 7190): [16:30:30.703] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/open-parties-and-claims-fabric-1.21.1-0.34.1.jar
+12-22 16:30:30.906 I/AppLog  ( 7190): [16:30:30.903] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar
+12-22 16:30:32.171 I/AppLog  ( 7190): [16:30:32.170] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/owo-lib-x.x.x.x+1.21.jar
+12-22 16:30:33.265 I/AppLog  ( 7190): [16:30:33.264] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/rctapi-fabric-1.21.1-0.16.2-beta.jar
+12-22 16:30:33.792 I/AppLog  ( 7190): [16:30:33.789] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/sodium-fabric-0.8.13+mc1.21.1.jar
+12-22 16:30:35.497 I/AppLog  ( 7190): [16:30:35.494] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/travelersbackpack-fabric-1.21.1-10.1.40.jar
+12-22 16:30:37.120 I/AppLog  ( 7190): [16:30:37.118] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/rctmod-fabric-1.21.1-0.19.2-beta.jar
+12-22 16:30:41.469 I/AppLog  ( 7190): [16:30:41.466] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/voicechat-fabric-1.21.1-2.6.22.jar
+12-22 16:30:43.416 I/AppLog  ( 7190): [16:30:43.414] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/xaerominimap-fabric-1.21.1-26.6.0.jar
+12-22 16:30:45.733 I/AppLog  ( 7190): [16:30:45.732] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/xaeroworldmap-fabric-1.21.1-1.47.0.jar
+12-22 16:30:46.619 I/AppLog  ( 7190): [16:30:46.611] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/Searchables-fabric-1.21.1-1.0.2.jar
+12-22 16:30:46.788 I/AppLog  ( 7190): [16:30:46.786] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/fabricmods/required/TerraBlender-fabric-1.21.1-x.x.x.x.jar
+12-22 16:30:47.115 I/AppLog  ( 7190): [16:30:47.114] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/MouseTweaks.cfg
+12-22 16:30:47.172 I/AppLog  ( 7190): [16:30:47.168] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-music.toml
+12-22 16:30:47.363 I/AppLog  ( 7190): [16:30:47.362] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-penalty.toml
+12-22 16:30:47.570 I/AppLog  ( 7190): [16:30:47.567] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-reward.toml
+12-22 16:30:47.821 I/AppLog  ( 7190): [16:30:47.816] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/accessories.json5
+12-22 16:30:47.859 I/AppLog  ( 7190): [16:30:47.857] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-shield.toml
+12-22 16:30:48.085 I/AppLog  ( 7190): [16:30:48.082] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-spawn.toml
+12-22 16:30:48.150 I/AppLog  ( 7190): [16:30:48.147] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/player-level-limit.toml
+12-22 16:30:48.260 I/AppLog  ( 7190): [16:30:48.258] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/pokemon-max-level.json
+12-22 16:30:48.340 I/AppLog  ( 7190): [16:30:48.329] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemon/main.json
+12-22 16:30:48.447 I/AppLog  ( 7190): [16:30:48.446] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/common.json5
+12-22 16:30:48.582 I/AppLog  ( 7190): [16:30:48.578] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/conditions.json5
+12-22 16:30:48.659 I/AppLog  ( 7190): [16:30:48.657] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/generator.json5
+12-22 16:30:48.790 I/AppLog  ( 7190): [16:30:48.788] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/appleskin.json5
+12-22 16:30:48.842 I/AppLog  ( 7190): [16:30:48.840] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_five.json5
+12-22 16:30:48.983 I/AppLog  ( 7190): [16:30:48.982] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_four.json5
+12-22 16:30:49.058 I/AppLog  ( 7190): [16:30:49.015] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_one.json5
+12-22 16:30:49.224 I/AppLog  ( 7190): [16:30:49.222] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-immune.toml
+12-22 16:30:49.247 I/AppLog  ( 7190): [16:30:49.234] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_six.json5
+12-22 16:30:49.413 I/AppLog  ( 7190): [16:30:49.408] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblenav/client-config.json
+12-22 16:30:49.423 I/AppLog  ( 7190): [16:30:49.422] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_two.json5
+12-22 16:30:49.442 I/AppLog  ( 7190): [16:30:49.441] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_three.json5
+12-22 16:30:49.614 I/AppLog  ( 7190): [16:30:49.613] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/client.json5
+12-22 16:30:49.626 I/AppLog  ( 7190): [16:30:49.622] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblenav/server-config.json
+12-22 16:30:49.639 I/AppLog  ( 7190): [16:30:49.635] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbreeding/main.json
+12-22 16:30:49.812 I/AppLog  ( 7190): [16:30:49.808] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/emi.css
+12-22 16:30:49.823 I/AppLog  ( 7190): [16:30:49.813] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/entityculling.json
+12-22 16:30:49.826 I/AppLog  ( 7190): [16:30:49.824] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/fabric/indigo-renderer.properties
+12-22 16:30:49.855 I/AppLog  ( 7190): [16:30:49.854] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/ferritecore.mixin.properties
+12-22 16:30:50.052 I/AppLog  ( 7190): [16:30:50.021] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/forgeconfigapiport.toml
+12-22 16:30:50.067 I/AppLog  ( 7190): [16:30:50.048] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/immediatelyfast.json
+12-22 16:30:50.117 I/AppLog  ( 7190): [16:30:50.061] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/hide-blocks.json
+12-22 16:30:50.275 I/AppLog  ( 7190): [16:30:50.227] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/hide-entities.json
+12-22 16:30:50.362 I/AppLog  ( 7190): [16:30:50.347] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/jade.json
+12-22 16:30:50.373 I/AppLog  ( 7190): [16:30:50.371] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/plugins.json
+12-22 16:30:50.439 I/AppLog  ( 7190): [16:30:50.437] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/jade/sort-order.json
+12-22 16:30:50.541 I/AppLog  ( 7190): [16:30:50.538] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/lithium.properties
+12-22 16:30:50.649 I/AppLog  ( 7190): [16:30:50.644] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/mega_showdown/config.json
+12-22 16:30:50.702 I/AppLog  ( 7190): [16:30:50.697] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/modernfix-mixins.properties
+12-22 16:30:50.836 I/AppLog  ( 7190): [16:30:50.831] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/rctmod-client.toml
+12-22 16:30:50.894 I/AppLog  ( 7190): [16:30:50.892] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/sodium-fingerprint.json
+12-22 16:30:51.049 I/AppLog  ( 7190): [16:30:51.040] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/sodium-mixins.properties
+12-22 16:30:51.090 I/AppLog  ( 7190): [16:30:51.088] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/sodium-options.json
+12-22 16:30:51.174 I/AppLog  ( 7190): [16:30:51.173] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/tier_seven.json5
+12-22 16:30:51.271 I/AppLog  ( 7190): [16:30:51.257] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/asymmetricbattles-common.yaml
+12-22 16:30:51.278 I/AppLog  ( 7190): [16:30:51.276] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-battle-check.toml
+12-22 16:30:51.370 I/AppLog  ( 7190): [16:30:51.368] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-capture.toml
+12-22 16:30:51.454 I/AppLog  ( 7190): [16:30:51.453] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobbleboss/boss-level.toml
+12-22 16:30:51.469 I/AppLog  ( 7190): [16:30:51.468] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/transition.json
+12-22 16:30:51.582 I/AppLog  ( 7190): [16:30:51.581] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/trender.json
+12-22 16:30:51.640 I/AppLog  ( 7190): [16:30:51.639] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/lib/client.cfg
+12-22 16:30:51.657 I/AppLog  ( 7190): [16:30:51.656] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/lib/common.cfg
+12-22 16:30:51.787 I/AppLog  ( 7190): [16:30:51.784] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/lib/profiles/default.cfg
+12-22 16:30:51.862 I/AppLog  ( 7190): [16:30:51.860] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/lib/server_profiles/default.cfg
+12-22 16:30:51.867 I/AppLog  ( 7190): [16:30:51.865] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/client.cfg
+12-22 16:30:52.035 I/AppLog  ( 7190): [16:30:52.034] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/common.cfg
+12-22 16:30:52.144 I/AppLog  ( 7190): [16:30:52.138] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/default_radar_categories_client.json
+12-22 16:30:52.147 I/AppLog  ( 7190): [16:30:52.145] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/profiles/default.cfg
+12-22 16:30:52.272 I/AppLog  ( 7190): [16:30:52.242] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/default_radar_categories_server.json
+12-22 16:30:52.347 I/AppLog  ( 7190): [16:30:52.344] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/profiles/info_display_config/default.cfg.txt
+12-22 16:30:52.408 I/AppLog  ( 7190): [16:30:52.406] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/world-map/common.cfg
+12-22 16:30:52.581 I/AppLog  ( 7190): [16:30:52.580] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/world-map/client.cfg
+12-22 16:30:52.601 I/AppLog  ( 7190): [16:30:52.596] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/world-map/profiles/default.cfg
+12-22 16:30:52.813 I/AppLog  ( 7190): [16:30:52.812] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/minimap/server_profiles/default.cfg
+12-22 16:30:52.865 I/AppLog  ( 7190): [16:30:52.863] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaero/world-map/server_profiles/default.cfg
+12-22 16:30:53.057 I/AppLog  ( 7190): [16:30:53.050] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/xaerohud.txt
+12-22 16:30:53.063 I/AppLog  ( 7190): [16:30:53.056] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/config/cobblemonraiddens/blacklist.json5
+12-22 16:30:53.204 I/AppLog  ( 7190): [16:30:53.201] [Fetcher/INFO] Download started: https://loja.redefrontier.com.br/baixar/launcher/servers/CobbleFrontier-1.21.1/files/resourcepacks/E19-Cobblemon-Minimap-Icons.zip
+12-22 16:31:10.464 D/AppLog  ( 7190): [16:31:10.464] [VersionsManager/DEBUG] Initiated by FrontierViewModel: starting to refresh the version list.
+12-22 16:31:10.466 D/AppLog  ( 7190): [16:31:10.465] [CurrentGameInfo/DEBUG] Current version CobbleFrontier has been saved to the config file.
+12-22 16:31:10.466 D/AppLog  ( 7190): [16:31:10.466] [VersionsManager/DEBUG] Has attempted to save the current version: CobbleFrontier
+12-22 16:31:10.484 I/AppLog  ( 7190): [16:31:10.483] [VersionsManager/INFO] Identified and added version: CobbleFrontier, Path: (/storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier), Info: 1.21.1, Fabric - 0.20.1
+12-22 16:31:10.490 D/AppLog  ( 7190): [16:31:10.489] [VersionsManager/DEBUG] The current version is: CobbleFrontier
+12-22 16:31:10.972 W/InputManager-JNI( 2496): Input channel object '7300b77 br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.MainActivity (client)' was disposed without first being removed with the input manager!
+12-22 16:31:16.420 I/ActivityTaskManager( 2496): START u0 {cmp=br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.VMActivity (has extras)} from uid 10145
+12-22 16:31:16.425 I/ActivityManager( 2496): Start proc 9691:br.com.redefrontier.launcher.debug:game/u0a145 for service {br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.game.launch.GameService}
+12-22 16:31:16.521 W/InputManager-JNI( 2496): Input channel object 'fb62d19 br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.MainActivity (client)' was disposed without first being removed with the input manager!
+12-22 16:31:17.762 I/lowmemorykiller(  193): lmkd data connection established
+12-22 16:31:17.796 I/lowmemorykiller(  193): Using psi monitors for memory pressure detection
+12-22 16:31:17.796 I/lowmemorykiller(  193): Properties reinitilized
+12-22 16:31:17.796 I/lowmemorykiller( 9718): lmkd updated properties successfully
+12-22 16:31:17.796 I/lowmemorykiller(  193): lmkd data connection dropped
+12-22 16:31:17.796 I/lowmemorykiller(  193): closing lmkd data connection
+12-22 16:31:17.952 I/MMKV    ( 9691): <MemoryFile.cpp:98::open> open fd[0x3c], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier
+12-22 16:31:17.952 I/MMKV    ( 9691): <MemoryFile.cpp:203::mmap> mmap to address [0x7bfc90746000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier]
+12-22 16:31:17.952 I/MMKV    ( 9691): <MemoryFile.cpp:98::open> open fd[0x3d], /data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc
+12-22 16:31:17.952 I/MMKV    ( 9691): <MemoryFile.cpp:203::mmap> mmap to address [0x7bfc90440000], oldPtr [0x0], [/data/user/0/br.com.redefrontier.launcher.debug/files/mmkv/CobbleFrontier.crc]
+12-22 16:31:17.952 I/MMKV    ( 9691): <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [CobbleFrontier] has flag [0]
+12-22 16:31:17.952 I/MMKV    ( 9691): <MMKV_IO.cpp:84::loadFromFile> loading [CobbleFrontier] with 250 actual size, file size 4096, InterProcess 1, meta info version:4
+12-22 16:31:17.952 I/MMKV    ( 9691): <MMKV_IO.cpp:89::loadFromFile> loading [CobbleFrontier] with crc 3336758362 sequence 1 version 4
+12-22 16:31:17.952 I/MMKV    ( 9691): <MMKV_IO.cpp:133::loadFromFile> loaded [CobbleFrontier] with 10 key-values
+12-22 16:31:18.837 I/AppLog  ( 9691): [16:31:18.835] [VersionsManager/INFO] Identified and added version: CobbleFrontier, Path: (/storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier), Info: 1.21.1, Fabric - 0.20.1
+12-22 16:31:18.850 D/AppLog  ( 9691): [16:31:18.846] [VersionsManager/DEBUG] The current version is: CobbleFrontier
+12-22 16:31:19.471 I/ActivityTaskManager( 2496): Displayed br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.VMActivity: +3s49ms
+12-22 16:31:19.551 W/InputManager-JNI( 2496): Input channel object 'efabf24 br.com.redefrontier.launcher.debug/com.movtery.zalithlauncher.ui.activities.MainActivity (client)' was disposed without first being removed with the input manager!
+12-22 16:31:22.470 I/ActivityManager( 2496): Killing 7231:com.google.android.gm/u0a121 (adj 985): empty #17
+12-22 16:31:26.316 I/ActivityManager( 2496): Killing 7817:com.google.android.youtube/u0a124 (adj 975): empty #17
+12-22 16:31:51.813 I/ActivityManager( 2496): Killing 6621:com.google.android.calendar/u0a115 (adj 975): empty #17
+12-22 16:31:51.823 I/ActivityManager( 2496): Killing 3402:com.google.process.gapps/u0a100 (adj 985): empty #17
+12-22 16:32:22.077 D/openal  ( 9691): [ALSOFT] (II) Searching /storage/emulated/0/Android/data/br.com.redefrontier.launcher.debug/files/.minecraft/versions/CobbleFrontier for *.mhr
+12-22 16:32:51.001 I/cher.debug:gam( 9691): Compiler allocated 5812KB to compile void com.movtery.zalithlauncher.ui.control.mouse.SwitchableMouseLayoutKt.SwitchableMouseLayout-FJx814Q(androidx.compose.ui.Modifier, long, int, com.movtery.zalithlauncher.setting.enums.MouseControlMode, com.movtery.zalithlauncher.setting.enums.MouseTouchBlockMode, boolean, long, boolean, boolean, com.movtery.zalithlauncher.viewmodel.GamepadViewModel, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin
+12-22 16:33:30.355 D/InputMethodManager( 9691): showSoftInput() view=com.movtery.zalithlauncher.ui.control.input.TouchCharInput{dc34dd5 VFED..CL. .F....I. 0,0-0,0 #1 aid=1073741825} flags=1 reason=SHOW_SOFT_INPUT
+12-22 16:33:30.450 D/InputMethodManager( 9691): showSoftInput() view=com.movtery.zalithlauncher.ui.control.input.TouchCharInput{dc34dd5 VFED..CL. .F...... 0,0-3,3 #1 aid=1073741825} flags=1 reason=SHOW_SOFT_INPUT
+12-22 16:33:47.628 I/ActivityManager( 2496): Killing 8395:com.google.android.webview:webview_service/u0a108 (adj 975): empty #17
+12-22 16:33:47.712 I/ActivityManager( 2496): Killing 8446:com.google.android.apps.wallpaper/u0a126 (adj 985): empty #17

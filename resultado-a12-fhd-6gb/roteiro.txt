@@ -1,0 +1,34 @@
+[   0s] abrindo: elapsed time=28ms (0ms mobile, 0ms wifi, 28ms not connected)
+[   7s] tela: Visualização em tela cheia | Para sair, deslize de cima para baixo. | Entendi
+[   8s] toquei em Entendi
+[  15s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Desempacotando lib/modules | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Desempacotando lib/modules | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | O Launcher está extraindo esses arquivos. Assim que terminar, ele entrará automaticamente na tela principal. Aguarde pacientemente | Instalar
+[  16s] toquei em Instalar
+[  22s] toquei em Instalar
+[  29s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Desempacotando ./lib/libfreetype.so | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Desempacotando ./lib/libfreetype.so | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | O Launcher está extraindo esses arquivos. Assim que terminar, ele entrará automaticamente na tela principal. Aguarde pacient
+[  29s] toquei em Instalar
+[  36s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Internal-25 | Ambiente Java 25 (necessário para Minecraft 26.1+) | Desempacotando ./lib/server/libjvm.so | O Launcher está extraindo esses arquivos. Assim que terminar, ele entrará automaticamente na tela principal. Aguarde pacientemente | Instalar
+[  36s] toquei em Instalar
+[  43s] tela: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  53s] inicio: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  77s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(67/3955, 52,03 MB/871,69 MB) | 7,65 MB/s | 6% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 105s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(1668/3955, 176,65 MB/871,69 MB) | 2,00 MB/s | 20% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 133s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(3711/3955, 258,47 MB/871,69 MB) | 7,37 MB/s | 29% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 161s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(3882/3955, 468,91 MB/871,69 MB) | 3,81 MB/s | 53% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 189s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(3927/3955, 703,39 MB/871,69 MB) | 8,51 MB/s | 80% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 215s] tela: Preparando o CobbleFrontier | Modpack CobbleFrontier 1.2.10 | 36,98 MB de 280,35 MB | 6,30 MB/s | 13% | Cancelar
+[ 243s] tela: Preparando o CobbleFrontier | Modpack CobbleFrontier 1.2.10 | 153,45 MB de 280,35 MB | 3,58 MB/s | 54% | Cancelar
+[ 268s] tela: 
+[ 273s] o jogo abriu (VMActivity)
+[ 358s] entrou no servidor
+[ 380s] atalhos: Botões e atalhos | Toque no que você quer ter na tela. Toque de novo para tirar. | Mover botões | Pronto | Pokémon | Poké | Time | Subir | Descer | Ver time | Olhar | Aceitar | Recusar | Jogo | Celular | Diário | Mapa | Marcar | Mochila | Itens | Microfone | Voz | Chat | Online | Soltar | Mão | Câmera | Correr | Acessórios | Sem painel | Teclado
+[ 439s] memoria: TOTAL PSS: 3616816 TOTAL RSS: 3573572 TOTAL SWAP PSS: 122211
+[ 439s] botões testados
+[ 439s] PASSOU
+codigo do roteiro: 0

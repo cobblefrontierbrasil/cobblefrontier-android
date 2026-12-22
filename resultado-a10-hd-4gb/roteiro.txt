@@ -1,0 +1,26 @@
+[   1s] abrindo: apsed time=247ms (0ms mobile, 0ms wifi, 247ms not connected)
+[   8s] tela: Visualização em tela cheia | Para sair, deslize de cima para baixo. | Entendi
+[   9s] toquei em Entendi
+[  15s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Desempacotando lib/modules | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Desempacotando lib/modules | O Launcher está extraindo esses arquivos. Assim que terminar, ele entrará automaticamente na tela principal. Aguarde pacientemente | Instalar
+[  15s] toquei em Instalar
+[  21s] tela: authlib-injector | Modifica a authlib em tempo de execução para habilitar logins externos | caciocavallo | Backend GUI portátil para OpenJDK | caciocavallo 17 | Backend GUI portátil para OpenJDK | Internal-17 | Ambiente Java 17 (necessário para Minecraft 1.17+) | Desempacotando ./lib/server/libjvm.so | Internal-21 | Ambiente Java 21 (necessário para Minecraft 1.20.5+) | Desempacotando ./lib/server/libjvm.so | O Launcher está extraindo esses arquivos. Assim que terminar, ele entrará automaticamente na tela principal. Aguarde pacientemente | Instalar
+[  22s] toquei em Instalar
+[  28s] tela: 
+[  34s] tela: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  42s] inicio: Cobble | Frontier | Versão modificada não oficial do Zalith Launcher 2 · 1.0.0-debug
+Sem vínculo com a Mojang ou a Microsoft | Como você quer entrar? | Nick | De 3 a 16 letras, números ou _ | Jogar | Tenho Minecraft original
+[  57s] tela: Seu celular tem pouca memória | O jogo pede um celular com 6 GB de RAM ou mais, e o seu informa 3,66 GB. Ele pode fechar sozinho ou ficar muito lento. | Continuar assim mesmo | Cancelar
+[  57s] toquei em Continuar assim mesmo
+[  87s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(2337/3955, 200,44 MB/871,69 MB) | 3,14 MB/s | 22% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 117s] tela: Preparando o CobbleFrontier | Limpar arquivos de cache | Baixando Vanilla 1.21.1 | Baixando arquivos
+(3951/3955, 853,52 MB/871,69 MB) | 30,64 MB/s | 97% | Baixar arquivo principal Fabric 0.20.1 | Analisar bibliotecas para Fabric | Instalar arquivos do jogo | Cancelar
+[ 145s] tela: 
+[ 151s] o jogo abriu (VMActivity)
+[ 229s] entrou no servidor
+[ 249s] atalhos: Botões e atalhos | Toque no que você quer ter na tela. Toque de novo para tirar. | Mover botões | Pronto | Pokémon | Poké | Time | Subir | Descer | Ver time | Olhar | Aceitar | Recusar | Jogo | Celular | Diário | Mapa | Marcar | Mochila | Itens | Microfone | Voz | Chat | Online
+[ 301s] memoria: 
+[ 301s] botões testados
+[ 301s] PASSOU
+codigo do roteiro: 0

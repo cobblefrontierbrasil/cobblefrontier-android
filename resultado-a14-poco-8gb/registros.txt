@@ -1,0 +1,1 @@
+./files/mobileglues/latest.log
