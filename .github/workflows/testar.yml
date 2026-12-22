@@ -81,6 +81,7 @@ jobs:
       matrix:
         include:
           - { nome: a08-hd-6gb,      api: 26, ram: 5600, tela: "720x1280",  dpi: 320, queda: 0 }
+          - { nome: a09-hd-6gb,      api: 28, ram: 5600, tela: "720x1520",  dpi: 320, queda: 0 }
           - { nome: a10-hd-4gb,      api: 29, ram: 3900, tela: "720x1560",  dpi: 320, queda: 0 }
           - { nome: a12-fhd-6gb,     api: 31, ram: 5600, tela: "1080x2400", dpi: 420, queda: 0 }
           - { nome: a14-poco-8gb,    api: 34, ram: 7600, tela: "720x1640",  dpi: 280, queda: 1 }

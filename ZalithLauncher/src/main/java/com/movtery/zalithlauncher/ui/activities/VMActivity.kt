@@ -486,6 +486,10 @@ class VMActivity : BaseAppCompatActivity(), SurfaceTextureListener {
             textureView.getBitmap(bitmap)
         }.getOrNull() ?: return
 
+        //CobbleFrontier: no Android antigo, getBitmap não avisa que a imagem reaproveitada mudou, e a janelinha
+        //ficava congelada na primeira captura; regravar um ponto faz esse aviso
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) captured.setPixel(0, 0, captured.getPixel(0, 0))
+
         if (magnifierFrame == null) magnifierFrame = captured.asImageBitmap()
         magnifierFrameVersion++
     }
