@@ -19,9 +19,8 @@
 package com.movtery.zalithlauncher.setting
 
 import android.content.Context
+import com.movtery.zalithlauncher.frontier.Aparelho
 import com.movtery.zalithlauncher.utils.device.Architecture
-import com.movtery.zalithlauncher.utils.platform.bytesToMB
-import com.movtery.zalithlauncher.utils.platform.getTotalMemory
 import com.movtery.zalithlauncher.utils.string.splitPreservingQuotes
 
 private const val LWJGL_LIB_NAME_ARG = "-Dorg.lwjgl.opengl.libname="
@@ -44,6 +43,11 @@ fun loadAllSettings(context: Context, reloadAll: Boolean = false) {
     if (GameSettings.ramAllocation.getValue() == null) {
         val ram = findBestRAMAllocation(context)
         GameSettings.ramAllocation.save(ram)
+        //CobbleFrontier: primeira abertura, escolhe a nitidez conforme o aparelho
+        val tela = context.resources.displayMetrics
+        RendererSettings.resolutionRatio.save(
+            Aparelho.resolucao(Aparelho.memoriaMb(context), minOf(tela.widthPixels, tela.heightPixels))
+        )
     }
     val jvmArgs = GameSettings.jvmArgs.getValue()
     jvmArgs.splitPreservingQuotes().find { it.startsWith(LWJGL_LIB_NAME_ARG) }?.let { arg ->
@@ -64,17 +68,6 @@ fun loadAllSettings(context: Context, reloadAll: Boolean = false) {
 fun findBestRAMAllocation(context: Context): Int {
     if (Architecture.is32BitsDevice) return 696
 
-    val deviceRam = getTotalMemory(context).bytesToMB()
-    return when {
-        deviceRam < 1024 -> 296
-        deviceRam < 1536 -> 448
-        deviceRam < 2048 -> 656
-        deviceRam < 3064 -> 936
-        deviceRam < 4096 -> 1144
-        deviceRam < 6144 -> 1536
-        //CobbleFrontier: o modpack pede de 3 a 4 GB, mas o Android precisa de folga ou fecha o jogo
-        deviceRam < 7168 -> 2560
-        deviceRam < 10240 -> 3072
-        else -> 4096
-    }
+    //CobbleFrontier: faixas pensadas para o nosso modpack
+    return Aparelho.memoriaDoJogo(Aparelho.memoriaMb(context))
 }

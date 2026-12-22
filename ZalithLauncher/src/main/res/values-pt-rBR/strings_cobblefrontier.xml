@@ -25,4 +25,10 @@
     <string name="cf_erro_assinatura">A lista do modpack não passou na conferência de segurança, então nada foi instalado. Tente mais tarde e, se continuar, avise no Discord.</string>
     <string name="cf_erro_rede">O download falhou. Confira a internet e toque em Jogar de novo: ele continua dos arquivos já baixados.\n\n%1$s</string>
     <string name="cf_erro_outro">Algo deu errado. Mande isto para nós no Discord:\n\n%1$s</string>
+    <string name="cf_memoria_titulo">Seu celular tem pouca memória</string>
+    <string name="cf_memoria_texto">O jogo pede um celular com 6 GB de RAM ou mais, e o seu informa %1$s. Ele pode fechar sozinho ou ficar muito lento.</string>
+    <string name="cf_queda_titulo">O jogo fechou antes da hora</string>
+    <string name="cf_queda_texto">Se foi você que fechou, ignore. Se a tela ficou preta, a imagem saiu errada ou ele fechou sozinho, tente o outro modo gráfico.</string>
+    <string name="cf_queda_trocar">Trocar modo gráfico</string>
+    <string name="cf_queda_manter">Deixar como está</string>
 </resources>

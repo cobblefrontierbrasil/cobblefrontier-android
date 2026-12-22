@@ -52,6 +52,7 @@ import com.movtery.zalithlauncher.utils.network.ServerAddress
 import com.movtery.zalithlauncher.utils.network.fetchStringFromUrl
 import com.movtery.zalithlauncher.utils.network.isUsingMobileData
 import com.movtery.zalithlauncher.utils.network.withSpeedReport
+import com.movtery.zalithlauncher.utils.platform.getTotalMemory
 import com.movtery.zalithlauncher.utils.string.getMessageOrToString
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
@@ -84,6 +85,10 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
         data class AvisoNick(val nick: String) : Estado
         /** Vai baixar bastante coisa pelos dados móveis. */
         data class AvisoDados(val nick: String, val bytes: Long) : Estado
+        /** Celular com pouca memória: o jogo pode fechar sozinho. */
+        data class AvisoMemoria(val nick: String, val bytes: Long) : Estado
+        /** O jogo aberto por último fechou antes da hora. */
+        data object AvisoQueda : Estado
         data class Erro(val texto: AndroidStringText) : Estado
     }
 
@@ -112,6 +117,20 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
         _estado.value = Estado.Parado
     }
 
+    fun conferirQueda() {
+        if (_estado.value == Estado.Parado && Aparelho.caiu(app)) _estado.value = Estado.AvisoQueda
+    }
+
+    fun trocarModoGrafico() {
+        Aparelho.trocarModoGrafico()
+        _estado.value = Estado.Parado
+    }
+
+    fun aceitarMemoria(nick: String) {
+        prefs.edit().putBoolean(MEMORIA_AVISADA, true).apply()
+        jogar(nick)
+    }
+
     fun atualizarOnline() {
         viewModelScope.launch {
             _online.value = runCatching {
@@ -138,6 +157,10 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
     }
 
     private suspend fun preparar(nick: String, nickAceito: Boolean, dadosAceitos: Boolean) {
+        if (Aparelho.memoriaCurta(Aparelho.memoriaMb(app)) && !prefs.getBoolean(MEMORIA_AVISADA, false)) {
+            _estado.value = Estado.AvisoMemoria(nick, getTotalMemory(app))
+            return
+        }
         if (nickAceito) lembrarNick(nick)
         else if (!nickLembrado(nick) && contaOriginal(nick)) {
             _estado.value = Estado.AvisoNick(nick)
@@ -195,6 +218,7 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
             ?: throw ListaInvalidaException("instalação incompleta")
         VersionsManager.refresh(TAG, VERSAO)
         _estado.value = Estado.Parado
+        Aparelho.abriu(app)
         _entrar.send(Entrada(versao, pacote.endereco))
     }
 
@@ -327,6 +351,7 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
         const val VERSAO = "CobbleFrontier"
         private const val ENDERECO = "jogar.redefrontier.com.br:25565"
         private const val NICKS_AVISADOS = "nicks_avisados"
+        private const val MEMORIA_AVISADA = "memoria_avisada"
         private const val DOWNLOADS_JUNTOS = 4
         /** Minecraft 1.21.1 com sons, texturas e Fabric (estimativa, só para avisar antes) */
         private const val TAMANHO_DO_JOGO = 900L * 1024 * 1024

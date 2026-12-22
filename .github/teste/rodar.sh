@@ -1,7 +1,7 @@
 #!/bin/bash
 # Roda dentro do emulador já ligado.
 mkdir -p resultado
-apk=$(find ZalithLauncher/build/outputs/apk -name '*.apk' | head -1)
+apk=$(find apk -name '*.apk' | head -1)
 pkg=br.com.redefrontier.launcher.debug
 aapt=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 | sort -V | tail -1)
 { "$aapt" dump badging "$apk" | grep -E "^(package|sdkVersion|targetSdk|application-label:|native-code|uses-permission)"; ls -l "$apk"; } > resultado/apk.txt
@@ -9,6 +9,7 @@ aapt=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 | sort -V | tail -1)
 adb root; sleep 3; adb wait-for-device
 adb shell "setprop persist.sys.locale pt-BR; setprop ctl.restart zygote"; sleep 15
 for i in $(seq 60); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && adb shell pm path android >/dev/null 2>&1 && break; sleep 2; done; sleep 15
+[ -n "$TELA" ] && adb shell wm size "$TELA" && adb shell wm density "$DPI"; sleep 5
 adb shell settings put global window_animation_scale 0
 adb install -r -g "$apk" | tee -a resultado/apk.txt
 adb shell pm grant $pkg android.permission.POST_NOTIFICATIONS || true

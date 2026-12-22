@@ -65,6 +65,7 @@ import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.movtery.zalithlauncher.BuildConfig
@@ -105,6 +106,10 @@ fun FrontierHome(
     }
 
     LaunchedEffect(Unit) { modelo.atualizarOnline() }
+    LifecycleResumeEffect(Unit) {
+        modelo.conferirQueda()
+        onPauseOrDispose {}
+    }
     LaunchedEffect(Unit) {
         modelo.entrar.collect { onEntrar(it.versao, it.endereco) }
     }
@@ -255,6 +260,23 @@ private fun Avisos(estado: FrontierViewModel.Estado, modelo: FrontierViewModel) 
             text = stringResource(R.string.cf_dados_texto, formatFileSize(estado.bytes)),
             confirmText = stringResource(R.string.cf_dados_baixar),
             onConfirm = { modelo.jogar(estado.nick, dadosAceitos = true) },
+            onDismiss = modelo::fecharAviso
+        )
+
+        is FrontierViewModel.Estado.AvisoMemoria -> SimpleAlertDialog(
+            title = stringResource(R.string.cf_memoria_titulo),
+            text = stringResource(R.string.cf_memoria_texto, formatFileSize(estado.bytes)),
+            confirmText = stringResource(R.string.cf_nick_original_continuar),
+            onConfirm = { modelo.aceitarMemoria(estado.nick) },
+            onDismiss = modelo::fecharAviso
+        )
+
+        is FrontierViewModel.Estado.AvisoQueda -> SimpleAlertDialog(
+            title = stringResource(R.string.cf_queda_titulo),
+            text = stringResource(R.string.cf_queda_texto),
+            confirmText = stringResource(R.string.cf_queda_trocar),
+            dismissText = stringResource(R.string.cf_queda_manter),
+            onConfirm = modelo::trocarModoGrafico,
             onDismiss = modelo::fecharAviso
         )
 

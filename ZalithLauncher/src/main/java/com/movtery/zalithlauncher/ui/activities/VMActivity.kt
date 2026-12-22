@@ -102,6 +102,7 @@ import com.movtery.zalithlauncher.game.account.Account
 import com.movtery.zalithlauncher.game.input.AWTCharSender
 import com.movtery.zalithlauncher.game.input.CharacterSenderStrategy
 import com.movtery.zalithlauncher.game.input.LWJGLCharSender
+import com.movtery.zalithlauncher.frontier.Aparelho
 import com.movtery.zalithlauncher.game.launch.GameLauncher
 import com.movtery.zalithlauncher.game.launch.GameService
 import com.movtery.zalithlauncher.game.launch.JvmLaunchInfo
@@ -723,6 +724,7 @@ class VMActivity : BaseAppCompatActivity(), SurfaceTextureListener {
                 session.launcher.getLogFile().absolutePath
             )
         } else {
+            Aparelho.fechouDireito(this)
             //重启启动器
             ProcessPhoenix.triggerRebirth(this@VMActivity)
         }

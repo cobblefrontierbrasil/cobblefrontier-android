@@ -2,7 +2,8 @@
 import re, subprocess, time, os, sys, xml.etree.ElementTree as ET
 OUT = "resultado"; os.makedirs(OUT, exist_ok=True)
 PKG = "br.com.redefrontier.launcher.debug"
-NICK = "cf_teste_app"
+NICK = os.environ.get("NICK", "cf_teste_app")
+QUEDA = os.environ.get("QUEDA") == "1"
 INICIO = time.time()
 diario = open(f"{OUT}/roteiro.txt", "w")
 
@@ -41,8 +42,11 @@ def meio(no):
 def toca(no):
     x, y = meio(no); adb("shell", "input", "tap", str(x), str(y))
 
-def ponto(x, y):
-    adb('shell', 'input', 'tap', str(x), str(y))
+def ponto(px, py):
+    """Toca no botão de 22,89% x 11% da altura que está na posição (px, py) do default_layout.json."""
+    m = re.findall(r"(\d+)x(\d+)", adb("shell", "wm", "size"))[-1]
+    w, h = max(map(int, m)), min(map(int, m)); bw, bh = .2289 * h, .11 * h
+    adb("shell", "input", "tap", str(int(px / 1e4 * (w - bw) + bw / 2)), str(int(py / 1e4 * (h - bh) + bh / 2)))
 
 def textos(t):
     return [x.get("text") for x in t if x.get("text")]
@@ -83,7 +87,7 @@ adb("shell", "input", "keyevent", "66"); time.sleep(2)   # "Ir" no teclado = Jog
 t = tela(); b = acha(t, "Play", "Jogar")
 if b is not None: log("Enter não abriu; tocando no botão"); toca(b)
 
-limite = time.time() + 25 * 60; ultima_foto = 0; ultimo = None; jogo_desde = None; dentro = False
+limite = time.time() + 25 * 60; ultima_foto = 0; ultimo = None; jogo_desde = None; dentro = passou = False
 while time.time() < limite:
     time.sleep(5)
     foco = adb("shell", "dumpsys activity activities | grep -m1 -E 'topResumedActivity|mResumedActivity'").strip()
@@ -91,13 +95,14 @@ while time.time() < limite:
         if jogo_desde is None: jogo_desde = time.time(); log("o jogo abriu (VMActivity)"); foto("jogo")
         if not dentro and adb("shell", f"find /sdcard/Android/data/{PKG}/files -maxdepth 6 -name latest_game.log | xargs grep -a -m1 -E 'Bem-vindo|to in-game'").strip():
             dentro = True; log("entrou no servidor"); time.sleep(6); foto("lobby")
-            for nome, x, y in [("chat", 660, 60), ("teclado", 907, 60)]: ponto(x, y); time.sleep(4); foto(nome)
+            for nome, x, y in [("chat", 2494, 0), ("teclado", 3641, 0)]: ponto(x, y); time.sleep(4); foto(nome)
             adb("shell", "input", "text", "teste"); time.sleep(3); foto("digitou")
             adb("shell", "input", "keyevent", "4"); time.sleep(2); foto("voltar")
-            ponto(413, 60); time.sleep(3); foto("menu")
-            log("fim: botões testados"); break
+            ponto(1347, 0); time.sleep(3); foto("menu")
+            log("memoria: " + " ".join(adb("shell", f"dumpsys meminfo {PKG}:game | grep -m1 'TOTAL PSS'").split()))
+            log("botões testados"); passou = True; break
         if time.time() - ultima_foto > 40: ultima_foto = time.time(); foto("jogo")
-        if time.time() - jogo_desde > 6 * 60: log("fim: 6 min sem entrar no servidor"); break
+        if time.time() - jogo_desde > 7 * 60: falhou("7 min sem entrar no servidor")
         continue
     if "ErrorActivity" in foco: foto("erro"); log("erro: " + " | ".join(textos(tela()))[:2500]); falhou("tela de erro")
     if jogo_desde is not None: foto("saiu"); log("depois do jogo: " + foco + " " + " | ".join(textos(tela()))[:2500]); falhou("o jogo fechou")
@@ -106,6 +111,26 @@ while time.time() < limite:
     if tx != ultimo and time.time() - ultima_foto > 25:
         log("tela: " + " | ".join(tx)[:500]); ultimo = tx; ultima_foto = time.time(); foto("instalando")
     if acha(t, "Could not open the game", "Não deu para abrir o jogo") is not None: falhou("aviso de erro do app")
-    b = acha(t, "Allow", "Permitir", "Download anyway", "Continue anyway", "Continue", "OK", "Confirm", "Got it", "Wait", "Baixar mesmo assim", "Continuar assim mesmo", "Confirmar")
+    b = acha(t, "Allow", "Permitir", "Download anyway", "Continue anyway", "Continue", "OK", "Confirm", "Got it", "Wait", "Baixar mesmo assim", "Continuar assim mesmo", "Confirmar", "Deixar como está")
     if b is not None: log("toquei em " + b.get("text")); toca(b)
-fim(0 if jogo_desde else 1)
+if not passou: falhou("tempo esgotado")
+if QUEDA:
+    log("derrubando o jogo de propósito"); adb("shell", "am", "force-stop", PKG); time.sleep(25)
+    adb("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
+    t, b = [], None
+    for i in range(20):
+        time.sleep(4); t = tela(); b = acha(t, "Trocar modo gráfico")
+        if b is not None: break
+    foto("queda")
+    if b is None: falhou("não perguntou pelo modo gráfico: " + " | ".join(textos(t))[:300])
+    toca(b); time.sleep(3); b = acha(tela(), "Jogar")
+    if b is None: falhou("sem o botão Jogar")
+    toca(b); ini = time.time(); passou = False
+    while time.time() - ini < 8 * 60:
+        time.sleep(10)
+        x = adb("shell", f"find /sdcard/Android/data/{PKG}/files -maxdepth 6 -name latest_game.log | xargs grep -a -E 'Renderer:|to in-game'")
+        if "MobileGlues" in x and "to in-game" in x: passou = True; break
+        if "ErrorActivity" in adb("shell", "dumpsys activity activities | grep -m1 -E 'topResumedActivity|mResumedActivity'"): break
+    time.sleep(5); foto("outro-modo"); log("outro modo gráfico: " + " ".join(x.split())[:300])
+    if not passou: falhou("não entrou com o outro modo gráfico")
+log("PASSOU"); fim(0)
