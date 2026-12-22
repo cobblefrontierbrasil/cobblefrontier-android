@@ -89,7 +89,7 @@ while time.time() < limite:
     foco = adb("shell", "dumpsys activity activities | grep -m1 -E 'topResumedActivity|mResumedActivity'").strip()
     if "VMActivity" in foco:
         if jogo_desde is None: jogo_desde = time.time(); log("o jogo abriu (VMActivity)"); foto("jogo")
-        if not dentro and "Bem-vindo" in adb("shell", f"find /sdcard/Android/data/{PKG}/files -maxdepth 4 -name latest_game.log | xargs grep -a -m1 Bem-vindo"):
+        if not dentro and adb("shell", f"find /sdcard/Android/data/{PKG}/files -maxdepth 6 -name latest_game.log | xargs grep -a -m1 -E 'Bem-vindo|to in-game'").strip():
             dentro = True; log("entrou no servidor"); time.sleep(6); foto("lobby")
             for nome, x, y in [("chat", 660, 60), ("teclado", 907, 60)]: ponto(x, y); time.sleep(4); foto(nome)
             adb("shell", "input", "text", "teste"); time.sleep(3); foto("digitou")
