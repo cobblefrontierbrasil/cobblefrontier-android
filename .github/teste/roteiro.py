@@ -96,6 +96,9 @@ while time.time() < limite:
         if not dentro and adb("shell", f"find /sdcard/Android/data/{PKG}/files -maxdepth 6 -name latest_game.log | xargs grep -a -m1 -E 'Bem-vindo|to in-game'").strip():
             dentro = True; log("entrou no servidor"); time.sleep(6); foto("lobby")
             for nome, x, y in [("chat", 2494, 0), ("teclado", 3641, 0)]: ponto(x, y); time.sleep(4); foto(nome)
+            if os.environ.get("NICK", "").endswith("_26"):  # Android 8 (1280x720): toca nas teclas q, e, t do teclado, como um dedo
+                for x in (58, 288, 518): adb("shell", "input", "tap", str(x), "448"); time.sleep(1)
+                time.sleep(2); foto("dedo")
             adb("shell", "input", "text", "teste"); time.sleep(3); foto("digitou"); time.sleep(8); foto("digitou-depois")
             adb("shell", "input", "keyevent", "4"); time.sleep(2); foto("voltar")
             ponto(1347, 0); time.sleep(3); foto("menu")
