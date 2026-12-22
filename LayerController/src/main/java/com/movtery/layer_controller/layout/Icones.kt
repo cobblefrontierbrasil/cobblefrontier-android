@@ -59,6 +59,20 @@ private val DESENHOS = mapOf(
     "agachar" to "M6 5L12 11L18 5M5 18H19M8.5 14.5H15.5",
     "correr" to "M5 6L11 12L5 18M12 6L18 12L12 18",
     "bolsa" to "M5 9H19V20H5ZM8.5 9V7A3.5 3.5 0 0 1 15.5 7V9M5 13.5H19M12 12.5V15",
+    "mais" to "M4 5H10V11H4ZM14 5H20V11H14ZM4 15H10V21H4ZM17 14.5V21.5M13.5 18H20.5",
+    "mapa" to "M3 6L9 3.5L15 6L21 3.5V18L15 20.5L9 18L3 20.5ZM9 3.5V18M15 6V20.5",
+    "mochila" to "M5 21V11A7 7 0 0 1 19 11V21ZM9 4V3H15V4M8 21V15H16V21M9.5 10H14.5",
+    "livro" to "M12 6C10 4.5 6.5 4 3 4.5V19C6.5 18.5 10 19 12 20.5C14 19 17.5 18.5 21 19V4.5C17.5 4 14 4.5 12 6ZM12 6V20.5",
+    "microfone" to "M9 6A3 3 0 0 1 15 6V11A3 3 0 0 1 9 11ZM5.5 11A6.5 6.5 0 0 0 18.5 11M12 17.5V21M8.5 21H15.5",
+    "soltar" to "M12 3V14M7 9.5L12 14.5L17 9.5M4 15V20H20V15",
+    "trocar" to "M4 8H19M15 4L19 8L15 12M20 16H5M9 12L5 16L9 20",
+    "ajustes" to "M4 7H13M19 7H20M13 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M4 17H5M11 17H20M5 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0",
+    "fechar" to "M6 6L18 18M18 6L6 18",
+    "rapido" to "M12 3L4 12H8.5V17H15.5V12H20ZM8.5 21H15.5",
+    "bandeira" to "M6 21V4H18L15 8.5L18 13H6",
+    "comando" to "M5 6L11 12L5 18M13 18H20",
+    "sim" to "M4 12.5L9.5 18L20 6.5",
+    "tecla" to "M4 4H20V20H4ZM8 16H16",
     "mira" to "M12 3V8M12 16V21M3 12H8M16 12H21"
 )
 
@@ -66,6 +80,17 @@ private val prontos = HashMap<String, Path>()
 
 internal fun iconeDe(nome: String): Path? = prontos[nome] ?: DESENHOS[nome]?.let { linha ->
     PathParser().parsePathString(linha).toPath().also { prontos[nome] = it }
+}
+
+/** O mesmo desenho dos botões, para usar em outras telas do aplicativo. */
+@Composable
+fun Desenho(nome: String, cor: Color, modifier: Modifier = Modifier) {
+    val desenho = iconeDe(nome) ?: return
+    Canvas(modifier) {
+        scale(size.minDimension / 24f, pivot = Offset.Zero) {
+            drawPath(desenho, cor, style = Stroke(width = 2f, cap = StrokeCap.Round, join = StrokeJoin.Round))
+        }
+    }
 }
 
 /** Tudo é medido pela altura do botão, então fica legível tanto em celular quanto em tablet. */

@@ -214,8 +214,9 @@ fun BoxScope.MinecraftHotbar(
                         density = density,
                         longClickDelay = GameUiSettings.hotbarLongClickDelay.state.toLong(),
                         onClick = { index ->
-                            val keycode = calculateSlotKeycode(index)
-                            sendKeycode(keycode)
+                            //CobbleFrontier: o 9º espaço é o celular do jogo; um toque já abre
+                            if (index == 8) lwjglToque("cf:key.cobblefrontier.celular|GLFW_KEY_P")
+                            else sendKeycode(calculateSlotKeycode(index))
                         },
                         enableDoubleClick = GameUiSettings.hotbarDoubleClick.state,
                         onDoubleClick = {
@@ -243,6 +244,11 @@ fun BoxScope.MinecraftHotbar(
             )
         }
     }
+}
+
+private fun lwjglToque(evento: String) {
+    com.movtery.zalithlauncher.ui.control.event.lwjglEvent(evento, isMouse = false, isPressed = true)
+    com.movtery.zalithlauncher.ui.control.event.lwjglEvent(evento, isMouse = false, isPressed = false)
 }
 
 private data class PointerState(

@@ -39,4 +39,25 @@
     <string name="cf_microsoft">Entrar con Microsoft</string>
     <string name="cf_original_pergunta">Tengo Minecraft original</string>
     <string name="cf_original_como">En la computadora, entra al servidor con tu cuenta original y escribe:\n\n1. /registrar contraseña contraseña (solo si aún no tienes)\n2. /vincularcelular\n\nLuego vuelve aquí, usa el mismo nick y escribe /login contraseña. Tu progreso es el mismo.</string>
+    <string name="cf_atalhos_titulo">Botones y atajos</string>
+    <string name="cf_atalhos_dica">Toca lo que quieras tener en la pantalla. Toca otra vez para quitarlo.</string>
+    <string name="cf_atalhos_mover">Mover botones</string>
+    <string name="cf_atalhos_pronto">Listo</string>
+    <string name="cf_atalhos_mais">Más atajos</string>
+    <string name="cf_atalhos_tirar">Quitar</string>
+    <string name="cf_atalhos_arraste">Arrastra los botones a donde quieras</string>
+    <string name="cf_atalhos_marcado">Arrastra para mover o cambia el tamaño</string>
+    <string name="cf_atalhos_pokemon">Pokémon</string>
+    <string name="cf_atalhos_jogo">Juego</string>
+    <string name="cf_atalhos_comandos">Comandos</string>
+    <string name="cf_atalhos_comando_proprio">Otro comando, ej.: /tpa Amigo</string>
+    <string name="cf_atalhos_criar">Crear</string>
+    <string name="cf_atalhos_tecla">Otra tecla del teclado</string>
+    <string name="cf_atalhos_ajustes">Ajustes</string>
+    <string name="cf_atalhos_sensibilidade">Velocidad de la cámara</string>
+    <string name="cf_atalhos_opacidade">Visibilidad de los botones</string>
+    <string name="cf_atalhos_toque">Tocar la pantalla para usar y mantener para golpear</string>
+    <string name="cf_atalhos_padrao">Volver al predeterminado</string>
+    <string name="cf_atalhos_confirmar">¿Borrar mis atajos?</string>
+    <string name="cf_atalhos_avancado">Más opciones</string>
 </resources>

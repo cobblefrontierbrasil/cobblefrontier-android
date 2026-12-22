@@ -45,9 +45,9 @@ object Aparelho {
     /** Abaixo disto (celular de 4 GB ou menos) o jogo provavelmente fecha sozinho. */
     fun memoriaCurta(memoriaMb: Int) = memoriaMb < 4700
 
-    /** Tela muito nítida pesa na placa de vídeo: desenha em 720p (ou 1080p nos melhores) e o Android amplia. */
+    /** Tela muito nítida pesa na placa de vídeo: desenha em 720p (ou 810p nos melhores) e o Android amplia. */
     fun resolucao(memoriaMb: Int, menorLado: Int): Int {
-        val alvo = if (memoriaMb < 9500) 720 else 1080
+        val alvo = if (memoriaMb < 9500) 720 else 810
         return if (menorLado <= 0) 100 else (alvo * 100 / menorLado).coerceIn(40, 100)
     }
 

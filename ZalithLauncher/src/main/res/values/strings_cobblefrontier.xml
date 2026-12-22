@@ -39,4 +39,25 @@
     <string name="cf_microsoft">Sign in with Microsoft</string>
     <string name="cf_original_pergunta">I have an original Minecraft account</string>
     <string name="cf_original_como">On your computer, join the server with your original account and type:\n\n1. /registrar password password (only if you have no password yet)\n2. /vincularcelular\n\nThen come back here, use the same nick and type /login password. Your progress is the same.</string>
+    <string name="cf_atalhos_titulo">Buttons and shortcuts</string>
+    <string name="cf_atalhos_dica">Tap what you want on the screen. Tap again to remove it.</string>
+    <string name="cf_atalhos_mover">Move buttons</string>
+    <string name="cf_atalhos_pronto">Done</string>
+    <string name="cf_atalhos_mais">More shortcuts</string>
+    <string name="cf_atalhos_tirar">Remove</string>
+    <string name="cf_atalhos_arraste">Drag the buttons wherever you like</string>
+    <string name="cf_atalhos_marcado">Drag to move, or change the size</string>
+    <string name="cf_atalhos_pokemon">Pokémon</string>
+    <string name="cf_atalhos_jogo">Game</string>
+    <string name="cf_atalhos_comandos">Commands</string>
+    <string name="cf_atalhos_comando_proprio">Another command, e.g. /tpa Friend</string>
+    <string name="cf_atalhos_criar">Create</string>
+    <string name="cf_atalhos_tecla">Another keyboard key</string>
+    <string name="cf_atalhos_ajustes">Settings</string>
+    <string name="cf_atalhos_sensibilidade">Camera speed</string>
+    <string name="cf_atalhos_opacidade">Button visibility</string>
+    <string name="cf_atalhos_toque">Tap the screen to use, hold to hit</string>
+    <string name="cf_atalhos_padrao">Back to default</string>
+    <string name="cf_atalhos_confirmar">Delete my shortcuts?</string>
+    <string name="cf_atalhos_avancado">More options</string>
 </resources>

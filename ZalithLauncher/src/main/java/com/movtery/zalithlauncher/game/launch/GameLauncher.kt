@@ -251,6 +251,8 @@ class GameLauncher(
 
     override fun progressFinalUserArgs(args: MutableList<String>, ramAllocation: Int) {
         super.progressFinalUserArgs(args, version.getRamAllocation(activity))
+        //o mod do CobbleFrontier deixa a tela mais limpa e troca as dicas de tecla pelo nome do botão
+        args.add("-Dcobblefrontier.celular=1")
         if (Renderers.isCurrentRendererValid()) {
             args.add("-Dorg.lwjgl.opengl.libname=${getGameRendererLibrary(version, configuredRenderer)}")
         }

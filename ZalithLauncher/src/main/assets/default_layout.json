@@ -17,75 +17,19 @@
     },
     "layers": [
         {
-            "name": "gui",
-            "uuid": "6df122c8cbf3",
+            "name": "Atalhos",
+            "uuid": "cf00000000a1",
             "hide": false,
-            "visibilityType": "always",
-            "normalButtons": [
-                {
-                    "text": {
-                        "default": "Hide",
-                        "matchQueue": [
-                            {
-                                "language_tag": "pt",
-                                "value": "Ocultar"
-                            },
-                            {
-                                "language_tag": "es",
-                                "value": "Ocultar"
-                            }
-                        ]
-                    },
-                    "uuid": "166b980299c8420ab8",
-                    "position": {
-                        "x": 9947,
-                        "y": 100
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000001",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "switch_layer",
-                            "key": "b7859a69d0d3"
-                        },
-                        {
-                            "type": "switch_layer",
-                            "key": "9cad88ccdb1c"
-                        },
-                        {
-                            "type": "switch_layer",
-                            "key": "81548d8b5adb"
-                        },
-                        {
-                            "type": "switch_layer",
-                            "key": "befebb63d5bf"
-                        },
-                        {
-                            "type": "switch_layer",
-                            "key": "c0bb1ef40001"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false,
-                    "icon": "olho"
-                }
-            ]
+            "visibilityType": "in_game",
+            "normalButtons": [],
+            "textBoxes": [],
+            "joystickButtons": []
         },
         {
-            "name": "tab",
-            "uuid": "b7859a69d0d3",
-            "hide": false,
-            "visibilityType": "always",
+            "name": "Mais",
+            "uuid": "cf00000000b1",
+            "hide": true,
+            "visibilityType": "in_game",
             "normalButtons": [
                 {
                     "text": {
@@ -101,17 +45,17 @@
                             }
                         ]
                     },
-                    "uuid": "9f74414211ff444684",
+                    "uuid": "cf2000000000000013",
                     "position": {
-                        "x": 1418,
-                        "y": 100
+                        "x": 1483,
+                        "y": 1542
                     },
                     "buttonSize": {
                         "type": "percentage",
                         "widthDp": 50,
                         "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
                         "widthReference": "screen_width",
                         "heightReference": "screen_width"
                     },
@@ -121,6 +65,10 @@
                         {
                             "type": "key",
                             "key": "GLFW_KEY_ESCAPE"
+                        },
+                        {
+                            "type": "hide_layer",
+                            "key": "cf00000000b1"
                         }
                     ],
                     "isSwipple": false,
@@ -130,61 +78,29 @@
                 },
                 {
                     "text": {
-                        "default": "Bag",
+                        "default": "Map",
                         "matchQueue": [
                             {
                                 "language_tag": "pt",
-                                "value": "Itens"
+                                "value": "Mapa"
                             },
                             {
                                 "language_tag": "es",
-                                "value": "Ítems"
+                                "value": "Mapa"
                             }
                         ]
                     },
-                    "uuid": "9743e67ed3be4b8bbd",
+                    "uuid": "cf2000000000000014",
                     "position": {
-                        "x": 8130,
-                        "y": 9860
+                        "x": 2129,
+                        "y": 1542
                     },
                     "buttonSize": {
                         "type": "percentage",
                         "widthDp": 50,
                         "heightDp": 50,
-                        "widthPercentage": 640,
-                        "heightPercentage": 640,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000002",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "key",
-                            "key": "GLFW_KEY_E"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false,
-                    "icon": "bolsa"
-                },
-                {
-                    "text": {
-                        "default": "F3",
-                        "matchQueue": []
-                    },
-                    "uuid": "8d52b73e45504bc291",
-                    "position": {
-                        "x": 2825,
-                        "y": 1480
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
                         "widthReference": "screen_width",
                         "heightReference": "screen_width"
                     },
@@ -193,39 +109,43 @@
                     "clickEvents": [
                         {
                             "type": "key",
-                            "key": "GLFW_KEY_F3"
+                            "key": "cf:gui.xaero_open_map|GLFW_KEY_HOME"
+                        },
+                        {
+                            "type": "hide_layer",
+                            "key": "cf00000000b1"
                         }
                     ],
                     "isSwipple": false,
                     "isPenetrable": false,
                     "isToggleable": false,
-                    "icon": "mira"
+                    "icon": "mapa"
                 },
                 {
                     "text": {
-                        "default": "Camera",
+                        "default": "Pack",
                         "matchQueue": [
                             {
                                 "language_tag": "pt",
-                                "value": "Câmera"
+                                "value": "Mochila"
                             },
                             {
                                 "language_tag": "es",
-                                "value": "Cámara"
+                                "value": "Mochila"
                             }
                         ]
                     },
-                    "uuid": "cdc5a1325c034b96ae",
+                    "uuid": "cf2000000000000015",
                     "position": {
-                        "x": 2122,
-                        "y": 1480
+                        "x": 2775,
+                        "y": 1542
                     },
                     "buttonSize": {
                         "type": "percentage",
                         "widthDp": 50,
                         "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
                         "widthReference": "screen_width",
                         "heightReference": "screen_width"
                     },
@@ -234,13 +154,107 @@
                     "clickEvents": [
                         {
                             "type": "key",
-                            "key": "GLFW_KEY_F5"
+                            "key": "cf:key.travelersbackpack.inventory|GLFW_KEY_B"
+                        },
+                        {
+                            "type": "hide_layer",
+                            "key": "cf00000000b1"
                         }
                     ],
                     "isSwipple": false,
                     "isPenetrable": false,
                     "isToggleable": false,
-                    "icon": "camera"
+                    "icon": "mochila"
+                },
+                {
+                    "text": {
+                        "default": "Quests",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Diário"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Diario"
+                            }
+                        ]
+                    },
+                    "uuid": "cf2000000000000016",
+                    "position": {
+                        "x": 3422,
+                        "y": 1542
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "cf:key.cobblefrontier.diario|GLFW_KEY_J"
+                        },
+                        {
+                            "type": "hide_layer",
+                            "key": "cf00000000b1"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "livro"
+                },
+                {
+                    "text": {
+                        "default": "Mic",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Microfone"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Micrófono"
+                            }
+                        ]
+                    },
+                    "uuid": "cf2000000000000017",
+                    "position": {
+                        "x": 4068,
+                        "y": 1542
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "cf:key.mute_microphone|GLFW_KEY_END"
+                        },
+                        {
+                            "type": "hide_layer",
+                            "key": "cf00000000b1"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "microfone"
                 },
                 {
                     "text": {
@@ -256,17 +270,17 @@
                             }
                         ]
                     },
-                    "uuid": "fd8053d877dd412fbe",
+                    "uuid": "cf2000000000000018",
                     "position": {
-                        "x": 1418,
-                        "y": 1480
+                        "x": 1483,
+                        "y": 2886
                     },
                     "buttonSize": {
                         "type": "percentage",
                         "widthDp": 50,
                         "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
                         "widthReference": "screen_width",
                         "heightReference": "screen_width"
                     },
@@ -275,7 +289,7 @@
                     "clickEvents": [
                         {
                             "type": "key",
-                            "key": "GLFW_KEY_TAB"
+                            "key": "cf:key.playerlist|GLFW_KEY_TAB"
                         }
                     ],
                     "isSwipple": false,
@@ -283,6 +297,184 @@
                     "isToggleable": false,
                     "icon": "online"
                 },
+                {
+                    "text": {
+                        "default": "Camera",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Câmera"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Cámara"
+                            }
+                        ]
+                    },
+                    "uuid": "cf2000000000000019",
+                    "position": {
+                        "x": 2129,
+                        "y": 2886
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "cf:key.togglePerspective|GLFW_KEY_F5"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "camera"
+                },
+                {
+                    "text": {
+                        "default": "Drop",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Soltar"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Soltar"
+                            }
+                        ]
+                    },
+                    "uuid": "cf2000000000000020",
+                    "position": {
+                        "x": 2775,
+                        "y": 2886
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "cf:key.drop|GLFW_KEY_Q"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "soltar"
+                },
+                {
+                    "text": {
+                        "default": "Hand",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Mão"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Mano"
+                            }
+                        ]
+                    },
+                    "uuid": "cf2000000000000021",
+                    "position": {
+                        "x": 3422,
+                        "y": 2886
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "cf:key.swapOffhand|GLFW_KEY_F"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "trocar"
+                },
+                {
+                    "text": {
+                        "default": "Buttons",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Botões"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Botones"
+                            }
+                        ]
+                    },
+                    "uuid": "cf2000000000000022",
+                    "position": {
+                        "x": 4068,
+                        "y": 2886
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "launcher_event",
+                            "key": "launcher.event.cf_atalhos"
+                        },
+                        {
+                            "type": "hide_layer",
+                            "key": "cf00000000b1"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "ajustes"
+                }
+            ],
+            "textBoxes": [],
+            "joystickButtons": []
+        },
+        {
+            "name": "Topo",
+            "uuid": "cf00000000c1",
+            "hide": false,
+            "visibilityType": "in_game",
+            "normalButtons": [
                 {
                     "text": {
                         "default": "Chat",
@@ -297,17 +489,17 @@
                             }
                         ]
                     },
-                    "uuid": "eb95c5df997842539a",
+                    "uuid": "cf2000000000000010",
                     "position": {
-                        "x": 2122,
-                        "y": 100
+                        "x": 1483,
+                        "y": 199
                     },
                     "buttonSize": {
                         "type": "percentage",
                         "widthDp": 50,
                         "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
                         "widthReference": "screen_width",
                         "heightReference": "screen_width"
                     },
@@ -316,279 +508,13 @@
                     "clickEvents": [
                         {
                             "type": "key",
-                            "key": "GLFW_KEY_T"
+                            "key": "cf:key.chat|GLFW_KEY_T"
                         }
                     ],
                     "isSwipple": false,
                     "isPenetrable": false,
                     "isToggleable": false,
                     "icon": "chat"
-                },
-                {
-                    "text": {
-                        "default": "Keyboard",
-                        "matchQueue": [
-                            {
-                                "language_tag": "pt",
-                                "value": "Teclado"
-                            },
-                            {
-                                "language_tag": "es",
-                                "value": "Teclado"
-                            }
-                        ]
-                    },
-                    "uuid": "bd02bca5cd894f0da5",
-                    "position": {
-                        "x": 2825,
-                        "y": 100
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000001",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "launcher_event",
-                            "key": "launcher.event.switch_ime"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false,
-                    "icon": "teclado"
-                }
-            ]
-        },
-        {
-            "name": "control",
-            "uuid": "9cad88ccdb1c",
-            "hide": false,
-            "visibilityType": "in_game",
-            "normalButtons": [
-                {
-                    "text": {
-                        "default": "Run",
-                        "matchQueue": [
-                            {
-                                "language_tag": "pt",
-                                "value": "Correr"
-                            },
-                            {
-                                "language_tag": "es",
-                                "value": "Correr"
-                            }
-                        ]
-                    },
-                    "uuid": "7cbfd1caa467471fb4",
-                    "position": {
-                        "x": 1418,
-                        "y": 2860
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000001",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "key",
-                            "key": "GLFW_KEY_LEFT_CONTROL"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false,
-                    "icon": "correr"
-                },
-                {
-                    "text": {
-                        "default": "Alt",
-                        "matchQueue": []
-                    },
-                    "uuid": "2aee05995e024ae4a5",
-                    "position": {
-                        "x": 2122,
-                        "y": 2860
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000001",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "key",
-                            "key": "GLFW_KEY_LEFT_ALT"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false
-                }
-            ]
-        },
-        {
-            "name": "cobblefrontier",
-            "uuid": "c0bb1ef40001",
-            "hide": false,
-            "visibilityType": "in_game",
-            "normalButtons": [
-                {
-                    "text": {
-                        "default": "",
-                        "matchQueue": []
-                    },
-                    "uuid": "c0bb1ef40000000001",
-                    "position": {
-                        "x": 9243,
-                        "y": 100
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000001",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "key",
-                            "key": "GLFW_KEY_UP"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false,
-                    "icon": "cima"
-                },
-                {
-                    "text": {
-                        "default": "Phone",
-                        "matchQueue": [
-                            {
-                                "language_tag": "pt",
-                                "value": "Celular"
-                            },
-                            {
-                                "language_tag": "es",
-                                "value": "Móvil"
-                            }
-                        ]
-                    },
-                    "uuid": "c0bb1ef40000000002",
-                    "position": {
-                        "x": 9947,
-                        "y": 1480
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000001",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "key",
-                            "key": "GLFW_KEY_P"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false,
-                    "icon": "celular"
-                },
-                {
-                    "text": {
-                        "default": "",
-                        "matchQueue": []
-                    },
-                    "uuid": "c0bb1ef40000000003",
-                    "position": {
-                        "x": 9243,
-                        "y": 1480
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000001",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "key",
-                            "key": "GLFW_KEY_DOWN"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false,
-                    "icon": "baixo"
-                },
-                {
-                    "text": {
-                        "default": "Poké",
-                        "matchQueue": []
-                    },
-                    "uuid": "c0bb1ef40000000004",
-                    "position": {
-                        "x": 8539,
-                        "y": 100
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000001",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "key",
-                            "key": "GLFW_KEY_R"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false,
-                    "icon": "pokebola"
                 },
                 {
                     "text": {
@@ -604,17 +530,17 @@
                             }
                         ]
                     },
-                    "uuid": "cf0bb1ef4000100005",
+                    "uuid": "cf2000000000000011",
                     "position": {
-                        "x": 8539,
-                        "y": 1480
+                        "x": 2129,
+                        "y": 199
                     },
                     "buttonSize": {
                         "type": "percentage",
                         "widthDp": 50,
                         "heightDp": 50,
-                        "widthPercentage": 620,
-                        "heightPercentage": 500,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
                         "widthReference": "screen_width",
                         "heightReference": "screen_width"
                     },
@@ -623,89 +549,113 @@
                     "clickEvents": [
                         {
                             "type": "key",
-                            "key": "GLFW_KEY_M"
+                            "key": "cf:key.cobblemon.summary|GLFW_KEY_M"
                         }
                     ],
                     "isSwipple": false,
                     "isPenetrable": false,
                     "isToggleable": false,
                     "icon": "time"
-                }
-            ],
-            "textBoxes": []
-        },
-        {
-            "name": "layer2",
-            "uuid": "81548d8b5adb",
-            "hide": false,
-            "visibilityType": "always",
-            "normalButtons": [
-                {
-                    "text": {
-                        "default": "Hit",
-                        "matchQueue": [
-                            {
-                                "language_tag": "pt",
-                                "value": "Bater"
-                            },
-                            {
-                                "language_tag": "es",
-                                "value": "Golpear"
-                            }
-                        ]
-                    },
-                    "uuid": "90dd63546ff14a92be",
-                    "position": {
-                        "x": 9000,
-                        "y": 7450
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 780,
-                        "heightPercentage": 780,
-                        "widthReference": "screen_width",
-                        "heightReference": "screen_width"
-                    },
-                    "buttonStyle": "cf0000000003",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "launcher_event",
-                            "key": "GLFW_MOUSE_BUTTON_LEFT"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": true,
-                    "isToggleable": false,
-                    "icon": "espada"
                 },
                 {
                     "text": {
-                        "default": "Use",
+                        "default": "More",
                         "matchQueue": [
                             {
                                 "language_tag": "pt",
-                                "value": "Usar"
+                                "value": "Mais"
                             },
                             {
                                 "language_tag": "es",
-                                "value": "Usar"
+                                "value": "Más"
                             }
                         ]
                     },
-                    "uuid": "96e156843d754adda4",
+                    "uuid": "cf2000000000000012",
                     "position": {
-                        "x": 9900,
-                        "y": 7450
+                        "x": 2775,
+                        "y": 199
                     },
                     "buttonSize": {
                         "type": "percentage",
                         "widthDp": 50,
                         "heightDp": 50,
-                        "widthPercentage": 780,
-                        "heightPercentage": 780,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "switch_layer",
+                            "key": "cf00000000b1"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "mais"
+                }
+            ],
+            "textBoxes": [],
+            "joystickButtons": []
+        },
+        {
+            "name": "Acao",
+            "uuid": "cf00000000d1",
+            "hide": false,
+            "visibilityType": "in_game",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "",
+                        "matchQueue": []
+                    },
+                    "uuid": "cf2000000000000001",
+                    "position": {
+                        "x": 9781,
+                        "y": 9451
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 860,
+                        "heightPercentage": 860,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000002",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_SPACE"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "pular"
+                },
+                {
+                    "text": {
+                        "default": "",
+                        "matchQueue": []
+                    },
+                    "uuid": "cf2000000000000002",
+                    "position": {
+                        "x": 9783,
+                        "y": 6919
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 800,
+                        "heightPercentage": 800,
                         "widthReference": "screen_width",
                         "heightReference": "screen_width"
                     },
@@ -724,29 +674,52 @@
                 },
                 {
                     "text": {
-                        "default": "Sneak",
-                        "matchQueue": [
-                            {
-                                "language_tag": "pt",
-                                "value": "Agachar"
-                            },
-                            {
-                                "language_tag": "es",
-                                "value": "Agachar"
-                            }
-                        ]
+                        "default": "",
+                        "matchQueue": []
                     },
-                    "uuid": "53bea7b9f6974f6b9a",
+                    "uuid": "cf2000000000000003",
                     "position": {
-                        "x": 9000,
-                        "y": 9800
+                        "x": 8739,
+                        "y": 8108
                     },
                     "buttonSize": {
                         "type": "percentage",
                         "widthDp": 50,
                         "heightDp": 50,
-                        "widthPercentage": 780,
-                        "heightPercentage": 780,
+                        "widthPercentage": 800,
+                        "heightPercentage": 800,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000003",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "launcher_event",
+                            "key": "GLFW_MOUSE_BUTTON_LEFT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": true,
+                    "isToggleable": false,
+                    "icon": "espada"
+                },
+                {
+                    "text": {
+                        "default": "",
+                        "matchQueue": []
+                    },
+                    "uuid": "cf2000000000000004",
+                    "position": {
+                        "x": 8638,
+                        "y": 9846
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 600,
+                        "heightPercentage": 600,
                         "widthReference": "screen_width",
                         "heightReference": "screen_width"
                     },
@@ -765,29 +738,52 @@
                 },
                 {
                     "text": {
-                        "default": "Jump",
-                        "matchQueue": [
-                            {
-                                "language_tag": "pt",
-                                "value": "Pular"
-                            },
-                            {
-                                "language_tag": "es",
-                                "value": "Saltar"
-                            }
-                        ]
+                        "default": "",
+                        "matchQueue": []
                     },
-                    "uuid": "ece30bbe48204713ae",
+                    "uuid": "cf2000000000000005",
                     "position": {
-                        "x": 9900,
-                        "y": 9800
+                        "x": 8772,
+                        "y": 5767
                     },
                     "buttonSize": {
                         "type": "percentage",
                         "widthDp": 50,
                         "heightDp": 50,
-                        "widthPercentage": 780,
-                        "heightPercentage": 780,
+                        "widthPercentage": 720,
+                        "heightPercentage": 720,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000003",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "cf:key.cobblemon.throwpartypokemon|GLFW_KEY_R"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "pokebola"
+                },
+                {
+                    "text": {
+                        "default": "",
+                        "matchQueue": []
+                    },
+                    "uuid": "cf2000000000000006",
+                    "position": {
+                        "x": 9316,
+                        "y": 4825
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 500,
+                        "heightPercentage": 500,
                         "widthReference": "screen_width",
                         "heightReference": "screen_width"
                     },
@@ -796,21 +792,254 @@
                     "clickEvents": [
                         {
                             "type": "key",
-                            "key": "GLFW_KEY_SPACE"
+                            "key": "cf:key.cobblemon.upshiftparty|GLFW_KEY_UP"
                         }
                     ],
                     "isSwipple": false,
                     "isPenetrable": false,
                     "isToggleable": false,
-                    "icon": "pular"
+                    "icon": "cima"
+                },
+                {
+                    "text": {
+                        "default": "",
+                        "matchQueue": []
+                    },
+                    "uuid": "cf2000000000000007",
+                    "position": {
+                        "x": 9905,
+                        "y": 4825
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 500,
+                        "heightPercentage": 500,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000002",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "cf:key.cobblemon.downshiftparty|GLFW_KEY_DOWN"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "baixo"
+                },
+                {
+                    "text": {
+                        "default": "",
+                        "matchQueue": []
+                    },
+                    "uuid": "cf2000000000000008",
+                    "position": {
+                        "x": 7754,
+                        "y": 9848
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 560,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000002",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "cf:key.inventory|GLFW_KEY_E"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "bolsa"
+                },
+                {
+                    "text": {
+                        "default": "",
+                        "matchQueue": []
+                    },
+                    "uuid": "cf2000000000000009",
+                    "position": {
+                        "x": 2696,
+                        "y": 5884
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 540,
+                        "heightPercentage": 540,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000002",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "cf:key.sprint|GLFW_KEY_LEFT_CONTROL"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": true,
+                    "icon": "correr"
                 }
-            ]
+            ],
+            "textBoxes": [],
+            "joystickButtons": []
         },
         {
-            "name": "move",
-            "uuid": "befebb63d5bf",
+            "name": "Menus",
+            "uuid": "cf00000000e1",
+            "hide": false,
+            "visibilityType": "in_menu",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "Close",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Fechar"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Cerrar"
+                            }
+                        ]
+                    },
+                    "uuid": "cf2000000000000023",
+                    "position": {
+                        "x": 106,
+                        "y": 199
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_ESCAPE"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "fechar"
+                },
+                {
+                    "text": {
+                        "default": "Keys",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Teclado"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Teclado"
+                            }
+                        ]
+                    },
+                    "uuid": "cf2000000000000024",
+                    "position": {
+                        "x": 752,
+                        "y": 199
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "launcher_event",
+                            "key": "launcher.event.switch_ime"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false,
+                    "icon": "teclado"
+                },
+                {
+                    "text": {
+                        "default": "Quick",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Rápido"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Rápido"
+                            }
+                        ]
+                    },
+                    "uuid": "cf2000000000000025",
+                    "position": {
+                        "x": 1398,
+                        "y": 199
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 560,
+                        "heightPercentage": 480,
+                        "widthReference": "screen_width",
+                        "heightReference": "screen_width"
+                    },
+                    "buttonStyle": "cf0000000001",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_LEFT_SHIFT"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": true,
+                    "icon": "rapido"
+                }
+            ],
+            "textBoxes": [],
+            "joystickButtons": []
+        },
+        {
+            "name": "Andar",
+            "uuid": "cf00000000f1",
             "hide": false,
             "visibilityType": "in_game",
+            "normalButtons": [],
+            "textBoxes": [],
             "joystickButtons": [
                 {
                     "uuid": "b581292c47294e099d",

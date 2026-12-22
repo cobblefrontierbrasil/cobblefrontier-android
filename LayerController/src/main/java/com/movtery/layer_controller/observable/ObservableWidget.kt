@@ -28,6 +28,7 @@ import androidx.compose.ui.unit.IntSize
 import com.movtery.layer_controller.data.ButtonPosition
 import com.movtery.layer_controller.data.ButtonSize
 import com.movtery.layer_controller.data.VisibilityType
+import com.movtery.layer_controller.data.vezes
 import com.movtery.layer_controller.event.EventHandler
 
 /**
@@ -73,6 +74,9 @@ abstract class ObservableWidget {
      * 存入组件的大小属性
      */
     internal abstract fun putWidgetSize(size: ButtonSize)
+
+    /** CobbleFrontier: usado pela tela simples de botões */
+    fun mudarTamanho(fator: Float) = putWidgetSize(widgetSize.vezes(fator))
 
     /**
      * 控件的交互行为模型

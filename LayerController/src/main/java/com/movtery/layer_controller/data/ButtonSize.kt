@@ -127,6 +127,14 @@ data class ButtonSize(
     }
 }
 
+/** CobbleFrontier: aumenta ou diminui mantendo o formato. */
+fun ButtonSize.vezes(fator: Float): ButtonSize = copy(
+    widthDp = (widthDp * fator).coerceAtLeast(MIN_SIZE_DP),
+    heightDp = (heightDp * fator).coerceAtLeast(MIN_SIZE_DP),
+    widthPercentage = (widthPercentage * fator).toInt().coerceIn(300, 5000),
+    heightPercentage = (heightPercentage * fator).toInt().coerceIn(300, 5000)
+)
+
 /**
  * 默认大小：以百分比值进行存储
  */

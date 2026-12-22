@@ -19,6 +19,7 @@
 package com.movtery.zalithlauncher.ui.control.event
 
 import com.movtery.inputmap.keycodes.ControlEventKeycode
+import com.movtery.zalithlauncher.game.keycodes.mapToKeycode
 import org.lwjgl.glfw.CallbackBridge
 
 /**
@@ -29,6 +30,7 @@ fun lwjglEvent(
     isMouse: Boolean,
     isPressed: Boolean
 ) {
+    if (eventKey.startsWith(ACAO_DO_JOGO)) return acaoDoJogo(eventKey, isPressed)
     val keycode: Int = ControlEventKeycode.getKeycodeFromEvent(eventKey)?.toInt() ?: return
 
     if (isMouse) {
@@ -38,6 +40,21 @@ fun lwjglEvent(
         CallbackBridge.setModifiers(keycode, isPressed)
     }
 }
+
+//CobbleFrontier: botão ligado à ação do jogo, não à tecla. "cf:key.inventory|GLFW_KEY_E" aperta a tecla que
+//estiver nos controles do Minecraft para aquela ação; se a pessoa trocar lá, o botão continua certo.
+const val ACAO_DO_JOGO = "cf:"
+
+private fun acaoDoJogo(evento: String, apertado: Boolean) {
+    val (acao, padrao) = evento.removePrefix(ACAO_DO_JOGO).split('|', limit = 2).let { it[0] to it.getOrElse(1) { "" } }
+    val tecla = mapToKeycode("key_$acao", "")?.takeIf { it > 0 }
+        ?: ControlEventKeycode.getKeycodeFromEvent(padrao)?.toInt() ?: return
+    CallbackBridge.sendKeyPress(tecla, CallbackBridge.getCurrentMods(), apertado)
+    CallbackBridge.setModifiers(tecla, apertado)
+}
+
+/** Abre a tela simples de botões e atalhos (frontier/Atalhos.kt) */
+const val LAUNCHER_EVENT_ATALHOS = "launcher.event.cf_atalhos"
 
 //启动器点击事件
 

@@ -94,6 +94,9 @@ import com.movtery.zalithlauncher.ui.components.LittleTextLabel
 import com.movtery.zalithlauncher.ui.components.MenuState
 import com.movtery.zalithlauncher.ui.components.rememberBoxSize
 import com.movtery.zalithlauncher.ui.control.MinecraftHotbar
+import com.movtery.zalithlauncher.frontier.Atalhos
+import com.movtery.zalithlauncher.ui.control.event.LAUNCHER_EVENT_ATALHOS
+import com.movtery.zalithlauncher.ui.control.event.LAUNCHER_EVENT_SWITCH_MENU
 import com.movtery.zalithlauncher.ui.control.event.launcherEvent
 import com.movtery.zalithlauncher.ui.control.event.lwjglEvent
 import com.movtery.zalithlauncher.ui.control.gamepad.GamepadKeyListener
@@ -303,6 +306,10 @@ private class GameViewModel(
                 )
             }
             ClickEvent.Type.LauncherEvent -> {
+                if (key == LAUNCHER_EVENT_ATALHOS) {
+                    if (pressed) abrirAtalhos()
+                    return
+                }
                 launcherEvent(
                     eventKey = key,
                     isPressed = pressed,
@@ -384,6 +391,26 @@ private class GameViewModel(
                 editorRefresh++
             }
         }
+    }
+
+    /** Tela simples de botões e atalhos aberta */
+    var atalhosAbertos by mutableStateOf(false)
+        private set
+
+    fun abrirAtalhos() {
+        if (isEditingLayout || currentControlFile == null) return
+        clearState()
+        atalhosAbertos = true
+    }
+
+    fun fecharAtalhos() {
+        atalhosAbertos = false
+        viewModelScope.launch(Dispatchers.Main) { loadControlLayout(currentControlFile) }
+    }
+
+    /** Sem a bolinha do menu, é pelos botões que se chega aos ajustes; se não houver nenhum, o voltar abre o menu. */
+    fun temBotaoDeAjustes() = observableLayout?.layers?.value.orEmpty().any { camada ->
+        camada.normalButtons.value.any { b -> b.clickEvents.any { it.key == LAUNCHER_EVENT_ATALHOS || it.key == LAUNCHER_EVENT_SWITCH_MENU } }
     }
 
     /**
@@ -600,9 +627,9 @@ fun GameScreen(
         getUserName = getAccountName
     )
 
-    LaunchedEffect(viewModel.isEditingLayout, viewModel.gameMenuState) {
+    LaunchedEffect(viewModel.isEditingLayout, viewModel.gameMenuState, viewModel.atalhosAbertos) {
         //向VMActivity同步状态，编辑控制布局或打开游戏菜单时，不会继续处理按键事件
-        val allowKeyHandle = !viewModel.isEditingLayout && viewModel.gameMenuState != MenuState.SHOW
+        val allowKeyHandle = !viewModel.isEditingLayout && !viewModel.atalhosAbertos && viewModel.gameMenuState != MenuState.SHOW
         eventViewModel.sendEvent(EventViewModel.Event.Game.KeyHandle(allowKeyHandle))
     }
 
@@ -641,7 +668,7 @@ fun GameScreen(
     ) {
         val screenSize = rememberBoxSize()
 
-        if (!viewModel.isEditingLayout) {
+        if (!viewModel.isEditingLayout && !viewModel.atalhosAbertos) {
             val displayLayoutState = rememberGameDisplayLayoutState(screenSize)
 
             if (ControlSettings.gamepadControl.state) {
@@ -682,7 +709,7 @@ fun GameScreen(
                 observedLayout = viewModel.observableLayout,
                 eventHandler = viewModel.eventHandler,
                 checkOccupiedPointers = { viewModel.occupiedPointers.contains(it) },
-                opacity = { (controlsOpacity.toFloat() / 100f).coerceIn(0f, 1f) },
+                opacity = { if (showGameInfo) 0f else (controlsOpacity.toFloat() / 100f).coerceIn(0f, 1f) },
                 markPointerAsMoveOnly = { viewModel.moveOnlyPointers.add(it) },
                 onOccupiedPointer = { viewModel.occupiedPointers.add(it) },
                 onReleasePointer = { viewModel.occupiedPointers.remove(it) },
@@ -810,7 +837,18 @@ fun GameScreen(
             }
         )
 
-        if (viewModel.isEditingLayout) {
+        if (viewModel.atalhosAbertos) {
+            viewModel.currentControlFile?.let {
+                Atalhos(
+                    arquivo = it,
+                    onFechar = viewModel::fecharAtalhos,
+                    onMaisOpcoes = {
+                        viewModel.fecharAtalhos()
+                        viewModel.switchMenu()
+                    }
+                )
+            }
+        } else if (viewModel.isEditingLayout) {
             viewModel.currentControlFile?.let {
                 ControlEditor(
                     viewModel = editorViewModel,
@@ -869,7 +907,9 @@ fun GameScreen(
             .collect { event ->
                 when (event) {
                     is EventViewModel.Event.Game.OnBack -> {
-                        if (viewModel.isEditingLayout) {
+                        if (viewModel.atalhosAbertos) {
+                            viewModel.fecharAtalhos()
+                        } else if (viewModel.isEditingLayout) {
                             //处于控制布局编辑模式
                             editorViewModel.onBackPressed(
                                 context = context,
@@ -877,7 +917,7 @@ fun GameScreen(
                                     viewModel.exitControlEditor()
                                 }
                             )
-                        } else if (!GameUiSettings.showMenuBall.getValue()) {
+                        } else if (!GameUiSettings.showMenuBall.getValue() && !viewModel.temBotaoDeAjustes()) {
                             viewModel.switchMenu()
                         } else {
                             //按下返回键

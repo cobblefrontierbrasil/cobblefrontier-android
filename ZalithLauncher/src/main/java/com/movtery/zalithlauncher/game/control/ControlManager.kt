@@ -50,7 +50,7 @@ private const val TAG = "ControlManager"
  * 控制布局管理者
  */
 /** Aumentar quando o default_layout.json mudar e todo mundo precisar receber. */
-private const val VERSAO_DOS_BOTOES = 2
+private const val VERSAO_DOS_BOTOES = 3
 
 object ControlManager {
     private val scope = CoroutineScope(Dispatchers.IO)

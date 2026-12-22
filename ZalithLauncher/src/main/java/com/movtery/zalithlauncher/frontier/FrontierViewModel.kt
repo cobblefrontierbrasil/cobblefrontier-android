@@ -233,6 +233,7 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
         val versao = VersionsManager.loadVersion(getGameHome(), VERSAO)?.takeIf { it.isValid() }
             ?: throw ListaInvalidaException("instalação incompleta")
         VersionsManager.refresh(TAG, VERSAO)
+        PerfilCelular.aplicar(app, pasta)
         _estado.value = Estado.Parado
         Aparelho.abriu(app)
         _entrar.send(Entrada(versao, pacote.endereco))
