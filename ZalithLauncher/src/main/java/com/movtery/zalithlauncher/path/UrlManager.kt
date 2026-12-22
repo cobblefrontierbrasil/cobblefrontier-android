@@ -50,7 +50,12 @@ const val URL_MCMOD: String = "https://www.mcmod.cn/"
 const val URL_MINECRAFT_VERSION_REPOS: String = "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json"
 const val URL_MINECRAFT_ASSETS_INDEX: String = "https://launchermeta.mojang.com/v1/packages"
 const val URL_MINECRAFT_PURCHASE = "https://www.xbox.com/games/store/minecraft-java-bedrock-edition-for-pc/9nxp44l49shj"
-const val URL_PROJECT: String = "https://github.com/ZalithLauncher/ZalithLauncher2"
+/** Projeto original, do qual este app é uma versão modificada não oficial */
+const val URL_ZALITH: String = "https://github.com/ZalithLauncher/ZalithLauncher2"
+/** Código-fonte desta versão (GPL-3.0) */
+const val URL_PROJECT: String = "https://loja.redefrontier.com.br/baixar/launcher/android/codigo-fonte.zip"
+/** Última versão do app, no formato de RemoteData */
+const val URL_VERSAO_APP: String = "https://loja.redefrontier.com.br/baixar/launcher/android/versao.json"
 const val URL_PROJECT_INFO: String = "https://api.github.com/repos/ZalithLauncher/Zalith-Info/contents"
 const val URL_PROJECT_INFO_GITEE: String = "https://gitee.com/movtery/Zalith-Info/raw/main"
 const val URL_PROJECT_INFO_MIAWA: String = "https://repo.miawa.cn/zalith-info"

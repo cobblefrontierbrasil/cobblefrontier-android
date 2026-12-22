@@ -40,7 +40,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.movtery.zalithlauncher.BuildConfig
 import com.movtery.zalithlauncher.R
-import com.movtery.zalithlauncher.projectInfoSources
+import com.movtery.zalithlauncher.path.URL_VERSAO_APP
 import com.movtery.zalithlauncher.ui.components.MarqueeText
 import com.movtery.zalithlauncher.ui.components.SimpleListDialog
 import com.movtery.zalithlauncher.ui.screens.content.elements.DisabledAlpha
@@ -50,7 +50,9 @@ import com.movtery.zalithlauncher.upgrade.RemoteData
 import com.movtery.zalithlauncher.upgrade.TooFrequentOperationException
 import com.movtery.zalithlauncher.upgrade.UpgradePrefs
 import com.movtery.zalithlauncher.utils.logging.Logger
+import com.movtery.zalithlauncher.utils.network.NamedTextSource
 import com.movtery.zalithlauncher.utils.network.fetchJsonFromSources
+import com.movtery.zalithlauncher.utils.network.fetchStringFromUrl
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -180,7 +182,7 @@ class LauncherUpgradeViewModel: ViewModel() {
         return withContext(Dispatchers.IO) {
             runCatching {
                 fetchJsonFromSources(
-                    sources = projectInfoSources("v2/latest_version_md.json"),
+                    sources = listOf(NamedTextSource("cobblefrontier") { fetchStringFromUrl(URL_VERSAO_APP) }),
                     deserializer = RemoteData.serializer()
                 )
             }.getOrElse { e ->

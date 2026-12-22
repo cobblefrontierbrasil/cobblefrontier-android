@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cf_nick">Nick</string>
+    <string name="cf_nick_regra">De 3 a 16 letras, números o _</string>
+    <string name="cf_jogar">Jugar</string>
+    <string name="cf_conferindo">Comprobando…</string>
+    <string name="cf_ajuda">Ayuda en Discord</string>
+    <string name="cf_site">Sitio web</string>
+    <string name="cf_online">En línea · %1$d jugando</string>
+    <string name="cf_sem_resposta">Consultando el servidor…</string>
+    <string name="cf_nao_oficial">Versión modificada no oficial de Zalith Launcher 2</string>
+    <string name="cf_sem_vinculo">Sin vínculo con Mojang ni Microsoft</string>
+    <string name="cf_instalando">Preparando CobbleFrontier</string>
+    <string name="cf_tarefa_modpack">Modpack CobbleFrontier %1$s</string>
+    <string name="cf_tarefa_progresso">%1$s de %2$s</string>
+    <string name="cf_nick_original_titulo">Este nick es de una cuenta original</string>
+    <string name="cf_nick_original_texto">%1$s pertenece a una cuenta original de Minecraft. Puedes jugar con él, pero la primera conexión mostrará “Sesión no válida”.\n\nCuando pase, vuelve y conéctate de nuevo antes de 10 minutos. Entonces el servidor te pedirá la contraseña.\n\nSi el dueño de la cuenta original ya jugó aquí, el nick es solo suyo. Lo más fácil es elegir otro nick.</string>
+    <string name="cf_nick_original_continuar">Continuar de todos modos</string>
+    <string name="cf_nick_original_trocar">Cambiar de nick</string>
+    <string name="cf_dados_titulo">Estás usando datos móviles</string>
+    <string name="cf_dados_texto">El juego necesita descargar cerca de %1$s. Es mejor usar Wi-Fi.</string>
+    <string name="cf_dados_baixar">Descargar igualmente</string>
+    <string name="cf_erro_titulo">No se pudo abrir el juego</string>
+    <string name="cf_erro_espaco">Falta espacio en el móvil. Se necesitan cerca de %1$s y hay %2$s libres.</string>
+    <string name="cf_erro_assinatura">La lista del modpack no pasó la comprobación de seguridad, así que no se instaló nada. Inténtalo más tarde y, si continúa, avisa en Discord.</string>
+    <string name="cf_erro_rede">La descarga falló. Revisa tu internet y toca Jugar otra vez: continúa con los archivos ya descargados.\n\n%1$s</string>
+    <string name="cf_erro_outro">Algo salió mal. Envíanos esto en Discord:\n\n%1$s</string>
+</resources>

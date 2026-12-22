@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cf_nick">Nickname</string>
+    <string name="cf_nick_regra">3 to 16 letters, numbers or _</string>
+    <string name="cf_jogar">Play</string>
+    <string name="cf_conferindo">Checking…</string>
+    <string name="cf_ajuda">Help on Discord</string>
+    <string name="cf_site">Website</string>
+    <string name="cf_online">Online · %1$d playing</string>
+    <string name="cf_sem_resposta">Checking the server…</string>
+    <string name="cf_nao_oficial">Unofficial Modified Version of Zalith Launcher 2</string>
+    <string name="cf_sem_vinculo">Not affiliated with Mojang or Microsoft</string>
+    <string name="cf_instalando">Preparing CobbleFrontier</string>
+    <string name="cf_tarefa_modpack">CobbleFrontier modpack %1$s</string>
+    <string name="cf_tarefa_progresso">%1$s of %2$s</string>
+    <string name="cf_nick_original_titulo">This nickname belongs to an original account</string>
+    <string name="cf_nick_original_texto">%1$s belongs to an original Minecraft account. You can play with it, but the first connection will show “Invalid session”.\n\nWhen that happens, go back and connect again within 10 minutes. The server will then ask for your password.\n\nIf the owner of the original account has already played here, the nickname is theirs only. The easiest option is to pick another nickname.</string>
+    <string name="cf_nick_original_continuar">Continue anyway</string>
+    <string name="cf_nick_original_trocar">Change nickname</string>
+    <string name="cf_dados_titulo">You are on mobile data</string>
+    <string name="cf_dados_texto">The game needs to download about %1$s. Wi-Fi is better for this.</string>
+    <string name="cf_dados_baixar">Download anyway</string>
+    <string name="cf_erro_titulo">Could not open the game</string>
+    <string name="cf_erro_espaco">Not enough free space. You need about %1$s and there is %2$s free.</string>
+    <string name="cf_erro_assinatura">The modpack list failed the security check, so nothing was installed. Try again later and, if it continues, let us know on Discord.</string>
+    <string name="cf_erro_rede">The download failed. Check your internet and tap Play again: it continues from the files already downloaded.\n\n%1$s</string>
+    <string name="cf_erro_outro">Something went wrong. Send this to us on Discord:\n\n%1$s</string>
+</resources>

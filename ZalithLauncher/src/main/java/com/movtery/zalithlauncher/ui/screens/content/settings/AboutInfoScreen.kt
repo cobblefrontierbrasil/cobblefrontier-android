@@ -61,6 +61,7 @@ import com.movtery.zalithlauncher.library.libraryData
 import com.movtery.zalithlauncher.path.URL_COMMUNITY
 import com.movtery.zalithlauncher.path.URL_MCMOD
 import com.movtery.zalithlauncher.path.URL_PROJECT
+import com.movtery.zalithlauncher.path.URL_ZALITH
 import com.movtery.zalithlauncher.path.URL_SUPPORT
 import com.movtery.zalithlauncher.path.URL_WEBLATE
 import com.movtery.zalithlauncher.ui.base.BaseScreen
@@ -121,6 +122,15 @@ fun AboutInfoScreen(
                                     Text(text = stringResource(R.string.about_launcher_project_link))
                                 }
                             }
+                        )
+
+                        LinkIconItem(
+                            icon = painterResource(R.drawable.ic_github),
+                            title = "$launcherName 2",
+                            text = stringResource(R.string.cf_nao_oficial) + ". " + stringResource(R.string.cf_sem_vinculo) + ".",
+                            openLicense = { openLicense(R.raw.gpl_3_license) },
+                            openLink = { openLink(URL_ZALITH) },
+                            useImage = false
                         )
 
                         ButtonIconItem(

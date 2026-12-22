@@ -1,0 +1,92 @@
+name: Montar o app
+
+# Debug: para testar no celular. Release: para publicar (precisa dos segredos da chave).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      tipo:
+        description: "Tipo de montagem"
+        type: choice
+        options: [Debug, Release]
+        default: Debug
+
+permissions:
+  contents: read
+
+concurrency:
+  group: montar-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TIPO: ${{ inputs.tipo || 'Debug' }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          add-job-summary: on-failure
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,i686-linux-android,x86_64-linux-android
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            PetLib/rust/target
+          key: petlib-rust-${{ runner.os }}-${{ hashFiles('PetLib/rust/Cargo.lock') }}
+          restore-keys: petlib-rust-${{ runner.os }}-
+
+      - name: cargo-ndk
+        run: |
+          version="4.1.2"
+          curl -fsSL "https://github.com/bbqsrc/cargo-ndk/releases/download/v${version}/cargo-ndk-x86_64-unknown-linux-gnu-v${version}.tgz" |
+            tar xz -C "$HOME/.cargo/bin" --strip-components=1
+          chmod +x "$HOME/.cargo/bin"/cargo-ndk*
+          cargo ndk --version
+
+      - name: Android NDK
+        run: |
+          ndk=$(ls -d "$ANDROID_HOME"/ndk/* 2>/dev/null | sort -V | tail -1)
+          if [ -z "$ndk" ] || [ ! -f "$ndk/source.properties" ]; then
+            sdkmanager --install "ndk;27.0.12077973"
+            ndk=$(ls -d "$ANDROID_HOME"/ndk/* | sort -V | tail -1)
+          fi
+          test -f "$ndk/source.properties"
+          echo "ANDROID_NDK_HOME=$ndk" >> "$GITHUB_ENV"
+
+      - name: Chave de assinatura
+        if: env.TIPO == 'Release'
+        env:
+          CHAVE_BASE64: ${{ secrets.CHAVE_BASE64 }}
+        run: |
+          test -n "$CHAVE_BASE64" || { echo "::error::Falta o segredo CHAVE_BASE64"; exit 1; }
+          printf '%s' "$CHAVE_BASE64" | base64 -d > "$RUNNER_TEMP/cobblefrontier.jks"
+          echo "STORE_FILE=$RUNNER_TEMP/cobblefrontier.jks" >> "$GITHUB_ENV"
+
+      - name: Montar (arm64)
+        env:
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew "ZalithLauncher:assemble${TIPO}" -Darch=arm64
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: CobbleFrontier-${{ env.TIPO }}
+          path: ZalithLauncher/build/outputs/apk/**/*.apk
+          if-no-files-found: error

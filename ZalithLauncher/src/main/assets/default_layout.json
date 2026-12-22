@@ -48,8 +48,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2289,
                         "heightPercentage": 1100,
                         "widthReference": "screen_height",
@@ -73,6 +73,10 @@
                         {
                             "type": "switch_layer",
                             "key": "befebb63d5bf"
+                        },
+                        {
+                            "type": "switch_layer",
+                            "key": "c0bb1ef40001"
                         }
                     ],
                     "isSwipple": false,
@@ -99,8 +103,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2289,
                         "heightPercentage": 1100,
                         "widthReference": "screen_height",
@@ -130,8 +134,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 1200,
                         "heightPercentage": 1200,
                         "widthReference": "screen_height",
@@ -161,8 +165,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2289,
                         "heightPercentage": 1100,
                         "widthReference": "screen_height",
@@ -192,8 +196,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2289,
                         "heightPercentage": 1100,
                         "widthReference": "screen_height",
@@ -223,8 +227,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2289,
                         "heightPercentage": 1100,
                         "widthReference": "screen_height",
@@ -254,8 +258,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2289,
                         "heightPercentage": 1100,
                         "widthReference": "screen_height",
@@ -294,8 +298,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2289,
                         "heightPercentage": 1100,
                         "widthReference": "screen_height",
@@ -333,8 +337,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2621,
                         "heightPercentage": 1100,
                         "widthReference": "screen_height",
@@ -364,8 +368,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2621,
                         "heightPercentage": 1100,
                         "widthReference": "screen_height",
@@ -384,6 +388,148 @@
                     "isToggleable": false
                 }
             ]
+        },
+        {
+            "name": "cobblefrontier",
+            "uuid": "c0bb1ef40001",
+            "hide": false,
+            "visibilityType": "in_game",
+            "normalButtons": [
+                {
+                    "text": {
+                        "default": "▲",
+                        "matchQueue": []
+                    },
+                    "uuid": "c0bb1ef40000000001",
+                    "position": {
+                        "x": 8846,
+                        "y": 1239
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 2289,
+                        "heightPercentage": 1100,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "43f4fb63f80a",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_UP"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Phone",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Celular"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Móvil"
+                            }
+                        ]
+                    },
+                    "uuid": "c0bb1ef40000000002",
+                    "position": {
+                        "x": 10000,
+                        "y": 1239
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 2289,
+                        "heightPercentage": 1100,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "21b054786830",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_P"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "▼",
+                        "matchQueue": []
+                    },
+                    "uuid": "c0bb1ef40000000003",
+                    "position": {
+                        "x": 8846,
+                        "y": 2478
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 2289,
+                        "heightPercentage": 1100,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "a5824dc0029d",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_DOWN"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Poké",
+                        "matchQueue": []
+                    },
+                    "uuid": "c0bb1ef40000000004",
+                    "position": {
+                        "x": 10000,
+                        "y": 2478
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 2289,
+                        "heightPercentage": 1100,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "0fa337d97f90",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_R"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                }
+            ],
+            "textBoxes": []
         },
         {
             "name": "layer2",
@@ -412,8 +558,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2150,
                         "heightPercentage": 1380,
                         "widthReference": "screen_height",
@@ -452,8 +598,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2150,
                         "heightPercentage": 1380,
                         "widthReference": "screen_height",
@@ -483,8 +629,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2150,
                         "heightPercentage": 1380,
                         "widthReference": "screen_height",
@@ -514,8 +660,8 @@
                     },
                     "buttonSize": {
                         "type": "percentage",
-                        "widthDp": 50.0,
-                        "heightDp": 50.0,
+                        "widthDp": 50,
+                        "heightDp": 50,
                         "widthPercentage": 2150,
                         "heightPercentage": 1380,
                         "widthReference": "screen_height",
@@ -565,8 +711,8 @@
             "animateSwap": false,
             "commonStyle": false,
             "lightStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -576,21 +722,21 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 40,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 40,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 }
             },
             "darkStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -600,16 +746,16 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 40,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 40,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 }
             }
         },
@@ -619,8 +765,8 @@
             "animateSwap": false,
             "commonStyle": false,
             "lightStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -630,21 +776,21 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 40,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 40,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 }
             },
             "darkStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -654,16 +800,16 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 40,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 40,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 }
             }
         },
@@ -673,8 +819,8 @@
             "animateSwap": false,
             "commonStyle": false,
             "lightStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -684,21 +830,21 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 40,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 40,
+                    "bottomStart": 0
                 }
             },
             "darkStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -708,16 +854,16 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 40,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 40,
+                    "bottomStart": 0
                 }
             }
         },
@@ -727,8 +873,8 @@
             "animateSwap": false,
             "commonStyle": false,
             "lightStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -738,21 +884,21 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 40.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 40
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 40.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 40
                 }
             },
             "darkStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -762,16 +908,16 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 40.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 40
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 40.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 40
                 }
             }
         },
@@ -781,8 +927,8 @@
             "animateSwap": false,
             "commonStyle": false,
             "lightStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -792,21 +938,21 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 40,
+                    "bottomEnd": 40,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 40,
+                    "bottomEnd": 40,
+                    "bottomStart": 0
                 }
             },
             "darkStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -816,16 +962,16 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 40,
+                    "bottomEnd": 40,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 40,
+                    "bottomEnd": 40,
+                    "bottomStart": 0
                 }
             }
         },
@@ -835,8 +981,8 @@
             "animateSwap": false,
             "commonStyle": false,
             "lightStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -846,21 +992,21 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 40.0
+                    "topStart": 40,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 40
                 },
                 "pressedBorderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 40.0
+                    "topStart": 40,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 40
                 }
             },
             "darkStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -870,16 +1016,16 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 40.0
+                    "topStart": 40,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 40
                 },
                 "pressedBorderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 40.0
+                    "topStart": 40,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 40
                 }
             }
         },
@@ -889,8 +1035,8 @@
             "animateSwap": false,
             "commonStyle": false,
             "lightStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -900,21 +1046,21 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 40.0
+                    "topStart": 40,
+                    "topEnd": 40,
+                    "bottomEnd": 40,
+                    "bottomStart": 40
                 },
                 "pressedBorderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 40.0
+                    "topStart": 40,
+                    "topEnd": 40,
+                    "bottomEnd": 40,
+                    "bottomStart": 40
                 }
             },
             "darkStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -924,16 +1070,16 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 40.0
+                    "topStart": 40,
+                    "topEnd": 40,
+                    "bottomEnd": 40,
+                    "bottomStart": 40
                 },
                 "pressedBorderRadius": {
-                    "topStart": 40.0,
-                    "topEnd": 40.0,
-                    "bottomEnd": 40.0,
-                    "bottomStart": 40.0
+                    "topStart": 40,
+                    "topEnd": 40,
+                    "bottomEnd": 40,
+                    "bottomStart": 40
                 }
             }
         },
@@ -943,8 +1089,8 @@
             "animateSwap": false,
             "commonStyle": false,
             "lightStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -954,21 +1100,21 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 }
             },
             "darkStyle": {
-                "alpha": 1.0,
-                "pressedAlpha": 1.0,
+                "alpha": 1,
+                "pressedAlpha": 1,
                 "backgroundColor": 2147483648,
                 "pressedBackgroundColor": 3012069512,
                 "contentColor": 4294967295,
@@ -978,16 +1124,16 @@
                 "borderColor": 4294967295,
                 "pressedBorderColor": 4294967295,
                 "borderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 },
                 "pressedBorderRadius": {
-                    "topStart": 0.0,
-                    "topEnd": 0.0,
-                    "bottomEnd": 0.0,
-                    "bottomStart": 0.0
+                    "topStart": 0,
+                    "topEnd": 0,
+                    "bottomEnd": 0,
+                    "bottomStart": 0
                 }
             }
         }

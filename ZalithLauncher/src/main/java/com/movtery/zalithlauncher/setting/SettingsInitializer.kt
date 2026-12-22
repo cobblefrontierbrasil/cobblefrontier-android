@@ -72,6 +72,9 @@ fun findBestRAMAllocation(context: Context): Int {
         deviceRam < 3064 -> 936
         deviceRam < 4096 -> 1144
         deviceRam < 6144 -> 1536
-        else -> 2048 //Default RAM allocation for 64 bits
+        //CobbleFrontier: o modpack pede de 3 a 4 GB, mas o Android precisa de folga ou fecha o jogo
+        deviceRam < 7168 -> 2560
+        deviceRam < 10240 -> 3072
+        else -> 4096
     }
 }
