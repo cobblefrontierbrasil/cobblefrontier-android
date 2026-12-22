@@ -38,8 +38,17 @@
             "normalButtons": [
                 {
                     "text": {
-                        "default": "GUI",
-                        "matchQueue": []
+                        "default": "Hide",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Ocultar"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Ocultar"
+                            }
+                        ]
                     },
                     "uuid": "166b980299c8420ab8",
                     "position": {
@@ -93,12 +102,21 @@
             "normalButtons": [
                 {
                     "text": {
-                        "default": "Esc",
-                        "matchQueue": []
+                        "default": "Menu",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Menu"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Menú"
+                            }
+                        ]
                     },
                     "uuid": "9f74414211ff444684",
                     "position": {
-                        "x": 0,
+                        "x": 1347,
                         "y": 0
                     },
                     "buttonSize": {
@@ -124,12 +142,21 @@
                 },
                 {
                     "text": {
-                        "default": "E",
-                        "matchQueue": []
+                        "default": "Bag",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Itens"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Ítems"
+                            }
+                        ]
                     },
                     "uuid": "9743e67ed3be4b8bbd",
                     "position": {
-                        "x": 7330,
+                        "x": 7700,
                         "y": 10000
                     },
                     "buttonSize": {
@@ -160,8 +187,48 @@
                     },
                     "uuid": "8d52b73e45504bc291",
                     "position": {
-                        "x": 1154,
-                        "y": 0
+                        "x": 3641,
+                        "y": 1239
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 2289,
+                        "heightPercentage": 1100,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "0fa337d97f90",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_F3"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Camera",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Câmera"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Cámara"
+                            }
+                        ]
+                    },
+                    "uuid": "cdc5a1325c034b96ae",
+                    "position": {
+                        "x": 2494,
+                        "y": 1239
                     },
                     "buttonSize": {
                         "type": "percentage",
@@ -177,37 +244,6 @@
                     "clickEvents": [
                         {
                             "type": "key",
-                            "key": "GLFW_KEY_F3"
-                        }
-                    ],
-                    "isSwipple": false,
-                    "isPenetrable": false,
-                    "isToggleable": false
-                },
-                {
-                    "text": {
-                        "default": "F5",
-                        "matchQueue": []
-                    },
-                    "uuid": "cdc5a1325c034b96ae",
-                    "position": {
-                        "x": 2308,
-                        "y": 0
-                    },
-                    "buttonSize": {
-                        "type": "percentage",
-                        "widthDp": 50,
-                        "heightDp": 50,
-                        "widthPercentage": 2289,
-                        "heightPercentage": 1100,
-                        "widthReference": "screen_height",
-                        "heightReference": "screen_height"
-                    },
-                    "buttonStyle": "21b054786830",
-                    "visibilityType": "always",
-                    "clickEvents": [
-                        {
-                            "type": "key",
                             "key": "GLFW_KEY_F5"
                         }
                     ],
@@ -217,12 +253,21 @@
                 },
                 {
                     "text": {
-                        "default": "Tab",
-                        "matchQueue": []
+                        "default": "Players",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Online"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Online"
+                            }
+                        ]
                     },
                     "uuid": "fd8053d877dd412fbe",
                     "position": {
-                        "x": 0,
+                        "x": 1347,
                         "y": 1239
                     },
                     "buttonSize": {
@@ -248,13 +293,22 @@
                 },
                 {
                     "text": {
-                        "default": "T",
-                        "matchQueue": []
+                        "default": "Chat",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Chat"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Chat"
+                            }
+                        ]
                     },
                     "uuid": "eb95c5df997842539a",
                     "position": {
-                        "x": 1154,
-                        "y": 1239
+                        "x": 2494,
+                        "y": 0
                     },
                     "buttonSize": {
                         "type": "percentage",
@@ -279,22 +333,22 @@
                 },
                 {
                     "text": {
-                        "default": "IME",
+                        "default": "Keyboard",
                         "matchQueue": [
                             {
-                                "language_tag": "zh",
-                                "value": "輸入法"
+                                "language_tag": "pt",
+                                "value": "Teclado"
                             },
                             {
-                                "language_tag": "zh-CN",
-                                "value": "输入法"
+                                "language_tag": "es",
+                                "value": "Teclado"
                             }
                         ]
                     },
                     "uuid": "bd02bca5cd894f0da5",
                     "position": {
-                        "x": 2308,
-                        "y": 1239
+                        "x": 3641,
+                        "y": 0
                     },
                     "buttonSize": {
                         "type": "percentage",
@@ -305,7 +359,7 @@
                         "widthReference": "screen_height",
                         "heightReference": "screen_height"
                     },
-                    "buttonStyle": "0fa337d97f90",
+                    "buttonStyle": "21b054786830",
                     "visibilityType": "always",
                     "clickEvents": [
                         {
@@ -327,8 +381,17 @@
             "normalButtons": [
                 {
                     "text": {
-                        "default": "Ctrl",
-                        "matchQueue": []
+                        "default": "Run",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Correr"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Correr"
+                            }
+                        ]
                     },
                     "uuid": "7cbfd1caa467471fb4",
                     "position": {
@@ -403,7 +466,7 @@
                     "uuid": "c0bb1ef40000000001",
                     "position": {
                         "x": 8846,
-                        "y": 1239
+                        "y": 0
                     },
                     "buttonSize": {
                         "type": "percentage",
@@ -414,7 +477,7 @@
                         "widthReference": "screen_height",
                         "heightReference": "screen_height"
                     },
-                    "buttonStyle": "43f4fb63f80a",
+                    "buttonStyle": "d1096cf91caa",
                     "visibilityType": "always",
                     "clickEvents": [
                         {
@@ -454,7 +517,7 @@
                         "widthReference": "screen_height",
                         "heightReference": "screen_height"
                     },
-                    "buttonStyle": "21b054786830",
+                    "buttonStyle": "cac8c754ffa0",
                     "visibilityType": "always",
                     "clickEvents": [
                         {
@@ -474,7 +537,7 @@
                     "uuid": "c0bb1ef40000000003",
                     "position": {
                         "x": 8846,
-                        "y": 2478
+                        "y": 1239
                     },
                     "buttonSize": {
                         "type": "percentage",
@@ -485,7 +548,7 @@
                         "widthReference": "screen_height",
                         "heightReference": "screen_height"
                     },
-                    "buttonStyle": "a5824dc0029d",
+                    "buttonStyle": "d1096cf91caa",
                     "visibilityType": "always",
                     "clickEvents": [
                         {
@@ -504,8 +567,8 @@
                     },
                     "uuid": "c0bb1ef40000000004",
                     "position": {
-                        "x": 10000,
-                        "y": 2478
+                        "x": 7692,
+                        "y": 0
                     },
                     "buttonSize": {
                         "type": "percentage",
@@ -516,12 +579,52 @@
                         "widthReference": "screen_height",
                         "heightReference": "screen_height"
                     },
-                    "buttonStyle": "0fa337d97f90",
+                    "buttonStyle": "cac8c754ffa0",
                     "visibilityType": "always",
                     "clickEvents": [
                         {
                             "type": "key",
                             "key": "GLFW_KEY_R"
+                        }
+                    ],
+                    "isSwipple": false,
+                    "isPenetrable": false,
+                    "isToggleable": false
+                },
+                {
+                    "text": {
+                        "default": "Team",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Time"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Equipo"
+                            }
+                        ]
+                    },
+                    "uuid": "cf0bb1ef4000100005",
+                    "position": {
+                        "x": 7692,
+                        "y": 1239
+                    },
+                    "buttonSize": {
+                        "type": "percentage",
+                        "widthDp": 50,
+                        "heightDp": 50,
+                        "widthPercentage": 2289,
+                        "heightPercentage": 1100,
+                        "widthReference": "screen_height",
+                        "heightReference": "screen_height"
+                    },
+                    "buttonStyle": "cac8c754ffa0",
+                    "visibilityType": "always",
+                    "clickEvents": [
+                        {
+                            "type": "key",
+                            "key": "GLFW_KEY_M"
                         }
                     ],
                     "isSwipple": false,
@@ -539,22 +642,22 @@
             "normalButtons": [
                 {
                     "text": {
-                        "default": "PRI",
+                        "default": "Hit",
                         "matchQueue": [
                             {
-                                "language_tag": "zh",
-                                "value": "左鍵"
+                                "language_tag": "pt",
+                                "value": "Bater"
                             },
                             {
-                                "language_tag": "zh-CN",
-                                "value": "左键"
+                                "language_tag": "es",
+                                "value": "Golpear"
                             }
                         ]
                     },
                     "uuid": "90dd63546ff14a92be",
                     "position": {
-                        "x": 7614,
-                        "y": 5480
+                        "x": 8930,
+                        "y": 8270
                     },
                     "buttonSize": {
                         "type": "percentage",
@@ -579,22 +682,22 @@
                 },
                 {
                     "text": {
-                        "default": "SEC",
+                        "default": "Use",
                         "matchQueue": [
                             {
-                                "language_tag": "zh",
-                                "value": "右鍵"
+                                "language_tag": "pt",
+                                "value": "Usar"
                             },
                             {
-                                "language_tag": "zh-CN",
-                                "value": "右键"
+                                "language_tag": "es",
+                                "value": "Usar"
                             }
                         ]
                     },
                     "uuid": "96e156843d754adda4",
                     "position": {
-                        "x": 8690,
-                        "y": 5480
+                        "x": 10000,
+                        "y": 8270
                     },
                     "buttonSize": {
                         "type": "percentage",
@@ -619,13 +722,22 @@
                 },
                 {
                     "text": {
-                        "default": "□",
-                        "matchQueue": []
+                        "default": "Sneak",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Agachar"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Agachar"
+                            }
+                        ]
                     },
                     "uuid": "53bea7b9f6974f6b9a",
                     "position": {
-                        "x": 7614,
-                        "y": 7080
+                        "x": 8930,
+                        "y": 9870
                     },
                     "buttonSize": {
                         "type": "percentage",
@@ -650,13 +762,22 @@
                 },
                 {
                     "text": {
-                        "default": "■",
-                        "matchQueue": []
+                        "default": "Jump",
+                        "matchQueue": [
+                            {
+                                "language_tag": "pt",
+                                "value": "Pular"
+                            },
+                            {
+                                "language_tag": "es",
+                                "value": "Saltar"
+                            }
+                        ]
                     },
                     "uuid": "ece30bbe48204713ae",
                     "position": {
-                        "x": 8690,
-                        "y": 7080
+                        "x": 10000,
+                        "y": 9870
                     },
                     "buttonSize": {
                         "type": "percentage",

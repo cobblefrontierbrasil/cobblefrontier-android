@@ -41,6 +41,9 @@ def meio(no):
 def toca(no):
     x, y = meio(no); adb("shell", "input", "tap", str(x), str(y))
 
+def ponto(x, y):
+    adb('shell', 'input', 'tap', str(x), str(y))
+
 def textos(t):
     return [x.get("text") for x in t if x.get("text")]
 
@@ -57,7 +60,6 @@ def falhou(motivo):
 def fim(cod):
     diario.close(); sys.exit(cod)
 
-adb("shell", "cmd", "locale", "set-app-locales", PKG, "--locales", "pt-BR")
 adb("logcat", "-c")
 log("abrindo: " + adb("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1").strip()[-60:])
 campo, ultimo = None, None
@@ -81,14 +83,21 @@ adb("shell", "input", "keyevent", "66"); time.sleep(2)   # "Ir" no teclado = Jog
 t = tela(); b = acha(t, "Play", "Jogar")
 if b is not None: log("Enter não abriu; tocando no botão"); toca(b)
 
-limite = time.time() + 25 * 60; ultima_foto = 0; ultimo = None; jogo_desde = None
+limite = time.time() + 25 * 60; ultima_foto = 0; ultimo = None; jogo_desde = None; dentro = False
 while time.time() < limite:
     time.sleep(5)
     foco = adb("shell", "dumpsys activity activities | grep -m1 -E 'topResumedActivity|mResumedActivity'").strip()
     if "VMActivity" in foco:
         if jogo_desde is None: jogo_desde = time.time(); log("o jogo abriu (VMActivity)"); foto("jogo")
+        if not dentro and "Bem-vindo" in adb("shell", f"find /sdcard/Android/data/{PKG}/files -maxdepth 4 -name latest_game.log | xargs grep -a -m1 Bem-vindo"):
+            dentro = True; log("entrou no servidor"); time.sleep(6); foto("lobby")
+            for nome, x, y in [("chat", 660, 60), ("teclado", 907, 60)]: ponto(x, y); time.sleep(4); foto(nome)
+            adb("shell", "input", "text", "teste"); time.sleep(3); foto("digitou")
+            adb("shell", "input", "keyevent", "4"); time.sleep(2); foto("voltar")
+            ponto(413, 60); time.sleep(3); foto("menu")
+            log("fim: botões testados"); break
         if time.time() - ultima_foto > 40: ultima_foto = time.time(); foto("jogo")
-        if time.time() - jogo_desde > 9 * 60: log("fim: 9 min de jogo aberto"); break
+        if time.time() - jogo_desde > 6 * 60: log("fim: 6 min sem entrar no servidor"); break
         continue
     if "ErrorActivity" in foco: foto("erro"); log("erro: " + " | ".join(textos(tela()))[:2500]); falhou("tela de erro")
     if jogo_desde is not None: foto("saiu"); log("depois do jogo: " + foco + " " + " | ".join(textos(tela()))[:2500]); falhou("o jogo fechou")

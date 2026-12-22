@@ -329,7 +329,7 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
         private const val NICKS_AVISADOS = "nicks_avisados"
         private const val DOWNLOADS_JUNTOS = 4
         /** Minecraft 1.21.1 com sons, texturas e Fabric (estimativa, só para avisar antes) */
-        private const val TAMANHO_DO_JOGO = 550L * 1024 * 1024
+        private const val TAMANHO_DO_JOGO = 900L * 1024 * 1024
         private const val FOLGA = 300L * 1024 * 1024
         private const val LIMITE_DADOS = 20L * 1024 * 1024
     }
