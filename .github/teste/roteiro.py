@@ -43,9 +43,9 @@ def toca(no):
     x, y = meio(no); adb("shell", "input", "tap", str(x), str(y))
 
 def ponto(px, py):
-    """Toca no botão de 22,89% x 11% da altura que está na posição (px, py) do default_layout.json."""
+    """Toca no botão de 6,2% x 5% da largura que está na posição (px, py) do default_layout.json."""
     m = re.findall(r"(\d+)x(\d+)", adb("shell", "wm", "size"))[-1]
-    w, h = max(map(int, m)), min(map(int, m)); bw, bh = .2289 * h, .11 * h
+    w, h = max(map(int, m)), min(map(int, m)); bw, bh = .062 * w, .05 * w
     adb("shell", "input", "tap", str(int(px / 1e4 * (w - bw) + bw / 2)), str(int(py / 1e4 * (h - bh) + bh / 2)))
 
 def textos(t):
@@ -95,13 +95,13 @@ while time.time() < limite:
         if jogo_desde is None: jogo_desde = time.time(); log("o jogo abriu (VMActivity)"); foto("jogo")
         if not dentro and adb("shell", f"find /sdcard/Android/data/{PKG}/files -maxdepth 6 -name latest_game.log | xargs grep -a -m1 -E 'Bem-vindo|to in-game'").strip():
             dentro = True; log("entrou no servidor"); time.sleep(6); foto("lobby")
-            for nome, x, y in [("chat", 2494, 0), ("teclado", 3641, 0)]: ponto(x, y); time.sleep(4); foto(nome)
+            for nome, x, y in [("chat", 2122, 100), ("teclado", 2825, 100)]: ponto(x, y); time.sleep(4); foto(nome)
             if os.environ.get("NICK", "").endswith("_26"):  # Android 8 (1280x720): toca nas teclas q, e, t do teclado, como um dedo
                 for x in (58, 288, 518): adb("shell", "input", "tap", str(x), "448"); time.sleep(1)
                 time.sleep(2); foto("dedo")
             adb("shell", "input", "text", "teste"); time.sleep(3); foto("digitou"); time.sleep(8); foto("digitou-depois")
             adb("shell", "input", "keyevent", "4"); time.sleep(2); foto("voltar")
-            ponto(1347, 0); time.sleep(3); foto("menu")
+            ponto(1418, 100); time.sleep(3); foto("menu")
             log("memoria: " + " ".join(adb("shell", f"dumpsys meminfo {PKG}:game | grep -m1 'TOTAL PSS'").split()))
             log("botões testados"); passou = True; break
         if time.time() - ultima_foto > 40: ultima_foto = time.time(); foto("jogo")

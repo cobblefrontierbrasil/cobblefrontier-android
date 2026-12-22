@@ -7,6 +7,10 @@ on:
     paths-ignore: ["**.md", ".github/workflows/montar.yml", ".github/workflows/publicar-teste.yml"]
   workflow_dispatch:
 
+# código do aplicativo na Microsoft (não é segredo); vazio = sem o botão da Microsoft
+env:
+  OAUTH_CLIENT_ID: ${{ vars.OAUTH_CLIENT_ID }}
+
 permissions:
   contents: read
 

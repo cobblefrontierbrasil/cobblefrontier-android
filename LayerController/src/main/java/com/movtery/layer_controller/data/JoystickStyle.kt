@@ -130,8 +130,8 @@ data class JoystickStyle(
 
 val DefaultJoystickStyleConfig = JoystickStyle.StyleConfig(
     alpha = 1.0f,
-    backgroundColor = Color.Black.copy(0.5f),
-    joystickColor = Color.White.copy(alpha = 0.5f),
+    backgroundColor = Color(0xFF0B1122).copy(alpha = 0.42f),
+    joystickColor = Color.White.copy(alpha = 0.6f),
     joystickCanLockColor = Color.Yellow.copy(alpha = 0.5f),
     joystickLockedColor = Color.Green.copy(alpha = 0.5f),
     lockMarkColor = Color.White,

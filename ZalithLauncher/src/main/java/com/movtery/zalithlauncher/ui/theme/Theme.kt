@@ -594,10 +594,39 @@ private fun customDark(
     color: Color,
     style: PaletteStyle,
 ): ColorScheme {
-    return dynamicColorScheme(
+    val gerado = dynamicColorScheme(
         primary = color,
         isDark = true,
         style = style,
+    )
+    //CobbleFrontier: com a cor da marca, usa os mesmos azuis-escuros do launcher de PC no lugar do marrom gerado
+    if (color != Color(0xFFFF3150)) return gerado
+    return gerado.copy(
+        primary = Color(0xFFFF3150),
+        onPrimary = Color.White,
+        primaryContainer = Color(0xFF5A1426),
+        onPrimaryContainer = Color(0xFFFFD9DE),
+        secondary = Color(0xFF6CC5FF),
+        onSecondary = Color(0xFF04263C),
+        secondaryContainer = Color(0xFF22345C),
+        onSecondaryContainer = Color(0xFFDCE8FF),
+        tertiary = Color(0xFF2EE6A0),
+        onTertiary = Color(0xFF00301F),
+        background = Color(0xFF070B16),
+        onBackground = Color(0xFFEEF3FF),
+        surface = Color(0xFF0B1122),
+        onSurface = Color(0xFFEEF3FF),
+        surfaceVariant = Color(0xFF1C2948),
+        onSurfaceVariant = Color(0xFFB9C5E2),
+        surfaceBright = Color(0xFF152039),
+        surfaceDim = Color(0xFF070B16),
+        surfaceContainerLowest = Color(0xFF050812),
+        surfaceContainerLow = Color(0xFF0B1122),
+        surfaceContainer = Color(0xFF0B1122),
+        surfaceContainerHigh = Color(0xFF111A30),
+        surfaceContainerHighest = Color(0xFF17223D),
+        outline = Color(0xFF66769E),
+        outlineVariant = Color(0xFF2A3860)
     )
 }
 

@@ -153,7 +153,9 @@ internal fun TextButton(
                 )
                 else -> error("Unknown widget type")
             }
-            RtLText(
+            val desenho = (data as? ObservableNormalData)?.icon?.let(::iconeDe)
+            if (desenho != null) IconeComTexto(desenho, buttonTextStyle.text.translate(locale), color)
+            else RtLText(
                 text = buttonTextStyle.text.translate(locale),
                 color = color,
                 fontSize = fontSize.sp,

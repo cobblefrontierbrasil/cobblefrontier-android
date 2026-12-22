@@ -49,6 +49,9 @@ private const val TAG = "ControlManager"
 /**
  * 控制布局管理者
  */
+/** Aumentar quando o default_layout.json mudar e todo mundo precisar receber. */
+private const val VERSAO_DOS_BOTOES = 2
+
 object ControlManager {
     private val scope = CoroutineScope(Dispatchers.IO)
 
@@ -80,8 +83,14 @@ object ControlManager {
                 .filter { file ->
                     file.isFile && file.exists() && file.extension.equals("json", true)
                 }
-            if (files.isEmpty()) {
-                unpackDefaultControl(context)
+            //CobbleFrontier: quem já tinha o app recebe os botões novos uma vez; os antigos continuam na lista
+            val prefs = context.getSharedPreferences("cobblefrontier", Context.MODE_PRIVATE)
+            val novos = prefs.getInt("botoes", 0) < VERSAO_DOS_BOTOES
+            if (files.isEmpty() || novos) {
+                unpackDefaultControl(context)?.let { file ->
+                    ControlSettings.controlLayout.save(file.name)
+                    prefs.edit().putInt("botoes", VERSAO_DOS_BOTOES).apply()
+                }
             }
             refresh()
         }
@@ -152,12 +161,14 @@ object ControlManager {
      */
     private suspend fun unpackDefaultControl(
         context: Context
-    ) = withContext(Dispatchers.IO) {
+    ): File? = withContext(Dispatchers.IO) {
         try {
             val file = getNewRandomFile()
             context.copyAssetFile(fileName = "default_layout.json", output = file, overwrite = false)
+            file
         } catch (e: Exception) {
             Logger.warning(TAG, "Failed to unpack default control layout", e)
+            null
         }
     }
 

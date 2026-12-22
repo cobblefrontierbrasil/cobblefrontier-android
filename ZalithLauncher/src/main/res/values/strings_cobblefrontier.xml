@@ -31,4 +31,12 @@
     <string name="cf_queda_texto">If you closed it yourself, ignore this. If the screen went black, the image looked wrong or it closed by itself, try the other graphics mode.</string>
     <string name="cf_queda_trocar">Change graphics mode</string>
     <string name="cf_queda_manter">Keep as is</string>
+    <string name="cf_conta_original">Original account</string>
+    <string name="cf_conta_nick">Nick and password</string>
+    <string name="cf_trocar_conta">Change account</string>
+    <string name="cf_novidades">Server news</string>
+    <string name="cf_entrar_titulo">How do you want to join?</string>
+    <string name="cf_microsoft">Sign in with Microsoft</string>
+    <string name="cf_original_pergunta">I have an original Minecraft account</string>
+    <string name="cf_original_como">On your computer, join the server with your original account and type:\n\n1. /registrar password password (only if you have no password yet)\n2. /vincularcelular\n\nThen come back here, use the same nick and type /login password. Your progress is the same.</string>
 </resources>

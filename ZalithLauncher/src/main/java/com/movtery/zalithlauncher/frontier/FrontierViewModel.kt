@@ -31,6 +31,7 @@ import com.movtery.zalithlauncher.coroutine.buildPhase
 import com.movtery.zalithlauncher.game.account.Account
 import com.movtery.zalithlauncher.game.account.AccountType
 import com.movtery.zalithlauncher.game.account.AccountsManager
+import com.movtery.zalithlauncher.game.account.isMicrosoftAccount
 import com.movtery.zalithlauncher.game.addons.modloader.fabriclike.fabric.FabricVersion
 import com.movtery.zalithlauncher.game.download.engine.DownloadEngine
 import com.movtery.zalithlauncher.game.download.engine.DownloadRequest
@@ -101,6 +102,18 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
     /** Jogadores online; nulo enquanto o servidor não responde. */
     val online = _online.asStateFlow()
 
+    private val _novidade = MutableStateFlow<Novidade?>(null)
+    /** A novidade mais recente, a mesma do launcher de PC; nula se não deu para buscar. */
+    val novidade = _novidade.asStateFlow()
+
+    fun buscarNovidade() {
+        if (_novidade.value != null) return
+        viewModelScope.launch {
+            _novidade.value = runCatching { Novidade.ler(fetchStringFromUrl(NOVIDADES)) }
+                .getOrElse { if (it is CancellationException) throw it else null }
+        }
+    }
+
     private val _entrar = Channel<Entrada>(Channel.CONFLATED)
     val entrar = _entrar.receiveAsFlow()
 
@@ -161,7 +174,10 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
             _estado.value = Estado.AvisoMemoria(nick, getTotalMemory(app))
             return
         }
-        if (nickAceito) lembrarNick(nick)
+        //já entrou com a Microsoft: a conta em uso continua, sem aviso de nick
+        val original = AccountsManager.currentAccountFlow.value?.let { it.isMicrosoftAccount() && it.username == nick } == true
+        if (original) Unit
+        else if (nickAceito) lembrarNick(nick)
         else if (!nickLembrado(nick) && contaOriginal(nick)) {
             _estado.value = Estado.AvisoNick(nick)
             return
@@ -213,7 +229,7 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
             }
         }
 
-        escolherConta(nick)
+        if (!original) escolherConta(nick)
         val versao = VersionsManager.loadVersion(getGameHome(), VERSAO)?.takeIf { it.isValid() }
             ?: throw ListaInvalidaException("instalação incompleta")
         VersionsManager.refresh(TAG, VERSAO)
@@ -350,6 +366,7 @@ class FrontierViewModel(private val app: Application) : AndroidViewModel(app) {
         val NICK = Regex("[A-Za-z0-9_]{3,16}")
         const val VERSAO = "CobbleFrontier"
         private const val ENDERECO = "jogar.redefrontier.com.br:25565"
+        private const val NOVIDADES = "https://loja.redefrontier.com.br/baixar/launcher/novidades.xml"
         private const val NICKS_AVISADOS = "nicks_avisados"
         private const val MEMORIA_AVISADA = "memoria_avisada"
         private const val DOWNLOADS_JUNTOS = 4

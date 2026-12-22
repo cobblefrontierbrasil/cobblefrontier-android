@@ -97,6 +97,7 @@ import com.movtery.zalithlauncher.ui.screens.content.AccountManageScreen
 import com.movtery.zalithlauncher.ui.screens.content.DownloadScreen
 import com.movtery.zalithlauncher.ui.screens.content.FileSelectorScreen
 import com.movtery.zalithlauncher.ui.screens.content.LicenseScreen
+import com.movtery.zalithlauncher.ui.screens.content.FirstLoginMenu
 import com.movtery.zalithlauncher.ui.screens.content.LogViewScreen
 import com.movtery.zalithlauncher.ui.screens.content.MultiplayerScreen
 import com.movtery.zalithlauncher.ui.screens.content.SettingsScreen
@@ -173,7 +174,8 @@ fun MainScreen(
             modifier = Modifier
                 .fillMaxSize()
         ) {
-            TopBar(
+            //CobbleFrontier: a tela inicial usa a tela toda e tem os próprios botões
+            if (!inLauncherScreen) TopBar(
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(40.dp),
@@ -510,6 +512,15 @@ private fun NavigationUI(
                         },
                         onOpenLink = {
                             eventViewModel.sendEvent(EventViewModel.Event.OpenLink(it))
+                        },
+                        onAjustes = {
+                            screenBackStackModel.mainScreen.removeAndNavigateTo(
+                                removes = screenBackStackModel.clearBeforeNavKeys,
+                                screenKey = screenBackStackModel.settingsScreen
+                            )
+                        },
+                        onMicrosoft = {
+                            backStack.navigateTo(NormalNavKey.AccountManager(FirstLoginMenu.MICROSOFT))
                         }
                     )
                 }

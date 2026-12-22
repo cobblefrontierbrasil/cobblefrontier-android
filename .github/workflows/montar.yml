@@ -12,6 +12,10 @@ on:
         options: [Debug, Release]
         default: Debug
 
+# código do aplicativo na Microsoft (não é segredo); vazio = sem o botão da Microsoft
+env:
+  OAUTH_CLIENT_ID: ${{ vars.OAUTH_CLIENT_ID }}
+
 permissions:
   contents: read
 

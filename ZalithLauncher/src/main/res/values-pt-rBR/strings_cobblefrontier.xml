@@ -31,4 +31,12 @@
     <string name="cf_queda_texto">Se foi você que fechou, ignore. Se a tela ficou preta, a imagem saiu errada ou ele fechou sozinho, tente o outro modo gráfico.</string>
     <string name="cf_queda_trocar">Trocar modo gráfico</string>
     <string name="cf_queda_manter">Deixar como está</string>
+    <string name="cf_conta_original">Conta original</string>
+    <string name="cf_conta_nick">Nick e senha</string>
+    <string name="cf_trocar_conta">Trocar de conta</string>
+    <string name="cf_novidades">Novidades do servidor</string>
+    <string name="cf_entrar_titulo">Como você quer entrar?</string>
+    <string name="cf_microsoft">Entrar com a Microsoft</string>
+    <string name="cf_original_pergunta">Tenho Minecraft original</string>
+    <string name="cf_original_como">No computador, entre no servidor com a sua conta original e digite:\n\n1. /registrar senha senha (só se ainda não tiver senha)\n2. /vincularcelular\n\nDepois volte aqui, use o mesmo nick e digite /login senha. O seu progresso é o mesmo.</string>
 </resources>
