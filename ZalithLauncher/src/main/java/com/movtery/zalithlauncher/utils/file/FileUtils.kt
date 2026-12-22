@@ -176,7 +176,8 @@ fun File.ensureDirectory(): File {
     if (exists()) {
         if (!canWrite()) throw IOException("Target directory is not writable, path = $this")
     } else {
-        if (!mkdirs()) throw IOException("Unable to create target directory, path = $this")
+        //CobbleFrontier: mkdirs() também devolve false quando outra tarefa cria a pasta no mesmo instante
+        if (!mkdirs() && !isDirectory && !mkdirs() && !isDirectory) throw IOException("Unable to create target directory, path = $this")
     }
     return this
 }
@@ -320,7 +321,7 @@ private suspend fun <T : ZipEntryBase> extractZipEntries(
     internalPath: String,
     outputDir: File
 ) {
-    require(outputDir.isDirectory || outputDir.mkdirs()) {
+    require(outputDir.isDirectory || outputDir.mkdirs() || outputDir.isDirectory) {
         "Output directory does not exist and cannot be created: $outputDir"
     }
 

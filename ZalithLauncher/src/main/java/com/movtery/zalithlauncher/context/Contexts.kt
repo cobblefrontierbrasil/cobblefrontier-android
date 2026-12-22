@@ -102,7 +102,7 @@ fun Context.copyLocalFile(
         Logger.warning(TAG, "Failed to take persistable permission for URI: $uri", e)
     }
 
-    if (outputFile.parentFile?.exists() != true && outputFile.parentFile?.mkdirs() != true) {
+    if (outputFile.parentFile?.exists() != true && outputFile.parentFile?.mkdirs() != true && outputFile.parentFile?.isDirectory != true) {
         Logger.warning(TAG, "Failed to create parent directories for output file.")
     }
     if (!outputFile.exists() && !outputFile.createNewFile()) {
