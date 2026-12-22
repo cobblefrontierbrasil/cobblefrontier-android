@@ -13,7 +13,7 @@ reg=$!
 python3 .github/teste/roteiro.py; cod=$?
 kill $reg
 mascara() { sed -E 's/([0-9]{1,3}\.){3}[0-9]{1,3}/x.x.x.x/g'; }
-grep -E "AndroidRuntime|FATAL|DEBUG  |zalith|Zalith|jrelog|Frontier|ActivityManager.*(died|ANR|Killing)|lowmemory|OutOfMemory" logcat-inteiro.txt | mascara | tail -4000 | cut -c1-600 > resultado/logcat.txt
+grep -vE "uiautomator|RuntimeInit|boot image|lock profiling|Shutting down VM" logcat-inteiro.txt | grep -E "AndroidRuntime|FATAL|DEBUG  |zalith|Zalith|jrelog|Frontier|ActivityManager.*(died|ANR|Killing)|lowmemory|OutOfMemory" | mascara | tail -4000 | cut -c1-600 > resultado/logcat.txt
 adb shell "run-as $pkg find . /sdcard/Android/data/$pkg -name '*.log' -o -name 'latest*.txt' -o -path '*crash-reports*' 2>/dev/null" | tr -d '\r' > resultado/registros.txt
 adb shell "find /sdcard/Android/data/$pkg -type f \( -name '*.log' -o -path '*crash-reports/*' \) 2>/dev/null" | tr -d '\r' | head -8 | while read -r f; do adb exec-out cat "$f" < /dev/null | mascara | tail -3000 > "resultado/$(basename "$f").txt"; done
 adb shell "du -sh /sdcard/Android/data/$pkg/files/* 2>/dev/null; df -h /data; cat /proc/meminfo | head -3" > resultado/espaco.txt

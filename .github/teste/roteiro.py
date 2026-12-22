@@ -57,6 +57,7 @@ def falhou(motivo):
 def fim(cod):
     diario.close(); sys.exit(cod)
 
+adb("shell", "cmd", "locale", "set-app-locales", PKG, "--locales", "pt-BR")
 adb("logcat", "-c")
 log("abrindo: " + adb("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1").strip()[-60:])
 campo, ultimo = None, None
@@ -66,9 +67,9 @@ for i in range(60):
     if tx != ultimo:
         log("tela: " + " | ".join(tx)[:600]); ultimo = tx; foto("abertura")
     campo = next((x for x in t if x.get("class") == "android.widget.EditText"), None)
-    if campo is not None and acha(t, "Play", "Jogar"): break
+    if campo is not None and acha(t, "Play", "Jogar") is not None: break
     campo = None
-    b = acha(t, "Allow", "Permitir", "OK", "Confirm", "Agree", "Accept", "Next", "Install", "Done", "Continue", "Skip", "Got it", "Wait", "Close app")
+    b = acha(t, "Allow", "Permitir", "OK", "Confirm", "Agree", "Accept", "Next", "Install", "Done", "Continue", "Skip", "Got it", "Wait", "Close app", "Instalar", "Confirmar", "Entendi")
     if b is not None: log("toquei em " + b.get("text")); toca(b)
     if not vivo() and i > 3: falhou("o app fechou sozinho")
 if campo is None: falhou("a tela inicial não apareceu")
@@ -95,7 +96,7 @@ while time.time() < limite:
     t = tela(); tx = textos(t)
     if tx != ultimo and time.time() - ultima_foto > 25:
         log("tela: " + " | ".join(tx)[:500]); ultimo = tx; ultima_foto = time.time(); foto("instalando")
-    if acha(t, "Could not open the game", "Não deu para abrir o jogo"): falhou("aviso de erro do app")
-    b = acha(t, "Allow", "Permitir", "Download anyway", "Continue anyway", "Continue", "OK", "Confirm", "Got it", "Wait")
+    if acha(t, "Could not open the game", "Não deu para abrir o jogo") is not None: falhou("aviso de erro do app")
+    b = acha(t, "Allow", "Permitir", "Download anyway", "Continue anyway", "Continue", "OK", "Confirm", "Got it", "Wait", "Baixar mesmo assim", "Continuar assim mesmo", "Confirmar")
     if b is not None: log("toquei em " + b.get("text")); toca(b)
 fim(0 if jogo_desde else 1)

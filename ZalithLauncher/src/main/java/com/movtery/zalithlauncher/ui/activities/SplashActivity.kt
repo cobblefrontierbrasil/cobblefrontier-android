@@ -347,12 +347,8 @@ class SplashActivity : BaseAppCompatActivity() {
             return true
         }
 
-        val screen = if (run()) {
-            SplashOperation.Loading
-        } else {
-            SplashOperation.Unpacking
-        }
-        switchScreen(screen)
+        //CobbleFrontier: prepara os arquivos sozinho; o botão só serve para tentar de novo se algo falhar
+        if (run()) switchScreen(SplashOperation.Loading) else startAllTask()
     }
 
     private fun swapToMain() {
