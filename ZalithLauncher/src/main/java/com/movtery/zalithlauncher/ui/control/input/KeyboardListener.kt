@@ -18,9 +18,6 @@
 
 package com.movtery.zalithlauncher.ui.control.input
 
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.WindowInsets
-import androidx.compose.foundation.layout.isImeVisible
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -31,12 +28,11 @@ import androidx.compose.ui.platform.LocalView
 import kotlinx.coroutines.delay
 import kotlin.time.Duration.Companion.milliseconds
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun OnKeyboardClosed(
     onClosed: () -> Unit
 ) {
-    val imeVisible = WindowInsets.isImeVisible
+    val imeVisible = alturaDoTeclado() > 0
     val localView = LocalView.current
     var lastImeVisible by remember { mutableStateOf(imeVisible) }
 

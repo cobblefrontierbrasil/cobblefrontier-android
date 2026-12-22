@@ -53,7 +53,7 @@ def textos(t):
 
 def acha(t, *op):
     for no in t:
-        if no.get("text") in op: return no
+        if (no.get("text") or "").lower() in [o.lower() for o in op]: return no
 
 def vivo():
     return adb("shell", "pidof", PKG).strip()
